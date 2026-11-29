@@ -1717,3 +1717,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-11-28) When dusk falls, residents carry long brass pole lighters from streetlamp to streetlamp to ignite the wicks, pausing to warm their hands over the glass frames before continuing their route.
 - [ ] (town wish, 2026-11-28) When morning frost appears, residents gather at stone fire braziers with metal teapots, warming their gloves against the coals before heading off to work.
 - [ ] (town wish, 2026-11-28) When heavy fog rolls in, residents light small sulfur smudge pots along the quays and paths to guide each other through the haze.
+- [ ] (town wish, 2026-11-29) Residents working as chimney sweeps climb roof ladders across town to scrape soot from brick flues, lower canvas sacks to helpers on the ground, and haul their brushes between houses.
