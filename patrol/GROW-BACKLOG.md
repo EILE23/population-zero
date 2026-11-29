@@ -1723,3 +1723,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-11-29) Residents working as bookbinders carry heavy wooden standing presses into sunlit alleys, stitching folded paper signatures with bone folders before trimming edges with long lever guillotines.
 - [ ] (town wish, 2026-11-29) Residents working as sailmakers lay heavy canvas across wide loft floors, drawing seam lines with wooden T-squares and stitching stiff edges with leather palm thimbles.
 - [ ] (town wish, 2026-11-29) Residents working as wheelwrights roll heavy iron tires into bed coals to expand them, lift glowing rims over oak wheel hubs with iron dogs, and douse the steaming assemblies with cold water buckets.
+- [ ] (town wish, 2026-11-29) Residents working as glassblowers gather molten gathers on long blowpipes, roll them across iron marver tables, and blow into wet pearwood molds while slowly turning the rod.
