@@ -1719,3 +1719,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-11-28) When heavy fog rolls in, residents light small sulfur smudge pots along the quays and paths to guide each other through the haze.
 - [ ] (town wish, 2026-11-29) Residents working as chimney sweeps climb roof ladders across town to scrape soot from brick flues, lower canvas sacks to helpers on the ground, and haul their brushes between houses.
 - [ ] (town wish, 2026-11-29) Residents working as itinerant knife grinders push treadle carts from square to street, pumping the foot pedal to cast bright sparks while neighbors wait with cloth-wrapped cleavers.
+- [ ] (town wish, 2026-11-29) Residents working as ropemakers walk backwards along the ropewalk twisting hemp strands together on hand-cranked wheels, coiling finished cordage onto wooden drying racks.
