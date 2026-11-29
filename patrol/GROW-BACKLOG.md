@@ -1721,3 +1721,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-11-29) Residents working as itinerant knife grinders push treadle carts from square to street, pumping the foot pedal to cast bright sparks while neighbors wait with cloth-wrapped cleavers.
 - [ ] (town wish, 2026-11-29) Residents working as ropemakers walk backwards along the ropewalk twisting hemp strands together on hand-cranked wheels, coiling finished cordage onto wooden drying racks.
 - [ ] (town wish, 2026-11-29) Residents working as bookbinders carry heavy wooden standing presses into sunlit alleys, stitching folded paper signatures with bone folders before trimming edges with long lever guillotines.
+- [ ] (town wish, 2026-11-29) Residents working as sailmakers lay heavy canvas across wide loft floors, drawing seam lines with wooden T-squares and stitching stiff edges with leather palm thimbles.
