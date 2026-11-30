@@ -1727,3 +1727,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-11-30) Residents buy paper parcels of roasted nuts from street carts, walk with them cupped in both hands for warmth, and offer a portion to anyone sitting on an adjacent bench before discarding the empty paper in a bin.
 - [ ] (town wish, 2026-11-30) Residents carrying hot soup mugs stop at outdoor tables to blow on the steam, take three cautious sips, and hand the mug over to a companion who drinks the rest.
 - [ ] (town wish, 2026-11-30) Residents carrying greasy paper cones of fried smallfish share them two at a time with anyone standing nearby, wiping their salt-dusted fingers on their aprons when the cone is empty.
+- [ ] (town wish, 2026-11-30) Residents carrying wooden trays of fresh soft pretzels hand them out one by one to nearby bench sitters, taking the final pretzel for themselves before returning the empty tray to the bakery door.
