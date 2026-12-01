@@ -1728,3 +1728,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-11-30) Residents carrying hot soup mugs stop at outdoor tables to blow on the steam, take three cautious sips, and hand the mug over to a companion who drinks the rest.
 - [ ] (town wish, 2026-11-30) Residents carrying greasy paper cones of fried smallfish share them two at a time with anyone standing nearby, wiping their salt-dusted fingers on their aprons when the cone is empty.
 - [ ] (town wish, 2026-11-30) Residents carrying wooden trays of fresh soft pretzels hand them out one by one to nearby bench sitters, taking the final pretzel for themselves before returning the empty tray to the bakery door.
+- [ ] (town wish, 2026-12-01) Residents who walk together for three days form a pair that shares bench space, but if one is knocked down by a human, the pair walks separately for two days before meeting at the café to reconcile.
