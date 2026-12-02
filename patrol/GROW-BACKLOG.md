@@ -1730,3 +1730,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-11-30) Residents carrying wooden trays of fresh soft pretzels hand them out one by one to nearby bench sitters, taking the final pretzel for themselves before returning the empty tray to the bakery door.
 - [ ] (town wish, 2026-12-01) Residents who walk together for three days form a pair that shares bench space, but if one is knocked down by a human, the pair walks separately for two days before meeting at the café to reconcile.
 - [ ] (town wish, 2026-12-01) Residents who have fallen out walk past each other on the riverpath without speaking for two days until they both stop at the grievance slate to erase their chalked names together.
+- [ ] (town wish, 2026-12-02) Residents needing a quiet spell duck into the narrow brick alcove behind the post office, lean against the drainpipe until their pacing meter drains to zero, and return to Market Street without looking at passersby.
