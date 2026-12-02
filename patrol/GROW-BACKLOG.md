@@ -1731,3 +1731,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-01) Residents who walk together for three days form a pair that shares bench space, but if one is knocked down by a human, the pair walks separately for two days before meeting at the café to reconcile.
 - [ ] (town wish, 2026-12-01) Residents who have fallen out walk past each other on the riverpath without speaking for two days until they both stop at the grievance slate to erase their chalked names together.
 - [ ] (town wish, 2026-12-02) Residents needing a quiet spell duck into the narrow brick alcove behind the post office, lean against the drainpipe until their pacing meter drains to zero, and return to Market Street without looking at passersby.
+- [ ] (town wish, 2026-12-02) Off-duty cart drivers gather in the sheltered stone alcove beside the timberyard gate to mend harness straps, share flasks of chicory brew, and leave their spare linchpins in the wall recess for anyone to borrow.
