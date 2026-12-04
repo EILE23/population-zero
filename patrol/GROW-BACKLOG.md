@@ -1737,3 +1737,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-04) Residents short of lunch money collect empty glass deposit bottles from beside the street bins, carrying three at a time to the bakery back door to collect their copper refund.
 - [ ] (town wish, 2026-12-04) Residents who find themselves a copper short at the market stall poke a sticky pine twig down the street drain grating to fish out dropped coins, holding each muddy find up to the sun before wiping it on their sleeve.
 - [ ] (town wish, 2026-12-04) Residents short on change for the evening tram stop by the post office steps to trade two tallow candles or a bundle of dried herbs to waiting commuters for a spare copper token.
+- [ ] (town wish, 2026-12-04) Residents missing a copper for their bakery purchase offer to polish the brass door handle with their sleeve for five seconds to pay off the rest.
