@@ -1734,3 +1734,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-02) Off-duty cart drivers gather in the sheltered stone alcove beside the timberyard gate to mend harness straps, share flasks of chicory brew, and leave their spare linchpins in the wall recess for anyone to borrow.
 - [ ] (town wish, 2026-12-03) Elderly residents sit on low boundary walls carving willow whistles and hand them to passing children, who test them with three high trills before pocketing them and trotting on.
 - [ ] (town wish, 2026-12-04) Residents approaching market stalls count copper coins in their palms, and if they find themselves two pennies short, they step aside to search under nearby bench planks before returning to complete the purchase.
+- [ ] (town wish, 2026-12-04) Residents short of lunch money collect empty glass deposit bottles from beside the street bins, carrying three at a time to the bakery back door to collect their copper refund.
