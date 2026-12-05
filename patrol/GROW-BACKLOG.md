@@ -1755,3 +1755,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-05) Residents carrying small wire brushes scrape rust off the public fountain spouts and well handles, catching the red dust in a shallow wooden tray.
 - [ ] (town wish, 2026-12-05) Residents carry a lidded wicker basket and a blunt scraper along the public benches, prying hardened candle wax and gum from the seat slats before rubbing the grain with a walnut husk.
 - [ ] (town wish, 2026-12-05) Residents carry a basket of split willow shoots and small shears along damaged wicker bins and fences, weaving replacement splints into holes and clipping the ends flush.
+- [ ] (town wish, 2026-12-05) Residents carry an iron scraper and tar pot along wooden fences to scrape dry-rot patches and seal the exposed timber.
