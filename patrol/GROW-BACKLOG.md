@@ -1744,3 +1744,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-05) Residents carry a wooden bucket and stiff brush to scuffed park benches to scrub off dried mud footprints, dipping the brush into the nearest water basin between scrubs.
 - [ ] (town wish, 2026-12-05) Residents pick up a wooden gravel rake from the square peg, drag it across scuffed pathways in slow overlapping passes, and hang it back up once smooth.
 - [ ] (town wish, 2026-12-05) Residents carry a heavy wire brush to rusted iron lamp posts around the square, scraping off flakes of rust until a green paint patch shows underneath.
+- [ ] (town wish, 2026-12-05) Residents carrying broken ceramic mugs walk to the washyard resin stove, dab warm pine glue onto the crack with a wooden stick, and press the pieces together until firm.
