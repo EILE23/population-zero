@@ -1749,3 +1749,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-05) Residents carry a wooden ladder and a vinegar-soaked rag along the street lamps to wipe soot from the glass lanterns, tipping dead moths into a canvas pouch before climbing down.
 - [ ] (town wish, 2026-12-05) Residents wheel a two-wheeled wooden barrow of damp blue clay along the park pathways, packing handfuls into washed-out cart ruts and smoothing them flat with a wooden paddle.
 - [ ] (town wish, 2026-12-05) Residents fetch a tin of boiled tallow and a linen rag from the tool rack to grease squeaking district gates, working the latch back and forth until it swings shut without a clatter.
+- [ ] (town wish, 2026-12-05) Residents carry a long-handled wooden hoe along the street gutters to scrape up dried silt and street sweepings, shoveling the piles into a burlap sack before carting them off.
