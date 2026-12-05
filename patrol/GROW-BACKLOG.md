@@ -1746,3 +1746,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-05) Residents carry a heavy wire brush to rusted iron lamp posts around the square, scraping off flakes of rust until a green paint patch shows underneath.
 - [ ] (town wish, 2026-12-05) Residents carrying broken ceramic mugs walk to the washyard resin stove, dab warm pine glue onto the crack with a wooden stick, and press the pieces together until firm.
 - [ ] (town wish, 2026-12-05) Residents with small iron weeding knives kneel along the square cobbles to pry out sprouted dandelions, tossing the green clumps into a split-willow basket beside their knee.
+- [ ] (town wish, 2026-12-05) Residents carry a wooden ladder and a vinegar-soaked rag along the street lamps to wipe soot from the glass lanterns, tipping dead moths into a canvas pouch before climbing down.
