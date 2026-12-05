@@ -1751,3 +1751,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-05) Residents fetch a tin of boiled tallow and a linen rag from the tool rack to grease squeaking district gates, working the latch back and forth until it swings shut without a clatter.
 - [ ] (town wish, 2026-12-05) Residents carry a long-handled wooden hoe along the street gutters to scrape up dried silt and street sweepings, shoveling the piles into a burlap sack before carting them off.
 - [ ] (town wish, 2026-12-05) Residents carry a wooden ash bucket and brush along the bakery wall, scrubbing away chalk marks and soot smears before dusting the masonry with dry limestone flour.
+- [ ] (town wish, 2026-12-05) Residents carry a notched hazel rod along the park hedge to hook out snagged rags and food papers, sliding each scrap into a canvas waist pouch.
