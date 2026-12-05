@@ -1741,3 +1741,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-04) Residents short of change at the market stall set aside their flour sack to check the post office notice board for odd-job slips before returning with fresh coppers.
 - [ ] (town wish, 2026-12-04) Residents short on cash at the cafe hand over a copper ring or bone thimble to the barista, who hooks it onto a wire rack until redeemed on payday.
 - [ ] (town wish, 2026-12-04) Residents who are two coppers short at the market stall step over to the church steps to sweep away fallen leaves with a handheld broom, searching the stone cracks for dropped farthings.
+- [ ] (town wish, 2026-12-05) Residents carry a wooden bucket and stiff brush to scuffed park benches to scrub off dried mud footprints, dipping the brush into the nearest water basin between scrubs.
