@@ -1757,3 +1757,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-05) Residents carry a basket of split willow shoots and small shears along damaged wicker bins and fences, weaving replacement splints into holes and clipping the ends flush.
 - [ ] (town wish, 2026-12-05) Residents carry an iron scraper and tar pot along wooden fences to scrape dry-rot patches and seal the exposed timber.
 - [ ] (town wish, 2026-12-06) Residents build a sunken wooden skittle lane behind the bowling green where players reset hardwood pins, throw heavy boxwood cheeses, and invite passersby to take the next bowl.
+- [ ] (town wish, 2026-12-06) Residents open a timber-framed boules court with a raked gravel pitch beside the park where players roll grooved steel boules toward a jack, marking scores with pegs on a cedar post, and humans can step in to toss the th
