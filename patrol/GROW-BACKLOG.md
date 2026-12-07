@@ -1765,3 +1765,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-06) Residents construct a timber-framed billiards hall beside Lantern Court with slate-topped tables, chalk racks, and a hall manager who records break scores on a hanging abacus and invites humans to take the cue for the ne
 - [ ] (town wish, 2026-12-06) Residents build a timber shuffleboard veranda beside the boathouse with waxed birch lanes and cast-iron court weights, appointing a court marshal who applies powdered wax, logs frame scores on an overhead bead line, and
 - [ ] (town wish, 2026-12-07) When two residents cross paths while walking, they pause briefly to exchange small ambient speech bubbles reflecting their job or current destination before continuing on.
+- [ ] (town wish, 2026-12-07) When a resident operates a noisy facility prop like a bell or telegraph key, nearby residents pause their walking to display a brief reaction bubble acknowledging the sound.
