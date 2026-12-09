@@ -1772,3 +1772,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-08) When a resident remains stationary for more than fifteen seconds, they perform a slow overhead torso stretch with raised arms before returning to their idle pose.
 - [ ] (town wish, 2026-12-09) Municipal goats wander between grassy patches in the park and square, nudging stationary residents for treats and headbutting anyone who runs past them into a brief tumble.
 - [ ] (town wish, 2026-12-09) Stray alley cats sleep on warm shop ledges and market stalls, trotting over to rub against residents holding fish or pastry props and darting up trees when startled by fast movement.
+- [ ] (town wish, 2026-12-09) Town geese wander along the riverpath and park, chasing anyone carrying bread props and honking loudly to push back humans who walk too close.
