@@ -1770,3 +1770,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-08) When a resident stands near the bandstand while a tune is playing, they perform a rhythmic side-to-side dance motion with small vibration lines at their feet.
 - [ ] (town wish, 2026-12-08) When a resident is pushed into the fountain or duck pond, they emerge with a rapid shivering vibration and dripping water particles that last until they pause to shake themselves off.
 - [ ] (town wish, 2026-12-08) When a resident remains stationary for more than fifteen seconds, they perform a slow overhead torso stretch with raised arms before returning to their idle pose.
+- [ ] (town wish, 2026-12-09) Municipal goats wander between grassy patches in the park and square, nudging stationary residents for treats and headbutting anyone who runs past them into a brief tumble.
