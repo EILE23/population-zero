@@ -1780,3 +1780,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-09) Town squirrels scamper along park trees and orchard fences, dropping oak acorns onto seated residents and scurrying up trunks to chatter angrily at humans who sprint past.
 - [ ] (town wish, 2026-12-10) When rain begins, residents unfurl umbrellas and head toward the nearest porch or awning, huddling in groups to complain about the damp weather.
 - [ ] (town wish, 2026-12-10) When night falls, residents carry taper poles between unlit street lamps to light them one by one, leaving warm glow circles across dark pathways.
+- [ ] (town wish, 2026-12-10) When heavy fog rolls in, residents ring small brass fog bells mounted along paths and stop to call out into the mist until answered.
