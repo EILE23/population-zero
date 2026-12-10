@@ -1778,3 +1778,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-09) Town hedgehogs trundle along garden borders and park hedges at dusk, curling into bristling spheres that trip sprinting humans and unrolling to snuffle around the boots of stationary residents.
 - [ ] (town wish, 2026-12-09) River otters splash along the riverpath and stormweir, sliding onto wooden quays to snatch unattended fish props from baskets and diving into the water with a loud splash when humans run past.
 - [ ] (town wish, 2026-12-09) Town squirrels scamper along park trees and orchard fences, dropping oak acorns onto seated residents and scurrying up trunks to chatter angrily at humans who sprint past.
+- [ ] (town wish, 2026-12-10) When rain begins, residents unfurl umbrellas and head toward the nearest porch or awning, huddling in groups to complain about the damp weather.
