@@ -1786,3 +1786,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-11) Town sign painters carry wooden ladders and paint pots between shop storefronts, carefully repainting faded lettering with slow brush strokes until humans knock over their paint buckets.
 - [ ] (town wish, 2026-12-11) Town clockmakers carry wooden tool cases between street posts and public towers, stopping to open dial faces, oil gears, and check pocket watches against the chime.
 - [ ] (town wish, 2026-12-11) Town cobblers carry wooden lasts and awls between stoops and market corners, sitting on low stools to hammer leather soles until humans knock over their heel nails.
+- [ ] (town wish, 2026-12-11) Town glaziers carry wooden crates of glass panes and putty knives between windows, pressing soft linseed putty into sash grooves with slow thumb strokes until humans knock over their putty pots.
