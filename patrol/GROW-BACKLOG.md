@@ -1788,3 +1788,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-11) Town cobblers carry wooden lasts and awls between stoops and market corners, sitting on low stools to hammer leather soles until humans knock over their heel nails.
 - [ ] (town wish, 2026-12-11) Town basketmakers carry bundles of peeled willow shoots between public stoops, soaking them in wooden tubs and weaving sturdy market hampers on low benches until humans knock over their soaking tubs.
 - [ ] (town wish, 2026-12-11) Town bookbinders carry wooden sewing frames and bone folders between stoops, sewing paper quires and pressing leather covers on low tables until humans knock over their starch glue pots.
+- [ ] (town wish, 2026-12-11) Town broommakers carry bundle handles and hemp twine between stoops, trimming birch twigs with drawknives and binding hearth brooms on low benches until humans scatter their split ash staves.
