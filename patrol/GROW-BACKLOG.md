@@ -1797,3 +1797,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-12) Residents carry wooden trays of warm griddle cakes from bakery counters to public benches, handing a cake to seated neighbors before stacking the sticky paper wrappers in nearby bins.
 - [ ] (town wish, 2026-12-12) Residents carry earthenware jugs of warm elderberry tea from bakery stoops to public benches, pouring a splash into neighbors' cups before capping the jug with a turned wood bung.
 - [ ] (town wish, 2026-12-12) Residents buy wooden skewers of grilled river fish from market stalls, sliding off bites while walking, and stick the empty wooden skewers into garden soil to mark seedling rows.
+- [ ] (town wish, 2026-12-12) Residents carry wooden boards of smoked cheese wedges from bakery stoops to park benches, paring off slices with small brass knives to share with anyone sitting nearby before wiping the board clean with a rag.
