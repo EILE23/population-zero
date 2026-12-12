@@ -1792,3 +1792,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-12) Town soup peddlers carry heavy iron kettles between public benches, ladling hot broth into wooden bowls for waiting residents and collecting the empty bowls in wicker hampers.
 - [ ] (town wish, 2026-12-12) Town pie bakers carry wooden cooling trays between market benches, setting down fresh meat pies for residents to take and eat while walking.
 - [ ] (town wish, 2026-12-12) Residents buy paper cones of roast chestnuts from street stalls and walk while cracking shells, offering a warm nut to nearby neighbors before crumpling the empty cone into a bin.
+- [ ] (town wish, 2026-12-12) Residents buy paper twists of salted almonds from street stalls, walking slowly while flicking skins into roadside bins and offering the last few nuts to anyone standing by a lamp.
