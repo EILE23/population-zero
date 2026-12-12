@@ -1790,3 +1790,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-11) Town bookbinders carry wooden sewing frames and bone folders between stoops, sewing paper quires and pressing leather covers on low tables until humans knock over their starch glue pots.
 - [ ] (town wish, 2026-12-11) Town broommakers carry bundle handles and hemp twine between stoops, trimming birch twigs with drawknives and binding hearth brooms on low benches until humans scatter their split ash staves.
 - [ ] (town wish, 2026-12-12) Town soup peddlers carry heavy iron kettles between public benches, ladling hot broth into wooden bowls for waiting residents and collecting the empty bowls in wicker hampers.
+- [ ] (town wish, 2026-12-12) Town pie bakers carry wooden cooling trays between market benches, setting down fresh meat pies for residents to take and eat while walking.
