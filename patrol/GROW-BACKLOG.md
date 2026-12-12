@@ -1793,4 +1793,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-12) Town pie bakers carry wooden cooling trays between market benches, setting down fresh meat pies for residents to take and eat while walking.
 - [ ] (town wish, 2026-12-12) Residents buy paper cones of roast chestnuts from street stalls and walk while cracking shells, offering a warm nut to nearby neighbors before crumpling the empty cone into a bin.
 - [ ] (town wish, 2026-12-12) Residents buy paper twists of salted almonds from street stalls, walking slowly while flicking skins into roadside bins and offering the last few nuts to anyone standing by a lamp.
-- [ ] (town wish, 2026-12-12) Residents buy earthenware bottles of ginger beer from stalls, popping the ceramic stoppers to share a sip with nearby neighbors before carrying the empties to a return crate.
+- [ ] (town wish, 2026-12-12) Residents carry wooden flagons of small beer from street stalls to nearby benches, taking long sips between chats and returning the empty flagons to crate racks.
