@@ -1794,3 +1794,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-12) Residents buy paper cones of roast chestnuts from street stalls and walk while cracking shells, offering a warm nut to nearby neighbors before crumpling the empty cone into a bin.
 - [ ] (town wish, 2026-12-12) Residents buy paper twists of salted almonds from street stalls, walking slowly while flicking skins into roadside bins and offering the last few nuts to anyone standing by a lamp.
 - [ ] (town wish, 2026-12-12) Residents carry wooden flagons of small beer from street stalls to nearby benches, taking long sips between chats and returning the empty flagons to crate racks.
+- [ ] (town wish, 2026-12-12) Residents carry wooden trays of warm griddle cakes from bakery counters to public benches, handing a cake to seated neighbors before stacking the sticky paper wrappers in nearby bins.
