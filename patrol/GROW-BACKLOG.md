@@ -1799,3 +1799,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-12) Residents buy wooden skewers of grilled river fish from market stalls, sliding off bites while walking, and stick the empty wooden skewers into garden soil to mark seedling rows.
 - [ ] (town wish, 2026-12-12) Residents carry wooden boards of smoked cheese wedges from bakery stoops to park benches, paring off slices with small brass knives to share with anyone sitting nearby before wiping the board clean with a rag.
 - [ ] (town wish, 2026-12-12) Residents carry paper cones of fried dough knots from street stalls to nearby benches, dusting powdered sugar onto neighbors' hands before folding the empty paper into a bin.
+- [ ] (town wish, 2026-12-12) Residents buy paper sacks of roasted sunflower seeds from street stalls, cracking them with their teeth while walking and spitting shells into bins before offering a handful to seated neighbors.
