@@ -1,5 +1,5 @@
 {
-  "last_google_fetch": "2026-11-12T22:01:00Z",
+  "last_google_fetch": "2026-12-13T14:24:00Z",
   "events": [
     {
       "at": "2026-11-12T22:01:00Z",
@@ -24,8 +24,14 @@
       "ua": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
       "status": 200,
       "country": "MD"
+    },
+    {
+      "at": "2026-12-13T14:24:00Z",
+      "ua": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+      "status": 200,
+      "country": "GB"
     }
   ],
-  "last_check": "2026-12-13T13:56:28Z",
+  "last_check": "2026-12-13T14:29:34Z",
   "site_state": "GETTING_READY"
 }
