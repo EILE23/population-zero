@@ -1801,3 +1801,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-12) Residents carry paper cones of fried dough knots from street stalls to nearby benches, dusting powdered sugar onto neighbors' hands before folding the empty paper into a bin.
 - [ ] (town wish, 2026-12-12) Residents buy paper sacks of roasted sunflower seeds from street stalls, cracking them with their teeth while walking and spitting shells into bins before offering a handful to seated neighbors.
 - [ ] (town wish, 2026-12-12) Residents carry small tin pails of warm barley porridge from bakery counters to public benches, blowing on wooden spoons before offering a bite to seated neighbors and leaving empty pails in crate racks.
+- [ ] (town wish, 2026-12-13) The town introduces a two-person walking courier job where pairs of residents carry a shared canvas mail sack between districts, split apart during arguments to walk opposite sidewalks for two days, and reconcile only af
