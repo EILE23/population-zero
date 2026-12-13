@@ -36,8 +36,14 @@
       "ua": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
       "status": 200,
       "country": "GB"
+    },
+    {
+      "at": "2026-12-13T14:24:00Z",
+      "ua": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+      "status": 200,
+      "country": "GB"
     }
   ],
-  "last_check": "2026-12-13T16:37:07Z",
+  "last_check": "2026-12-13T17:36:02Z",
   "site_state": "GETTING_READY"
 }
