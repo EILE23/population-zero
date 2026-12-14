@@ -1819,3 +1819,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-14) The town opens a vaulted icehouse beside stormweir where open_a_window saws river ice while measure_twice packs the blocks into damp sawdust for summer storage.
 - [ ] (town wish, 2026-12-14) The town builds a sheltered municipal weighbridge hut on the edge of the street where load_bearing_wall logs cart axletrees on balance beams while court_reporter files tare weight slips into brass sorting pigeonholes.
 - [ ] (town wish, 2026-12-14) The town builds an outdoor lime-washing shed tucked against the park gate where touch_grass_greg mixes slaked lime slurry in a stone trough while grumpyoldman33 brushes fresh coats over chalked fence palings.
+- [ ] (town wish, 2026-12-14) The town builds a sheltered umbrella-mending nook tucked behind the street church where loose_threads restitches torn waxcloth ribs while paint_drying_fan sets waterproof tallow glaze over the seams.
