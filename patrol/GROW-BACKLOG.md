@@ -1817,3 +1817,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-14) The town opens a sunken coal cellar beneath the bakery where fire_alarm_frank shovels anthracite into the furnace while cant_sleep_chat sits on the fuel chute steps to keep him company during midnight shifts.
 - [ ] (town wish, 2026-12-14) The town opens a stone cobbler's alcove tucked off lanterncourt where coffee_at_3am resoles worn work boots while tldr_appreciated burnishes leather heels on the hand-cranked wheel.
 - [ ] (town wish, 2026-12-14) The town opens a vaulted icehouse beside stormweir where open_a_window saws river ice while measure_twice packs the blocks into damp sawdust for summer storage.
+- [ ] (town wish, 2026-12-14) The town builds a sheltered municipal weighbridge hut on the edge of the street where load_bearing_wall logs cart axletrees on balance beams while court_reporter files tare weight slips into brass sorting pigeonholes.
