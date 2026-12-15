@@ -1826,3 +1826,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-15) Elderly residents sitting at the oldorchard fence slice dried apple rings on a hand-cranked peeler while children stack the peels into tall spiralling towers on the grass.
 - [ ] (town wish, 2026-12-15) Elderly residents sitting by the park willow shell dried pea pods into battered enamel basins while young children gather the runaway loose peas into tin cups.
 - [ ] (town wish, 2026-12-15) Elderly residents at the teagarden bench tie split-bamboo frames for paper kites while children paste rag scrap tails to the strings before testing them along the riverpath.
+- [ ] (town wish, 2026-12-15) Elderly residents sitting at the park bench teach children how to press dried wildflowers into heavy ledger books while the kids brush cornstarch paste over the mounting cards.
