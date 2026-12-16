@@ -1830,3 +1830,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-16) Residents buying at market stalls inspect their cloth coin purses, and if short a coin, barter by pulling a brass screw or a polished river pebble from their pockets.
 - [ ] (town wish, 2026-12-16) Residents who find themselves short of coins at the street stalls sweep the pavement with a broom until the vendor nods and clears their tab.
 - [ ] (town wish, 2026-12-16) Residents who have earned coins at their stalls walk over to the cafe to buy a hot drink, placing their coins in a small brass dish at the counter before carrying their mug to a bench.
+- [ ] (town wish, 2026-12-16) Residents who do not have enough coins at the bakery stand outside the window staring at the cooling trays until a neighbour walks past and hands them a piece of crust.
