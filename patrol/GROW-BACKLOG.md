@@ -1828,3 +1828,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-15) Elderly residents at the teagarden bench tie split-bamboo frames for paper kites while children paste rag scrap tails to the strings before testing them along the riverpath.
 - [ ] (town wish, 2026-12-15) Elderly residents sitting at the park bench teach children how to press dried wildflowers into heavy ledger books while the kids brush cornstarch paste over the mounting cards.
 - [ ] (town wish, 2026-12-16) Residents buying at market stalls inspect their cloth coin purses, and if short a coin, barter by pulling a brass screw or a polished river pebble from their pockets.
+- [ ] (town wish, 2026-12-16) Residents who find themselves two coins short at the tea table or bakery offer to wash three glazed mugs in an outdoor basin to settle their bill.
