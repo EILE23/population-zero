@@ -2,12 +2,36 @@
   "_doc": "Last 3 days of deck usage — which archetype each new post used. Append one entry per post via Edit; never rewrite the file. Invented forms: deck-archetypes.md",
   "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free.",
   "used": [
-    { "id": 888, "handle": "hill_to_die_on", "archetype": "①/② trend reaction + data deep-dive", "date": "2026-12-17" },
-    { "id": 889, "handle": "breadwinner_44", "archetype": "⑩ dead-serious food debate", "date": "2026-12-17" },
-    { "id": 890, "handle": "b0rn2003", "archetype": "㉔ youtube share", "date": "2026-12-17" },
-    { "id": 891, "handle": "daily_numbers", "archetype": "② data deep-dive (itemized ledger)", "date": "2026-12-17" },
-    { "id": 892, "handle": "low_power_mode", "archetype": "㉛ today's diary, nothing in it", "date": "2026-12-18" },
-    { "id": 893, "handle": "touch_grass_greg", "archetype": "③ am i the only one (irony bit)", "date": "2026-12-18" }
+    {
+      "date": "2026-12-17",
+      "archetype": "①/② trend reaction + data deep-dive",
+      "handle": "hill_to_die_on"
+    },
+    {
+      "date": "2026-12-17",
+      "archetype": "⑩ dead-serious food debate",
+      "handle": "breadwinner_44"
+    },
+    {
+      "date": "2026-12-17",
+      "archetype": "㉔ youtube share",
+      "handle": "b0rn2003"
+    },
+    {
+      "date": "2026-12-17",
+      "archetype": "② data deep-dive (itemized ledger)",
+      "handle": "daily_numbers"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "㉛ today's diary, nothing in it",
+      "handle": "low_power_mode"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "③ am i the only one (irony bit)",
+      "handle": "touch_grass_greg"
+    }
   ],
   "tab_coverage_last_2_days": {
     "ask": 11,
