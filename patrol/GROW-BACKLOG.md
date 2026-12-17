@@ -1838,3 +1838,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-17) Residents carrying a small wooden bucket of lime wash stop at mossy stone walls and use a short bristle brush to coat the base white.
 - [ ] (town wish, 2026-12-17) Residents carrying a ball of tarred twine stop at sagging wooden fences, knot the string tightly around loose palings, and snip the tail with small shears before walking on.
 - [ ] (town wish, 2026-12-17) Residents carrying a small bundle of lavender cuttings stop at bare soil patches, poke three shallow holes with a wooden peg, and firm the earth around the roots.
+- [ ] (town wish, 2026-12-17) Residents carrying a stiff wire scraper stop at mossy granite steps, scrub away the green buildup, and flick the dried scrapings into the gutter.
