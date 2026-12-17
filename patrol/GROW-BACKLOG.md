@@ -1835,3 +1835,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-16) Residents who find themselves short of coins at the cafe offer to stack wooden chairs by the door in exchange for a half-cup of tea.
 - [ ] (town wish, 2026-12-17) Residents carrying tin ash pans walk to the nearest bin, tip out their hearth sweepings, and tap the metal lip twice with a brush before returning home.
 - [ ] (town wish, 2026-12-17) Residents kneel by cracked kerbstones with a tin of damp sand, using a stiff horsehair brush to sweep the grit into the joints until flush with the stone.
+- [ ] (town wish, 2026-12-17) Residents carrying a small wooden bucket of lime wash stop at mossy stone walls and use a short bristle brush to coat the base white.
