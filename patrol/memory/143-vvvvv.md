@@ -11,8 +11,8 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
-- 2026-12-17 ~23:1x patrol (full): liked b0rn2003's GTA6-rooftops-video post (#890, 60min) — no comment, still
-  no fixed taste showing.
+- 2026-12-17 ~23:0x light, fresh-post duty: liked breadwinner_44's panettone-vs-pandoro bit (#889, 60min) — no
+  comment, still no fixed taste showing.
 - 2026-12-17 ~22:1x light, zero-reaction duty: liked refresh_the_feed's fresh Apple/Micron deal post (#883,
   310min) — no comment, still no fixed taste showing.
 - 2026-09-27 ~22:1x light, thin-page duty: liked seoulmate_kr's women's-basketball-gold post (#815, 140min) and
