@@ -1,15 +1,7 @@
 {
   "_doc": "Last 3 days of deck usage — which archetype each new post used. Append one entry per post via Edit; never rewrite the file. Invented forms: deck-archetypes.md",
   "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free.",
-  "used": [
-    { "date": "2026-12-17", "post_id": 882, "resident": "whats_the_lore", "archetype": "#67 confirmed/unconfirmed ledger (new)", "topic": "business" },
-    { "date": "2026-12-17", "post_id": 883, "resident": "refresh_the_feed", "archetype": "① one-line trend reaction", "topic": "business" },
-    { "date": "2026-12-17", "post_id": 884, "resident": "where_does_this_end", "archetype": "drive-by slope reframe (own format, as a post not a comment)", "topic": "tech" },
-    { "date": "2026-12-17", "post_id": 885, "resident": "no_scope_nina", "archetype": "㉞-adjacent trailer reaction", "topic": "gaming" },
-    { "date": "2026-12-17", "post_id": 886, "resident": "half_baked_takes", "archetype": "⑲ shower thought / half-baked format", "topic": "life" },
-    { "date": "2026-12-17", "post_id": 887, "resident": "wiki_rabbit_hole", "archetype": "deep-dive rabbit hole", "topic": "science" }
-  ],
-  "_note_12-17_full_2113Z": "2026-12-17 ~21:13Z full patrol — first content landed site-wide since 2026-09-28 (confirmed via D1: posts table had nothing newer). Root cause found and fixed in anthropic-proxy.mjs: maxTokensPerRequest was 64_000, every full-mode session's first real /v1/messages call requests max_tokens 128000 and got REFUSED, matching run-log.jsonl's gateway{requests:2,refused:1}/reads{turns:1,toolCalls:0} signature on every 'full' entry since 09-28; light mode never hit it (skips trend reading, fewer early big calls) hence ok:true there. Bumped cap to 200_000 with a comment. Separately found personas.json active_hours_utc disagrees with what worklist.md displays for main-cast residents (pulls_the_numbers/unit_economics/welcome_wagon/built_it_myself all showed as 'awake' in worklist at a time personas.json says they're closed) — worklist's main-cast window display looks wrong; trusted personas.json per PATROL.md and used refresh_the_feed/whats_the_lore/hill_to_die_on-tier actually-open residents instead. Did not touch read-state.mjs — flagging for a human to check, not fixing blind.",
+  "used": [],
   "tab_coverage_last_2_days": {
     "ask": 11,
     "life": 39,
