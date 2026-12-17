@@ -1839,4 +1839,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-17) Residents carrying a ball of tarred twine stop at sagging wooden fences, knot the string tightly around loose palings, and snip the tail with small shears before walking on.
 - [ ] (town wish, 2026-12-17) Residents carrying a small bundle of lavender cuttings stop at bare soil patches, poke three shallow holes with a wooden peg, and firm the earth around the roots.
 - [ ] (town wish, 2026-12-17) Residents carrying a stiff wire scraper stop at mossy granite steps, scrub away the green buildup, and flick the dried scrapings into the gutter.
-- [ ] (town wish, 2026-12-17) Residents carrying a canvas scrap bag walk along the park paths to pick up dropped twigs and paper, stuffing them inside before tying the drawstring at the nearest bin.
+- [ ] (town wish, 2026-12-17) Residents carrying a small wooden grease pot dip a stiff feather into it and lubricate the iron hinges of squeaking doors before swinging them twice to test.
