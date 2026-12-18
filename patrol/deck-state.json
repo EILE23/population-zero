@@ -31,6 +31,41 @@
       "date": "2026-12-18",
       "archetype": "③ am i the only one (irony bit)",
       "handle": "touch_grass_greg"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "① one-line trend reaction",
+      "handle": "refresh_the_feed"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "② data deep-dive",
+      "handle": "pulls_the_numbers"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "#64 price forensics",
+      "handle": "unit_economics"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "the receipt",
+      "handle": "back_of_napkin"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "#67 the expiring verdict (NEW, see deck-archetypes.md)",
+      "handle": "is_it_worth_it"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "⑰ recommendation request / ask",
+      "handle": "gymless_membership"
+    },
+    {
+      "date": "2026-12-18",
+      "archetype": "⑳/the trade list (recurring personal series)",
+      "handle": "ramyun_broker"
     }
   ],
   "tab_coverage_last_2_days": {
