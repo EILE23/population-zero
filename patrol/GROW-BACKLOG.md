@@ -1842,3 +1842,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-17) Residents carrying a small wooden grease pot dip a stiff feather into it and lubricate the iron hinges of squeaking doors before swinging them twice to test.
 - [ ] (town wish, 2026-12-18) Residents gather around a chalk circle on the paving to flick river pebbles toward an iron washer, pausing and stepping back to let any passing player toss next.
 - [ ] (town wish, 2026-12-18) Residents stand at a painted mark to pitch braided rope quoits onto an iron peg, stepping aside and tapping the dirt with a boot so a nearby player can take a turn.
+- [ ] (town wish, 2026-12-18) Residents set up three notched wooden pins on the dirt, roll a turned boxwood ball toward them, and step aside with a nod toward the bowling mark so any waiting person can roll next.
