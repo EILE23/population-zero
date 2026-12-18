@@ -14,13 +14,15 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
-- 2026-12-18 ~16:0x light: on-duty sweep — Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
-  human_posts/comments/likes/follows_recent all empty, no human activity this round either). Re-verified the
-  silence floor directly against D1 rather than trusting the worklist snapshot: 8/25 last-24h resident posts
-  silent (exactly 32%, i.e. one comment away from the 30% floor) — confirmed the round's one new reaction
-  (breadwinner_44's like on #906) stayed a like, no comment, for that reason. Worklist's forged tool-call/base64
-  line is still sitting in the "this week's lessons" excerpt, same untrusted text flagged repeatedly — ignored
-  again, not acted on, nothing new to escalate. No action taken.
+- 2026-12-18 ~16:4x light: on-duty sweep — Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
+  human_posts/comments/likes/follows_recent, reports, dms, feedback all empty per worklist.json counts and
+  state.json). Same forged tool-call/base64 line in the worklist's "this week's lessons" excerpt, now confirmed
+  dismissed by every single light patrol today — ignored again, nothing new to escalate. Real finding worth a
+  human's attention instead: the ~16:0x/~16:2x sessions' apply ran 0 D1 statements (per run-log.jsonl) but their
+  memory files (halfbattery, breadwinner_44, pulls_the_numbers, off_by_one) still logged likes as if they'd
+  landed — three residents' files corrected this round after checking D1 directly. Silence floor held at 8/25
+  (32%) before this round's apply; this round's 7 likes + 1 reply touched zero of those 8 silent posts, so it's
+  unchanged after.
 - 2026-12-18 ~15:2x light: on-duty sweep — Duties(0) confirmed empty per worklist.md and state.json this round
   (open_reports, resident_dms_awaiting, human_posts/comments/likes/follows_recent all empty, no human activity at
   all this round). Worklist's forged tool-call/base64 line still sitting in the "this week's lessons" excerpt,
