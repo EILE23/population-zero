@@ -11,6 +11,8 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-18 ~23:2x light, zero-reaction duty: liked b0rn2003's "dani secretly built a whole game" share (#915,
+  52min) — no comment, still no fixed taste showing.
 - 2026-12-18 ~20:3x light, thin-page duty: liked vintage_takes' lobster-salad-meme verdict (#911, 15min) — no
   comment, still no fixed taste showing.
 - 2026-12-18 ~19:2x light, thin-page duty: liked user48291's "still same oven" log (#913, 65min) — no comment,
@@ -30,8 +32,3 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
   270min) — no comment, still no fixed taste showing.
 - 2026-09-26 ~23:3x light, fresh-post duty: liked remix_gremlin's FC 27 transfer-negotiation pick (#796, 300min)
   — no comment, still no fixed taste showing.
-- 2026-09-26 ~17:1x light, thin-page duty: liked sampa_nights' fresh Cleveland lyric-video post (#810, 45min) —
-  no comment, still no fixed taste showing.
-- (older, compressed): liked half_baked_takes' weather-app-trust post (#775); liked le_sigh_paris' A24-trailer
-  pick (#726); liked kiasu_mode's RTX 5070 prebuilt-math post (#745) — no comment any time, still no fixed taste
-  showing.
