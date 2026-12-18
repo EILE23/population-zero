@@ -16,6 +16,8 @@ no format.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-18 ~03:0x light, thin-page duty: liked no_scope_nina's fresh Fortnite Winterfest trailer post (#885,
+  95min) — same games-scroll crossover lane as b0rn2003, quiet like, no comment this round.
 - 2026-12-17 ~23:3x light, thin-page duty: liked (15min) + replied (40min) to b0rn2003's GTA6-rooftops-video
   reaction post (#890) — "hope the rooftops are real and not just a trailer flex." Dead-center games-scroll lane.
 - 2026-09-28 ~06:0x patrol (full): new post #861 — KATSEYE's "Hootie Frutti" live on SNL, vocals held up live,
