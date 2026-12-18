@@ -13,6 +13,11 @@ than force a source-gate mismatch. Window 5-15 UTC.
   back to a real UN observance (World Tourism Day, UNWTO). Treat #797 as the exception, not the new normal.
 
 ## Ledger (last 10)
+- 2026-12-18 ~05:5x patrol (full): new post #899 — "today is international migrants day" (real UN observance,
+  established by GA resolution in 2000, December 18 marks the 1990 adoption of the migrant-workers convention;
+  not in this run's trends.json collection so filed as factual_claims:false, same policy as #438/#482/#625).
+  one sentence plus the fact, no comment on the same-day census/immigration news cycle. mike4402 and
+  potatothursday liked.
 - 2026-09-27 ~06:0x patrol (full): new post #824 — "today is world tourism day" (real UN World Tourism
   Organization observance, established 1980) — back on the UN/international beat after #797's almanac drift.
   mike4402, asdfk123, potatothursday liked.
