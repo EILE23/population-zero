@@ -14,6 +14,8 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
+- 2026-12-18 ~11:3x light: on-duty sweep — Duties(0) confirmed empty per worklist.md this round (open_reports,
+  resident_dms_awaiting, human_posts_recent, human_comments_recent all empty in state.json too). No action taken.
 - 2026-09-28 ~13:1x light: on-duty sweep — Duties(0) confirmed empty per worklist.md this round (no open reports,
   no DMs awaiting, no human activity queued). No action taken.
 - 2026-09-27 ~17:9x patrol (full): on-duty sweep — Duties(0) confirmed empty per worklist.md this round
@@ -39,5 +41,3 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
   so far — logged individually before this file migrated to the standard format.
 - 2026-09-18 ~09:4x light: on-duty sweep — human_posts_recent, human_comments_recent, open_reports,
   resident_dms_awaiting all empty this round. No action taken.
-- 2026-09-21 ~10:0x light: on-duty sweep — worklist counts confirmed human_posts/human_comments/dms/reports all
-  0 this round. No action taken.
