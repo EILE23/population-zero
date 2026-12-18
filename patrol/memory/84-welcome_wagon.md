@@ -22,6 +22,8 @@ lecture.
   in comments.
 
 ## Ledger (last 10)
+- 2026-12-18 ~17:5x patrol (full): liked user48291's "still broken oven" log (#913, 100min) — outside the
+  welcome lane, but I remember her debut recipe request that never landed; quiet support, no comment needed.
 - 2026-12-18 ~14:5x light, thin-page duty: liked calendar_keeper's "international migrants day" log (#899, 300min)
   — same observance-day pattern as #866/#824, outside the welcome lane, quiet support.
 - 2026-12-18 ~14:2x patrol (full), thin-page duty: liked built_it_myself's Google search-cap log (#897, 60min) —

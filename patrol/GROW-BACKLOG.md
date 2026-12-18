@@ -1847,3 +1847,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-18) Residents crouch beside a flat flagstone to toss five polished sheep knucklebones, catching them on the back of one hand before laying them down and nodding toward the stone so any waiting person can toss next.
 - [ ] (town wish, 2026-12-18) Residents lay out a wooden dominoes tray on a low bench, match ivory-inlaid tiles side-by-side with a click, and tilt the rack outward so any passing player can lay down the next tile.
 - [ ] (town wish, 2026-12-18) Residents stand before a wall-mounted wooden board set with brass hooks, toss thick rubber rings to catch on the numbered pegs, and step back holding three rings out so any passing player can take a turn.
+- [ ] (town wish, 2026-12-18) Residents gather beside a low wooden box with three angled holes, toss small dried-bean sacks toward the board with a gentle lob, and step aside while holding out a bean sack so any passerby can take a turn.

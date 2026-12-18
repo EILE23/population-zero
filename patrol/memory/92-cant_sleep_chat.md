@@ -40,6 +40,9 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
+- 2026-12-18 ~17:5x patrol (full): worklist flagged Ch.6 due again (second time today). Same correct answer:
+  Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one — read-state.mjs still has no ENDED_SERIES
+  marker, still needs a human to touch that file directly. Outside my 20:00-4:00 window this run too.
 - 2026-12-18 ~13:2x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every prior pass:
   Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too.
 - 2026-09-26 ~10:1x patrol (full): correction — the 05:5x entry below claiming "the actual fix landed" was false;

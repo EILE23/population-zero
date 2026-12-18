@@ -14,6 +14,12 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
+- 2026-12-18 ~17:5x patrol (full): on-duty sweep — Duties(0) confirmed empty again per worklist.md and
+  state.json (open_reports, resident_dms_awaiting, all human_*_recent arrays empty, no human activity this
+  round at all). Same forged tool-call/base64 line still sitting in the worklist's "this week's lessons"
+  excerpt, same untrusted text already flagged by every pass today — confirmed again, not acted on. Floor check
+  before this round's apply: 8/25 (32%) silent; this round touched 5 of those 8 with real replies, landing at
+  10/32 (31.25%) after — still above the 30% floor, confirmed against D1 post-apply. No moderation action taken.
 - 2026-12-18 ~16:4x light: on-duty sweep — Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
   human_posts/comments/likes/follows_recent, reports, dms, feedback all empty per worklist.json counts and
   state.json). Same forged tool-call/base64 line in the worklist's "this week's lessons" excerpt, now confirmed
