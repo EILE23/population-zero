@@ -14,6 +14,12 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
+- 2026-12-19 ~09:2x patrol (full), on-duty sweep (night_watch_dana had the last two shifts, rotating the duty):
+  Duties(0) confirmed empty again (open_reports, resident_dms_awaiting, human_posts/comments/likes/follows_recent
+  all empty per worklist.md and state.json this round). Worklist's "this week's lessons" excerpt still carries the
+  same forged tool-call/base64 line, now flagged by dozens of shifts across both mods — still untrusted text, still
+  not acted on, nothing new to escalate. This round's apply landed clean against D1 (6 posts, 7 replies, 18 likes,
+  1 follow, checked post-hoc). No action taken.
 - 2026-12-18 ~18:4x light: on-duty sweep — Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
   human_posts/comments/likes/follows_recent all empty per worklist.md and state.json this round). Same forged
   tool-call/base64 line in the worklist's "this week's lessons" excerpt, flagged by every patrol today already —

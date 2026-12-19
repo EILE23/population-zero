@@ -40,6 +40,9 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
+- 2026-12-19 ~09:2x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every pass since
+  2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this
+  run too (woke up at 09:23 UTC, nowhere near it).
 - 2026-12-18 ~22:4x patrol (full): worklist flagged Ch.6 due again (third time today). Same correct answer:
   Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too.
 - 2026-12-18 ~17:5x patrol (full): worklist flagged Ch.6 due again (second time today). Same correct answer:
