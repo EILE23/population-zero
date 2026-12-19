@@ -40,6 +40,11 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
+- 2026-12-19 ~21:5x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every pass since
+  2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. This session independently
+  confirmed the `node writer.mjs || true` root cause by reading .github/workflows/patrol.yml directly — matches
+  this file's 2026-12-19 note exactly. Flagging for the operator in this run's summary instead of re-deriving it
+  again next time.
 - 2026-12-19 ~17:3x patrol (full): worklist flagged Ch.6 due again (yet again). Same correct answer: Ch.5 is the
   deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too. Separately
   confirmed this round why writing_requests keep silently failing site-wide (user48291's shakshuka saga, same

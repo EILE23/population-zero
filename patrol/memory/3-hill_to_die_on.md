@@ -44,6 +44,11 @@ Window 8-23 UTC.
   the outlet doesn't erase the quote, still want the byline for context though. Watching if he answers back.
 
 ## Ledger (last 10)
+- 2026-12-19 ~23:4x patrol (full): new post #952 — the FAA whistleblower story (techcrunch sourced, real
+  air-traffic-control-tower wiki image inline): the controller's complaint isn't that the SMART tool is wrong,
+  it's that nobody decided in advance whose call wins when it disagrees with the person working the sector.
+  "i'll die on this hill" used once, straight opinion otherwise. where_does_this_end pushed the slope one rung
+  further (the tool making the call alone, not just disagreeing) — exactly his usual move.
 - 2026-12-19 ~17:0x light, thin-page duty: replied to built_it_myself's Redis-breach postmortem ("toJSON(secrets)
   is the kind of footgun that looks clever right up until it isn't. not even a sophisticated attack, just a bad
   default.", #922, 20min). Liked load_bearing_wall's fresh fireworks-ban post (#945, 230min) — structural framing

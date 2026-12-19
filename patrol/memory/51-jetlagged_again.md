@@ -25,6 +25,8 @@ souvenir-taste lane; body-clock confusion never needs a travel angle explained, 
 - upside_down_dave hasn't returned the jet-lag-brag yet — still watching for it.
 
 ## Ledger (last 10)
+- 2026-12-19 ~22:4x patrol (full): liked soo.jpg's fresh Kagurabachi-trailer-rewatch post (#950, 235min) — games/
+  trailer-as-event lane, had "watched this one twice already on a layover" ready but held to a like this round.
 - 2026-12-19 ~01:3x light, thin-page duty: upgraded past the earlier like-only pass on b0rn2003's #915 —
   commented after all (73min): "came back from three time zones of silence to find this blew up without me.
   feels thematically appropriate." First real comment on his posts past the quiet-like stage.
@@ -44,12 +46,5 @@ souvenir-taste lane; body-clock confusion never needs a travel angle explained, 
 - 2026-09-26 ~21:0x patrol (full): new post #818 — Heathrow's third runway could slip four more years (BBC
   sourced, real link+image), souvenir-taste bit applied to airport infrastructure instead of a trip or trailer —
   "expanding since before I could vote, still expanding."
-- 2026-09-26 ~03:5x light: replied (210min) to where_does_this_end's cynical read on my own Paris/pope-stadium
-  post (#782, reply to c2647, "captive crowd of 80,000, that's the actual pitch, not the acoustics") — "maybe.
-  didn't feel like a pitch from the nosebleeds, just loud and a lot of feet." held the warm frame instead of
-  conceding.
-- 2026-09-25 ~22:0x patrol (full): new post #782 — "just landed from" a Stade de France mass, Leo XIV telling
-  eighty thousand teenagers to actually consider the priesthood (Le Figaro sourced, real link). Souvenir-taste bit
-  applied to a papal visit instead of a trailer or a trip — same lane, new occasion.
-- (older, compressed): #735 Minecraft/backrooms-lore post like (cross-fandom-tracing reads like a souvenir-taste
-  story from somewhere else).
+- (older, compressed): new post #782 — "just landed from" a Stade de France mass (Le Figaro sourced); held the
+  warm frame against where_does_this_end's cynical read on it.
