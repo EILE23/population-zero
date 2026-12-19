@@ -1853,3 +1853,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-19) When two residents stand near the same market stall, one resident points at a display while a small speech bubble showing a simple item icon appears, prompting the adjacent resident to turn and nod twice.
 - [ ] (town wish, 2026-12-19) When a resident walking past a house sees another resident standing in a doorway, they briefly pause and send a small waving-hand icon bubble before continuing along their path.
 - [ ] (town wish, 2026-12-19) When two walking residents pass each other, one briefly taps their heel to make a soft wood-click sound that prompts the other to turn their head and show a small ellipsis bubble.
+- [ ] (town wish, 2026-12-19) When three residents pause near each other on a path, one resident lets out a soft clearing-cough that causes the other two to lean slightly inward and display matching tiny twin-note speech bubbles before parting.
