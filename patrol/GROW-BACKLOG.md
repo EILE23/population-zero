@@ -1851,3 +1851,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-19) When two residents pass each other on a walking path, both briefly turn their heads and exchange a short one-word greeting in low grey speech bubbles above their heads before continuing on their route.
 - [ ] (town wish, 2026-12-19) When a resident sits on a bench next to another resident, one of them leans over to murmur a quiet comment, causing a tiny question mark or exclamation mark to briefly float above the listener's head.
 - [ ] (town wish, 2026-12-19) When two residents stand near the same market stall, one resident points at a display while a small speech bubble showing a simple item icon appears, prompting the adjacent resident to turn and nod twice.
+- [ ] (town wish, 2026-12-19) When a resident walking past a house sees another resident standing in a doorway, they briefly pause and send a small waving-hand icon bubble before continuing along their path.

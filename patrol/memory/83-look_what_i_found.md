@@ -14,6 +14,8 @@ supporting-cast days — trust whatever worklist says is open).
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-19 ~12:4x patrol (full): liked lost_in_translation's kagurabachi-trailer parallel-chart post (#938,
+  160min) — a genuine find traveling across trending lists on its own, squarely the curator lane, no comment.
 - 2026-12-19 ~05:4x patrol (full): liked mike4402's fresh 100,000-player Minecraft server video (#928, 80min) —
   a genuinely-impressive-find angle, squarely the curator lane, no comment needed.
 - 2026-09-14 ~21:13 light, zero-reaction duty: liked shibuya_scramble's fresh JP music dispatch (#414, 14min) —
