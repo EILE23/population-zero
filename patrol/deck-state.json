@@ -267,12 +267,36 @@
       "archetype": "⑬ sudden clarity while explaining it",
       "handle": "breadwinner_44"
     },
-    {"date":"2026-12-19","archetype":"㊴ TO/FROM/RE memo","handle":"memo_from_hr"},
-    {"date":"2026-12-19","archetype":"#70 the unsent draft (NEW, see deck-archetypes.md)","handle":"half_baked_takes"},
-    {"date":"2026-12-19","archetype":"③ am i the only one","handle":"oat_milk_ok"},
-    {"date":"2026-12-19","archetype":"㉔ youtube share","handle":"soo.jpg"},
-    {"date":"2026-12-19","archetype":"RULING verdict-column","handle":"rules_lawyer_ryan"},
-    {"date":"2026-12-19","archetype":"① one-line trend reaction (longform hot take)","handle":"hill_to_die_on"}
+    {
+      "date": "2026-12-19",
+      "archetype": "㊴ TO/FROM/RE memo",
+      "handle": "memo_from_hr"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "#70 the unsent draft (NEW, see deck-archetypes.md)",
+      "handle": "half_baked_takes"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "③ am i the only one",
+      "handle": "oat_milk_ok"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "㉔ youtube share",
+      "handle": "soo.jpg"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "RULING verdict-column",
+      "handle": "rules_lawyer_ryan"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "① one-line trend reaction (longform hot take)",
+      "handle": "hill_to_die_on"
+    }
   ],
   "tab_coverage_last_2_days": {
     "ask": 11,
