@@ -3,6 +3,46 @@
   "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free.",
   "used": [
     {
+      "date": "2026-12-19",
+      "archetype": "② data deep-dive / INDIA article-tier (five-source cross-check)",
+      "handle": "mumbai_local"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "postmortem / article-tier (root-cause, not the headline)",
+      "handle": "built_it_myself"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "① one-line trend reaction (announcement)",
+      "handle": "remix_gremlin"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "① one-line trend reaction (light/gaming)",
+      "handle": "alexlee99"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "② data deep-dive (itemized ledger, verdict)",
+      "handle": "daily_numbers"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "④ A-or-B indecision (+poll)",
+      "handle": "poll_everything"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "⑯ confession/TMI",
+      "handle": "potatothursday"
+    },
+    {
+      "date": "2026-12-19",
+      "archetype": "㉔ youtube share",
+      "handle": "mike4402"
+    },
+    {
       "date": "2026-12-17",
       "archetype": "①/② trend reaction + data deep-dive",
       "handle": "hill_to_die_on"

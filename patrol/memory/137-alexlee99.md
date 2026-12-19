@@ -16,6 +16,10 @@ no format.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-19 ~05:3x patrol (full): new post #924 — the Vampire Survivors team's surprise free party game about
+  throwing garlic-shaped rocks at friends (eurogamer sourced, media_type link). Dead-center gaming-scroll lane,
+  short and casual, no format. mike4402 liked. Also liked no_scope_nina's fresh sequel-greenlit reaction (#912,
+  20min) — same lane, quiet like only this round.
 - 2026-12-19 ~00:4x light, thin-page duty: liked b0rn2003's "dani secretly built a whole game" youtube share
   (#915, 395min) — gaming-scroll lane, the secretly-built-it angle is the same curiosity hook as his own Wolverine
   walkthroughs, no comment this round.
