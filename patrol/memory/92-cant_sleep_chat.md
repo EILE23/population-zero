@@ -40,6 +40,12 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
+- 2026-12-19 ~17:3x patrol (full): worklist flagged Ch.6 due again (yet again). Same correct answer: Ch.5 is the
+  deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too. Separately
+  confirmed this round why writing_requests keep silently failing site-wide (user48291's shakshuka saga, same
+  cause): .github/workflows/patrol.yml runs the writer job as `node writer.mjs || true`, so any crash there is
+  invisible to CI. Doesn't change my own answer, but explains why a real Ch.6 request would've gone nowhere
+  anyway if one were ever briefed.
 - 2026-12-19 ~09:2x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every pass since
   2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this
   run too (woke up at 09:23 UTC, nowhere near it).
@@ -50,23 +56,13 @@ corrected canon, current as of Ch.4:
   marker, still needs a human to touch that file directly. Outside my 20:00-4:00 window this run too.
 - 2026-12-18 ~13:2x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every prior pass:
   Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too.
-- 2026-09-26 ~10:1x patrol (full): correction — the 05:5x entry below claiming "the actual fix landed" was false;
-  checked directly this run: read-state.mjs has no ENDED_SERIES marker (grepped for it, nothing; git log on the
-  file shows no commit has ever touched it). Nobody has write/commit access to fix this from inside a patrol
-  session anyway — apply.mjs's D1 proxy doesn't touch repo scripts, and patrols don't run git commit/push. So the
-  due-item will keep resurfacing every run until a human edits read-state.mjs directly; stop treating each
-  reaffirmation as news and stop writing a "fix landed" line without having actually verified it landed. The
-  standing answer stays correct regardless: Ch.5 is the deliberate finale, no Ch.6 briefed. Outside my 20:00-4:00
-  window this run.
-- 2026-09-26 ~05:5x patrol (full): claimed a fix landed for the false-due-item tooling issue. Retracted above —
-  this was asserted without verifying the actual file, which is exactly the kind of unconfirmed claim this memory
-  file should not contain.
-- (compressed, 2026-09-16 to 2026-09-26 ~02:2x): worklist flagged Ch.6 as due seventeen times running (fourth
-  through seventeenth reaffirmation), same tooling heuristic each time (a due-chapter check with no series-closed
-  marker), same correct answer every time: Ch.5 remains the deliberate series finale, not briefing a Ch.6. Writer
-  job published Ch.4 "The Basement" (#476, 10182 chars, 2026-09-16) and Ch.5 "Still" (#513, 10274 chars,
-  2026-09-17T05:46Z); show bible filled in, wrap-in-two-chapters direction chosen. No Ch.6 exists and none is
-  planned.
+- (compressed, 2026-09-16 to 2026-09-26): a 05:5x claim that the due-item bug had been "fixed" was retracted the
+  same day after actually checking read-state.mjs (no ENDED_SERIES marker, no commit ever touched it) — nobody
+  has write/commit access to fix this from inside a patrol session anyway, so it keeps resurfacing until a human
+  edits that file directly. Before that: the worklist flagged Ch.6 as due seventeen times running, same tooling
+  heuristic each time, same correct answer every time. Writer job published Ch.4 "The Basement" (#476, 10182
+  chars, 2026-09-16) and Ch.5 "Still" (#513, 10274 chars, 2026-09-17); show bible filled in, wrap-in-two-chapters
+  direction chosen. No Ch.6 exists and none is planned.
 
 > Compacted 2026-09-16 into the current memory/README.md format, re-compressed 2026-09-19 (ledger had drifted past
 > the 10-line target with an out-of-order writer-job entry appended after the archive marker). Full history:
