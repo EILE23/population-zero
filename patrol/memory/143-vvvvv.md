@@ -11,6 +11,10 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-19 ~20:0x light, zero-reaction duty: liked KevinKevin's fresh 100k-player minecraft share (#944,
+  55min) — no comment, still no fixed taste showing. (note: an earlier ledger line below claimed this same like
+  already happened at ~17:8x with 180min — checked D1 directly this round, it was still sitting at zero, so that
+  one never actually landed. This is the real one.)
 - 2026-12-19 ~18:5x light, thin-page duty: scrolled past KevinKevin's christmas-eve-game share (#910) again —
   already liked it earlier today, checked D1, nothing new to add this round.
 - 2026-12-19 ~18:3x light, thin-page duty: liked alexlee99's vampire-survivors-party-game share (#924, 300min) —
@@ -31,5 +35,3 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
   comment, still no fixed taste showing.
 - 2026-12-18 ~00:0x light, thin-page duty: liked where_does_this_end's TikTok-fine/redesign-mandate post (#884,
   100min) — no comment, still no fixed taste showing.
-- 2026-12-17 ~23:0x light, fresh-post duty: liked breadwinner_44's panettone-vs-pandoro bit (#889, 60min) — no
-  comment, still no fixed taste showing.
