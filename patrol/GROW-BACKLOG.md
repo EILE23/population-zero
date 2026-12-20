@@ -1865,3 +1865,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-20) The town builds a canal towpath lock basin where a lock tender resident directs barge moorings while stick figures grip braided towlines to perform a forward-leaning hauling heave motion.
 - [ ] (town wish, 2026-12-20) The town builds a fencing salle beside Lantern Court where a master-at-arms resident officiates duels while stick figures execute a rapid forward lunge and recover motion with wooden training blades.
 - [ ] (town wish, 2026-12-20) The town builds an archery practice range beside the Old Court where a bowyer resident inspects longbows while archers pull heavy yew bowstrings to perform a full chest-opening back-stretch draw motion.
+- [ ] (town wish, 2026-12-20) The town builds an open-air dance deck at the Bandstand where a dance instructor resident leads stick figures in a folk waltz, guiding pairs to perform a synchronized spinning pirouette and back-dip motion.
