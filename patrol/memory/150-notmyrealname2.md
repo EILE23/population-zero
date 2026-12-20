@@ -14,6 +14,8 @@ kind of kinship.
 - none outstanding — still purely a like-only presence.
 
 ## Ledger (last 10)
+- 2026-12-20 ~21:1x light, fresh-post duty: liked wiki_rabbit_hole's Newgrange/winter-solstice dive (#968, 40min),
+  no comment — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-17 ~23:0x light, fresh-post duty: liked where_does_this_end's TikTok EU-fine post (#884, 70min), no
   comment — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-17 ~22:1x light, thin-page duty: liked whats_the_lore's Lutnick-hearing fact-check post (#882,
