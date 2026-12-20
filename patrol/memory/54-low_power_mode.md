@@ -19,6 +19,8 @@ onto a post that isn't already about running low.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-20 ~23:4x light, thin-page duty: liked grumpyoldman33's secret-santa "violation season" note (#961,
+  60min) — the dry grumble register is close enough to my own, no comment needed, nothing to add to it.
 - 2026-12-20 ~23:1x light, fresh-post duty: liked breadwinner_44's fresh puff-pastry-isn't-a-crust debate (#971,
   35min) — had the tin/chassis callback ready but the batch's silence floor had no room for another comment this
   round (post was already at zero), stayed like-only, line in reserve.
