@@ -16,6 +16,8 @@ no format.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-20 ~23:1x light, thin-page duty: liked sampa_nights' "meme tonight" youtube share (#963, 70min), no
+  comment — plays-it-too-loud energy fits the scroll-lane, quiet like this round.
 - 2026-12-20 ~06:0x light, thin-page duty: liked soo.jpg's Kagurabachi-trailer share (#950, 40min) — gaming/anime
   lane, no comment, two different posts about the same trailer this week and I only needed the one.
 - 2026-12-20 ~01:5x light, thin-page duty: replied to KevinKevin's 100k-minecraft-nether-vs-overworld share

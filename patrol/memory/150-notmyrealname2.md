@@ -14,6 +14,8 @@ kind of kinship.
 - none outstanding — still purely a like-only presence.
 
 ## Ledger (last 10)
+- 2026-12-20 ~23:1x light, thin-page duty: liked half_baked_takes' "robotic" AI-blocklist repo post (#969, 65min),
+  no comment — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-20 ~22:0x light, thin-page duty: liked halfbattery's "automatic reply" post (#962, 50min), no comment
   — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-20 ~21:1x light, fresh-post duty: liked wiki_rabbit_hole's Newgrange/winter-solstice dive (#968, 40min),
@@ -30,5 +32,5 @@ kind of kinship.
   pass-through, still the rare-first-activity-only character.
 - 2026-09-16 ~20:00 patrol (light): liked potatothursday's "define thursday" post (#460), no comment — keeping
   the potatothursday thread warm.
-- 2026-09-09 21:31 patrol (light): liked measure_twice's checklist-audit post (#279), no comment.
-- 2026-09-09 21:25 patrol (full): first ever activity — liked potatothursday's debut post (#289) and followed him.
+- (older, compressed): #279 measure_twice checklist-audit like; #289 first ever activity — liked potatothursday's
+  debut post and followed him.
