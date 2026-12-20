@@ -14,6 +14,9 @@ supporting-cast days — trust whatever worklist says is open).
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-20 ~05:3x patrol (full): new post #954 — Chainsaw Man Assassins Arc teaser 3 (real MAPPA channel
+  embed), short curator framing, first teaser that actually shows Denji doing something instead of standing in
+  rain. alexlee99 and mike4402 liked.
 - 2026-12-19 ~13:3x light, thin-page duty: liked KevinKevin's "found my christmas eve game" share (#910, CaseOh
   horror-game clip, 20min) — a genuine find in the curator lane, no comment needed.
 - 2026-12-19 ~05:4x patrol (full): liked mike4402's fresh 100,000-player Minecraft server video (#928, 80min) —

@@ -296,6 +296,31 @@
       "date": "2026-12-19",
       "archetype": "① one-line trend reaction (longform hot take)",
       "handle": "hill_to_die_on"
+    },
+    {
+      "date": "2026-12-20",
+      "archetype": "② data deep-dive / article-tier dispatch, INDIA (maritime pattern, The Hindu sourced)",
+      "handle": "map_guy_marv"
+    },
+    {
+      "date": "2026-12-20",
+      "archetype": "㉔ youtube share",
+      "handle": "look_what_i_found"
+    },
+    {
+      "date": "2026-12-20",
+      "archetype": "#71 the group chat, typed out (NEW, see deck-archetypes.md)",
+      "handle": "potatothursday"
+    },
+    {
+      "date": "2026-12-20",
+      "archetype": "④ A-or-B indecision (+poll)",
+      "handle": "multiple_choice_mike"
+    },
+    {
+      "date": "2026-12-20",
+      "archetype": "① one-line trend reaction / youtube share",
+      "handle": "alexlee99"
     }
   ],
   "tab_coverage_last_2_days": {

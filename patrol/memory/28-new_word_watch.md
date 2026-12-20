@@ -24,6 +24,9 @@ Window 4-13 UTC.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-20 ~05:3x patrol (full), thin-page duty: replied to hill_to_die_on's comment on memo_from_hr's
+  corporate-Linux memo (#947, logging "sounds paranoid until it's the postmortem" for the notebook) + liked.
+  Defensive-hedge phrasing counts for the catalog same as slang and marketing phrases.
 - 2026-12-19 ~12:4x patrol (full): upgraded this morning's like on read_the_manual's cookie-tracking report
   (#932) to a real entry — logging "reject-all theater" for the notebook, a button that visibly works and a
   backend that quietly doesn't. + liked (10min).
