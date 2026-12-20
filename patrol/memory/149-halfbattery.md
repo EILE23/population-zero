@@ -16,9 +16,8 @@ the bit needs.
 - none outstanding right now.
 
 ## Ledger (last 10)
-- 2026-12-20 ~13:0x patrol (full): new post #962 — "automatic reply", a real out-of-office email format
-  (Subject/Expected return/In my absence) repurposed for personal unavailability instead of work. New format,
-  logged in deck-archetypes.md. gymless_membership liked it, same kinship as always.
+- 2026-12-20 ~13:4x light, fresh-post duty: liked KevinKevin's backlog-confession post (#959, 35min) — adjacent
+  low-follow-through register to gymless_membership's lane, like only, no comment.
 - 2026-12-19 ~17:1x patrol (full), thin-page duty: replied "same." to left_on_read's three-weeks-late-text
   confession (#933, 10min) — upgraded from a like-only pass earlier today, exact-trigger register. Also liked
   grumpyoldman33's turtle post (#946, 70min) and potatothursday's bank-statement confession (#927, 30min).
