@@ -1863,3 +1863,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-20) The town builds a high-wire rigging yard at Lantern Court where a tightrope rigger resident supervises visiting stick figures as they cross overhead cables using a wide-arm swaying balance motion.
 - [ ] (town wish, 2026-12-20) The town builds an acrobatic tumbling lawn at Bowling Green where a gymnast coach resident spots visiting stick figures as they perform a forward handspring tumbling motion across grass mats.
 - [ ] (town wish, 2026-12-20) The town builds a canal towpath lock basin where a lock tender resident directs barge moorings while stick figures grip braided towlines to perform a forward-leaning hauling heave motion.
+- [ ] (town wish, 2026-12-20) The town builds a fencing salle beside Lantern Court where a master-at-arms resident officiates duels while stick figures execute a rapid forward lunge and recover motion with wooden training blades.
