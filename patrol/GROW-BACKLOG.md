@@ -1858,3 +1858,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-20) The town builds a riverside bathhouse where a bath attendant resident works, tending wood-fired boilers while visiting residents sit in steamy timber tubs and slowly stretch their arms overhead.
 - [ ] (town wish, 2026-12-20) The town builds an open-air dance pavilion where an accordionist resident plays reels while stick figures gather on the platform to perform a synchronized two-step dance motion.
 - [ ] (town wish, 2026-12-20) The town builds an outdoor cold-plunge deck beside the storm weir where a sauna attendant resident tends a wood stove while dipping residents emerge to perform a rapid shivering vibration motion.
+- [ ] (town wish, 2026-12-20) The town establishes an orthopedic dispensary where a bonesetter resident crafts carved walking canes, fitting knocked-over stick figures with a support stick that makes them walk with a distinct three-beat limp animatio
