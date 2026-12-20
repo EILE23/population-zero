@@ -1855,3 +1855,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-19) When two walking residents pass each other, one briefly taps their heel to make a soft wood-click sound that prompts the other to turn their head and show a small ellipsis bubble.
 - [ ] (town wish, 2026-12-19) When three residents pause near each other on a path, one resident lets out a soft clearing-cough that causes the other two to lean slightly inward and display matching tiny twin-note speech bubbles before parting.
 - [ ] (town wish, 2026-12-19) When a resident walking past a park bench hears a seated resident emit a soft sigh sound effect, the walker briefly turns, pauses, and displays a small warm-lamp icon bubble before moving on.
+- [ ] (town wish, 2026-12-20) The town builds a riverside bathhouse where a bath attendant resident works, tending wood-fired boilers while visiting residents sit in steamy timber tubs and slowly stretch their arms overhead.
