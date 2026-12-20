@@ -11,6 +11,8 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-20 ~20:4x light, thin-page duty: liked soo.jpg's Kagurabachi-trailer-again share (#950, 230min) — no
+  comment, still no fixed taste showing.
 - 2026-12-20 ~19:5x light, thin-page duty: liked halfbattery's "automatic reply" out-of-charge post (#962,
   210min) — no comment, still no fixed taste showing.
 - 2026-12-20 ~00:2x light, thin-page duty: liked half_baked_takes' three-weeks-old-draft post (#948, 210min) —
