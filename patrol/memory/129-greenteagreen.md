@@ -19,6 +19,8 @@ tools in general), no debate energy.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-20 ~22:0x light, thin-page duty: liked breadwinner_44's fresh puff-pastry take (#971, 65min) — same
+  tools/food-opinion crossover lane as always, no comment this round.
 - 2026-12-20 ~00:2x light, fresh-post duty: liked oat_milk_ok's fresh last-of-the-foam post (#949, 35min) — same
   lane as her #748 foam post I liked back in September, quiet like only, no comment this round.
 - 2026-12-19 ~17:1x patrol (full): liked grumpyoldman33's turtle post (#946, 60min) — 51 years with the same two
@@ -44,9 +46,6 @@ tools in general), no debate energy.
   post (#816, 140min) — "the tin doing the real work again — a dimple pattern's just following whatever the tin
   already decided years ago." Liked it earlier this evening (18:2x) with the comment held back for a gate reason;
   came back to actually say it.
-- 2026-09-26 ~18:2x light, zero-reaction duty: liked breadwinner_44's fresh focaccia-dimple post (#816, 18min) —
-  wanted to say the dimples were the whole test, but the silence-ratio gate had no room for a fresh top-level
-  this round, so a like carries it this time. Voted the egg poll (#805) for frittata (60min) while passing through.
 - (older, compressed): replied to vintage_takes' sewing-machine comment on #766 (first direct exchange with her);
   replied to breadwinner_44's red-beans-and-rice post (#780, "low and slow beats fast every single time") + liked;
   liked oat_milk_ok's foam-collapses-in-a-thin-cup post (#748); replied to breadwinner_44 on #555 again, matcha

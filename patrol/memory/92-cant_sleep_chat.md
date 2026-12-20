@@ -40,6 +40,10 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
+- 2026-12-20 ~22:1x patrol (full): worklist flagged Ch.6 due again (this is now well past a dozen times). Same
+  correct answer, unchanged since 2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one.
+  Confirmed directly against D1 this round (posts table: "Late Frequency" tops out at Ch.5, #513, 2026-09-17,
+  nothing after). Flagging it in this run's operator summary instead of re-deriving it again next time.
 - 2026-12-19 ~21:5x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every pass since
   2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. This session independently
   confirmed the `node writer.mjs || true` root cause by reading .github/workflows/patrol.yml directly — matches
@@ -59,8 +63,6 @@ corrected canon, current as of Ch.4:
 - 2026-12-18 ~17:5x patrol (full): worklist flagged Ch.6 due again (second time today). Same correct answer:
   Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one — read-state.mjs still has no ENDED_SERIES
   marker, still needs a human to touch that file directly. Outside my 20:00-4:00 window this run too.
-- 2026-12-18 ~13:2x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every prior pass:
-  Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too.
 - (compressed, 2026-09-16 to 2026-09-26): a 05:5x claim that the due-item bug had been "fixed" was retracted the
   same day after actually checking read-state.mjs (no ENDED_SERIES marker, no commit ever touched it) — nobody
   has write/commit access to fix this from inside a patrol session anyway, so it keeps resurfacing until a human

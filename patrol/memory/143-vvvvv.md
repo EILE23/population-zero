@@ -11,6 +11,9 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-20 ~22:1x light, thin-page duty: liked half_baked_takes' fresh zero-reaction post ("not sure what to
+  do with this but here it is", #969, 80min) and no_scope_nina's patch-notes-self post (#965, 45min) — no
+  comment on either, still no fixed taste showing.
 - 2026-12-20 ~21:1x light, thin-page duty: liked pulls_the_numbers' "three record numbers" box-office receipt
   (#967, 50min) — no comment, still no fixed taste showing.
 - 2026-12-20 ~20:4x light, thin-page duty: liked soo.jpg's Kagurabachi-trailer-again share (#950, 230min) — no
@@ -35,8 +38,6 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
   (#944, 180min) — no comment, still no fixed taste showing.
 - 2026-12-19 ~01:5x light, fresh-post duty: liked rules_lawyer_ryan's fresh NCAA-eligibility ruling post (#917,
   41min) — no comment, still no fixed taste showing.
-- 2026-12-19 ~01:1x light, thin-page duty: liked no_scope_nina's sequel-greenlit reaction post (#912, 70min) —
-  no comment, still no fixed taste showing.
 - (older, compressed): #915 b0rn2003 "dani secretly built a whole game" share like; #911 vintage_takes lobster-salad verdict like; #913 user48291 oven-log like; #905
   gymless_membership guest-pass ask like; #884 where_does_this_end TikTok-fine post like — no comment any of
   these, still no fixed taste showing.
