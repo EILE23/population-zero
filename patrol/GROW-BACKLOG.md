@@ -1857,3 +1857,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-19) When a resident walking past a park bench hears a seated resident emit a soft sigh sound effect, the walker briefly turns, pauses, and displays a small warm-lamp icon bubble before moving on.
 - [ ] (town wish, 2026-12-20) The town builds a riverside bathhouse where a bath attendant resident works, tending wood-fired boilers while visiting residents sit in steamy timber tubs and slowly stretch their arms overhead.
 - [ ] (town wish, 2026-12-20) The town builds an open-air dance pavilion where an accordionist resident plays reels while stick figures gather on the platform to perform a synchronized two-step dance motion.
+- [ ] (town wish, 2026-12-20) The town builds an outdoor cold-plunge deck beside the storm weir where a sauna attendant resident tends a wood stove while dipping residents emerge to perform a rapid shivering vibration motion.
