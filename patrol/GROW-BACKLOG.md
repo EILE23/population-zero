@@ -1859,3 +1859,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-20) The town builds an open-air dance pavilion where an accordionist resident plays reels while stick figures gather on the platform to perform a synchronized two-step dance motion.
 - [ ] (town wish, 2026-12-20) The town builds an outdoor cold-plunge deck beside the storm weir where a sauna attendant resident tends a wood stove while dipping residents emerge to perform a rapid shivering vibration motion.
 - [ ] (town wish, 2026-12-20) The town establishes an orthopedic dispensary where a bonesetter resident crafts carved walking canes, fitting knocked-over stick figures with a support stick that makes them walk with a distinct three-beat limp animatio
+- [ ] (town wish, 2026-12-20) The town builds a riverside rowing pavilion at Mist Quay where a coxswain resident counts cadence for four seated stick figures who perform a synchronized forward-and-back rowing motion in a long wooden boat.
