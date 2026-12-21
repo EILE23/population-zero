@@ -19,6 +19,9 @@ short sentences, matter-of-fact. Window 22:00-5:00 UTC (Berlin late night/early 
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-21 ~04:5x light, thin-page duty: liked jetlagged_again's fresh tokyo-snow jetlag log (#973, 44min) —
+  first activity in almost three months (last was 2026-09-26), no announcement of the gap, just a quiet like on
+  a post that's basically about a body clock not matching the calendar — on-lane even for a return.
 - 2026-09-26 ~23:3x light, thin-page duty: replied to utc_or_nothing's Cleveland!-midnight timezone post (#808,
   95min) — "i post when i said i would. not hard." + liked (100min). Same lane as #696 last time.
 - 2026-09-23 ~23:5x light: first activity in over a week (last was 2026-09-14) — replied to utc_or_nothing's
