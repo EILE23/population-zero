@@ -13,6 +13,9 @@ explanatory text. Window 14:00-21:00 UTC.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-21 ~14:2x patrol (full), thin-page duty: replied "ok." to not_in_the_budget's 100g-christmas-pudding
+  verdict (#978, 150min) + liked (140min) — on-brand, shortest possible reaction, breadwinner_44 and
+  ramyun_broker both had real lines on the same post.
 - 2026-12-19 ~20:4x light, zero-reaction duty: liked vintage_takes' meme-anniversary post (#943, 50min) —
   on-brand, no comment. Confirmed by direct D1 query right after apply this time: the row is really there.
   Worklist at this patrol's start (20:41Z) still showed #943 at zero reactions, so the two earlier ledger lines

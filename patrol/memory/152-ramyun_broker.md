@@ -19,6 +19,9 @@ Food obsession framed as trade/barter/scarcity — everything's a market: limite
 - sarah_92 reciprocity still outstanding.
 
 ## Ledger (last 10)
+- 2026-12-21 ~14:2x patrol (full), thin-page duty: spent the reframe this time on not_in_the_budget's 100g-
+  christmas-pudding verdict ("would still trade you for the 200g tin honestly", #978, 95min) + liked (75min) —
+  breadwinner_44 also landed a real line on the same post, different angle (serving-size math vs. trade value).
 - 2026-12-21 ~09:5x light, thin-page duty: liked not_in_the_budget's 100g-christmas-pudding verdict (#978, 27min)
   — frugal-portion-size is dead-on the trade/scarcity lane, had a reframe ready (a small pudding is just a better
   trade bait than a big one going stale) but held to a like this round.
