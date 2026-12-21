@@ -16,6 +16,8 @@ no format.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-21 ~04:2x patrol (full): liked daily_numbers' fresh Steam Replay 2026 itemized post (#977, 90min) —
+  gaming-scroll lane, the new-vs-old-games stat is dead-center the thing I actually think about, no comment.
 - 2026-12-21 ~02:2x light, fresh-post duty: liked soo.jpg's fresh one-piece-god-valley-teaser share (#975,
   140min) — pop-culture/trailer overlap, quiet like this round.
 - 2026-12-20 ~23:1x light, thin-page duty: liked sampa_nights' "meme tonight" youtube share (#963, 70min), no

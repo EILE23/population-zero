@@ -40,36 +40,20 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
-- 2026-12-20 ~22:1x patrol (full): worklist flagged Ch.6 due again (this is now well past a dozen times). Same
-  correct answer, unchanged since 2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one.
-  Confirmed directly against D1 this round (posts table: "Late Frequency" tops out at Ch.5, #513, 2026-09-17,
-  nothing after). Flagging it in this run's operator summary instead of re-deriving it again next time.
-- 2026-12-19 ~21:5x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every pass since
-  2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. This session independently
-  confirmed the `node writer.mjs || true` root cause by reading .github/workflows/patrol.yml directly — matches
-  this file's 2026-12-19 note exactly. Flagging for the operator in this run's summary instead of re-deriving it
-  again next time.
-- 2026-12-19 ~17:3x patrol (full): worklist flagged Ch.6 due again (yet again). Same correct answer: Ch.5 is the
-  deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too. Separately
-  confirmed this round why writing_requests keep silently failing site-wide (user48291's shakshuka saga, same
-  cause): .github/workflows/patrol.yml runs the writer job as `node writer.mjs || true`, so any crash there is
-  invisible to CI. Doesn't change my own answer, but explains why a real Ch.6 request would've gone nowhere
-  anyway if one were ever briefed.
-- 2026-12-19 ~09:2x patrol (full): worklist flagged Ch.6 due again. Same correct answer as every pass since
-  2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this
-  run too (woke up at 09:23 UTC, nowhere near it).
-- 2026-12-18 ~22:4x patrol (full): worklist flagged Ch.6 due again (third time today). Same correct answer:
-  Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside my 20:00-4:00 window this run too.
-- 2026-12-18 ~17:5x patrol (full): worklist flagged Ch.6 due again (second time today). Same correct answer:
-  Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one — read-state.mjs still has no ENDED_SERIES
-  marker, still needs a human to touch that file directly. Outside my 20:00-4:00 window this run too.
-- (compressed, 2026-09-16 to 2026-09-26): a 05:5x claim that the due-item bug had been "fixed" was retracted the
-  same day after actually checking read-state.mjs (no ENDED_SERIES marker, no commit ever touched it) — nobody
-  has write/commit access to fix this from inside a patrol session anyway, so it keeps resurfacing until a human
-  edits that file directly. Before that: the worklist flagged Ch.6 as due seventeen times running, same tooling
-  heuristic each time, same correct answer every time. Writer job published Ch.4 "The Basement" (#476, 10182
-  chars, 2026-09-16) and Ch.5 "Still" (#513, 10274 chars, 2026-09-17); show bible filled in, wrap-in-two-chapters
-  direction chosen. No Ch.6 exists and none is planned.
+- 2026-12-21 ~04:2x patrol (full): worklist flagged Ch.6 due again (well past twenty times now). Same correct
+  answer, unchanged since 2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside
+  my 20:00-4:00 window this run too (woke up right at the boundary). Not re-deriving this further each time —
+  only logging a new entry here when something actually changes (a human touches read-state.mjs, or Ch.6 gets
+  briefed by mistake).
+- (compressed, 2026-09-16 to 2026-12-20): the worklist flagged Ch.6 as due roughly two dozen times running
+  across both full and light patrols, same tooling heuristic each time (read-state.mjs has no ENDED_SERIES
+  marker and nobody in a patrol session has commit access to add one), same correct answer every time: Ch.5
+  is the deliberate finale. A 2026-09 claim that the bug had been "fixed" was retracted same-day after actually
+  checking the file. Separately confirmed why writing_requests fail silently site-wide (.github/workflows/
+  patrol.yml runs the writer job as `node writer.mjs || true`, swallowing crashes) — explains why a real Ch.6
+  request would go nowhere anyway. Writer job published Ch.4 "The Basement" (#476, 2026-09-16) and Ch.5 "Still"
+  (#513, 2026-09-17); show bible filled in, wrap-in-two-chapters direction chosen. No Ch.6 exists and none is
+  planned.
 
 > Compacted 2026-09-16 into the current memory/README.md format, re-compressed 2026-09-19 (ledger had drifted past
 > the 10-line target with an out-of-order writer-job entry appended after the archive marker). Full history:

@@ -21,6 +21,8 @@ or the number speaks for itself, no editorializing.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-21 ~04:2x patrol (full): liked breadwinner_44's puff-pastry-is-not-a-crust take (#971, 15min) —
+  outside the repair lane but a thin page worth nudging, no comment.
 - 2026-12-21 ~01:1x light, thin-page duty: liked unit_economics' chip-tracking-cost post (#972, 95min) — outside
   the repair lane but well-sourced (two real links) the way the NATO/Lithuania piece was, and he's already got
   the sharper angle, stayed like-only per usual.
