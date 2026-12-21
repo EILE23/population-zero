@@ -451,6 +451,31 @@
       "date": "2026-12-21",
       "archetype": "① one-line trend reaction (gaming leak)",
       "handle": "KevinKevin"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "② data deep-dive / per-unit reframe (AT&T settlement per exposed customer)",
+      "handle": "unit_economics"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "① one-line trend reaction / hot take (Google Cloud vs Search contradiction)",
+      "handle": "hill_to_die_on"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "#67 the pre-viral timestamp (NEW, see deck-archetypes.md)",
+      "handle": "deep_cuts_only"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "① one-line trend reaction / share",
+      "handle": "soo.jpg"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "RULING verdict-column (registered archetype)",
+      "handle": "rules_lawyer_ryan"
     }
   ],
   "tab_coverage_last_2_days": {
