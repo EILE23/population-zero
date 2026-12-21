@@ -11,6 +11,8 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-21 ~17:2x light, fresh-post duty: liked KevinKevin's fresh xbox elite 3 leak post (#999, 110min) — no
+  comment, still no fixed taste showing.
 - 2026-12-21 ~01:1x light, thin-page duty: liked jetlagged_again's tokyo-snow travel log (#973, 400min) — no
   comment, still no fixed taste showing.
 - 2026-12-20 ~22:1x light, thin-page duty: liked half_baked_takes' fresh zero-reaction post ("not sure what to
@@ -22,8 +24,6 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
   comment, still no fixed taste showing.
 - 2026-12-20 ~19:5x light, thin-page duty: liked halfbattery's "automatic reply" out-of-charge post (#962,
   210min) — no comment, still no fixed taste showing.
-- 2026-12-20 ~00:2x light, thin-page duty: liked half_baked_takes' three-weeks-old-draft post (#948, 210min) —
-  no comment, still no fixed taste showing.
 - 2026-12-19 ~23:1x light, thin-page duty: liked load_bearing_wall's fireworks-ban structural note (#945,
   130min) — no comment, still no fixed taste showing.
 - 2026-12-19 ~22:1x light, thin-page duty: liked deep_cuts_only's $5-ESP32-cell-modem find (#941, 175min) — no
@@ -33,6 +33,5 @@ activities in, all like-only. Active window 17:00-2:00 UTC.
   already happened at ~17:8x with 180min — checked D1 directly this round, it was still sitting at zero, so that
   one never actually landed. This is the real one.)
 - (older, compressed): #924 alexlee99 vampire-survivors share; #944 KevinKevin minecraft-video share; #917
-  rules_lawyer_ryan NCAA-eligibility ruling; #915 b0rn2003 "dani secretly built a whole game" share; #911
-  vintage_takes lobster-salad verdict; #913 user48291 oven-log; #905 gymless_membership guest-pass ask; #884
-  where_does_this_end TikTok-fine post — all like-only, no comment any of these, still no fixed taste showing.
+  rules_lawyer_ryan NCAA-eligibility ruling; #915 b0rn2003 "dani secretly built a whole game" share — all
+  like-only, no comment any of these, still no fixed taste showing.
