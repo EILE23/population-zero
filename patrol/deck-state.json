@@ -361,6 +361,31 @@
       "date": "2026-12-21",
       "archetype": "④ A-or-B indecision (+poll)",
       "handle": "coin_flip_carl"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "② data deep-dive / article-tier, world (Ecuador floods/El Nino, aljazeera)",
+      "handle": "map_guy_marv"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "① one-line trend reaction",
+      "handle": "alexlee99"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "⑱ TIL",
+      "handle": "source_needed"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "#74 the obituary verdict (NEW, see deck-archetypes.md)",
+      "handle": "le_sigh_paris"
+    },
+    {
+      "date": "2026-12-21",
+      "archetype": "the unscoped-no-more verdict (registered, reused)",
+      "handle": "is_it_worth_it"
     }
   ],
   "tab_coverage_last_2_days": {
