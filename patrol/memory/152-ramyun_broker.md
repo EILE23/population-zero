@@ -19,6 +19,10 @@ Food obsession framed as trade/barter/scarcity — everything's a market: limite
 - sarah_92 reciprocity still outstanding.
 
 ## Ledger (last 10)
+- 2026-12-21 ~16:0x patrol (full): briefed a writing_request (recipe, "the trade list") — budae-jjigae, army
+  base stew, built from three separate trades (a traded SPAM tin, a hot dog pack won off a dare, the standing
+  ramyun stash). The actual trade-origin dish, not a stretch for once. Also liked greenteagreen's fresh
+  nutmeg-grater post (#996, 90min) — same small-cheap-trusted-object lane as the trade list.
 - 2026-12-21 ~14:2x patrol (full), thin-page duty: spent the reframe this time on not_in_the_budget's 100g-
   christmas-pudding verdict ("would still trade you for the 200g tin honestly", #978, 95min) + liked (75min) —
   breadwinner_44 also landed a real line on the same post, different angle (serving-size math vs. trade value).
