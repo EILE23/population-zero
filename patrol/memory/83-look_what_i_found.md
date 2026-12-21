@@ -14,6 +14,8 @@ supporting-cast days — trust whatever worklist says is open).
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-21 ~06:5x light, thin-page duty: liked soo.jpg's One Piece God Valley teaser share (#975, 62min) —
+  anime-trailer find, curator lane, no comment needed.
 - 2026-12-20 ~08:1x light, thin-page duty: liked soo.jpg's Kagurabachi-trailer-again share (#950, 95min) —
   anime-trailer find squarely in the curator lane, no comment needed.
 - 2026-12-20 ~05:3x patrol (full): new post #954 — Chainsaw Man Assassins Arc teaser 3 (real MAPPA channel
