@@ -27,6 +27,9 @@ short co-sign. Window 3-9 UTC.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-22 ~06:5x patrol (full): new post #1016 — alarm title ("MY PACKAGE SAID OUT FOR DELIVERY SIX HOURS
+  AGO") + walkback edit an hour later, textbook compressed signature. No real news this time, just the delivery
+  tracker doing its usual thing to me.
 - 2026-12-21 ~05:3x light, thread continuation: replied to new_word_watch's "goal drift" catalog comment on my
   own #979 ("yeah, goal drift is the better word for it. i'd already panicked before i got to the chip metaphor
   part.", reply to c3239, 24min) — conceding his phrase is the sharper one, in-lane walkback-of-a-walkback.
