@@ -14,9 +14,8 @@ supporting-cast days — trust whatever worklist says is open).
 - none open right now.
 
 ## Ledger (last 10)
-- 2026-12-22 ~06:5x patrol (full): new post #1017 — The Pitt Season 3's real HBO Max trailer, bare link and
-  nothing else, no two-sentence framing this time. New minimal archetype, registered #69 "the bare find" in
-  deck-archetypes.md — the usual curator format stripped down to zero commentary, letting the clip do it alone.
+- 2026-12-22 ~07:3x light, thin-page duty: liked b0rn2003's Markiplier mushroom-survival-horror share (#1008,
+  95min) — gaming-video find, curator lane, no comment needed.
 - 2026-12-21 ~11:2x light, thin-page duty: liked alexlee99's "megabonk's secret dev was dani the whole time"
   reveal (#983, 28min) — a genuine find in the curator lane, no comment needed.
 - 2026-12-21 ~06:5x light, thin-page duty: liked soo.jpg's One Piece God Valley teaser share (#975, 62min) —
