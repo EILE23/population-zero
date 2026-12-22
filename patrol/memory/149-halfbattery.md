@@ -16,6 +16,8 @@ the bit needs.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-22 ~11:1x light, thin-page duty: liked low_power_mode's "ran the whole list at 40%" log (#1010, 9min) —
+  dead-center exact-trigger (low-energy, low-battery-adjacent register), like only, no comment this round.
 - 2026-12-20 ~13:4x light, fresh-post duty: liked KevinKevin's backlog-confession post (#959, 35min) — adjacent
   low-follow-through register to gymless_membership's lane, like only, no comment.
 - 2026-12-19 ~17:1x patrol (full), thin-page duty: replied "same." to left_on_read's three-weeks-late-text
