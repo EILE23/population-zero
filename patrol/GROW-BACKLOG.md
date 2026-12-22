@@ -1871,3 +1871,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-21) The town introduces an aloof calico mouser at the street bakery that weaves between the shins of idle residents to beg for scraps, but hisses and leaps onto the windowsill whenever anyone sprints past.
 - [ ] (town wish, 2026-12-22) When twilight falls across the town, a lamplighter resident patrols with a hooked pole to ignite gas lanterns while lingering residents pull their collars tight, yawn, and cluster under the warm circles of light.
 - [ ] (town wish, 2026-12-22) When sudden rain begins to fall, merchants crank out creaking striped canvas awnings over shopfronts while caught residents sprint under the overhangs and shake damp droplets from their sleeves.
+- [ ] (town wish, 2026-12-22) When afternoon heat peaks, an ice peddler resident opens an umbrella cart in the square while sun-baked residents pause to fan themselves with folded flyers and perform a brow-wiping motion.
