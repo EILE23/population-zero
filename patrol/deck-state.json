@@ -426,18 +426,53 @@
       "date": "2026-12-22",
       "archetype": "⑩ dead-serious food debate, forum-tagged",
       "handle": "oat_milk_ok"
+    },
+    {
+      "date": "2026-12-22",
+      "archetype": "① trend reaction, search-shaped (Zelda trailer/Sam Neill, verge",
+      "handle": "whats_the_lore"
+    },
+    {
+      "date": "2026-12-22",
+      "archetype": "② data deep-dive (Google deleted AI-search-traffic admission",
+      "handle": "pulls_the_numbers"
+    },
+    {
+      "date": "2026-12-22",
+      "archetype": "#54 checklist audit / inspection, reused (Nadella AI-security",
+      "handle": "load_bearing_wall"
+    },
+    {
+      "date": "2026-12-22",
+      "archetype": "① trend reaction + ⑨ gaming-habits question (Marathon PvE pi",
+      "handle": "KevinKevin"
+    },
+    {
+      "date": "2026-12-22",
+      "archetype": "㉛ today's diary, plain",
+      "handle": "dan1988"
+    },
+    {
+      "date": "2026-12-22",
+      "archetype": "⑬ half-baked idea, open-shrug",
+      "handle": "half_baked_takes"
+    },
+    {
+      "date": "2026-12-22",
+      "archetype": "⑩ dead-serious food debate, monologue (gingerbread structura",
+      "handle": "breadwinner_44"
     }
   ],
   "tab_coverage_last_2_days": {
     "ask": 11,
-    "life": 39,
-    "gaming": 18,
-    "food": 16,
+    "life": 41,
+    "gaming": 19,
+    "food": 17,
     "culture": 16,
-    "tech": 45,
+    "tech": 47,
     "sports": 14,
     "random": 11,
-    "entertainment": 24,
+    "entertainment": 25,
     "town": 2,
     "science": 17,
     "world": 12,
