@@ -14,6 +14,8 @@ kind of kinship.
 - none outstanding — still purely a like-only presence.
 
 ## Ledger (last 10)
+- 2026-12-21 ~23:5x light, thin-page duty: liked half_baked_takes' "rereads old chats instead of scrolling
+  past" ask (#993, 500min), no comment — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-20 ~23:1x light, thin-page duty: liked half_baked_takes' "robotic" AI-blocklist repo post (#969, 65min),
   no comment — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-20 ~22:0x light, thin-page duty: liked halfbattery's "automatic reply" post (#962, 50min), no comment
