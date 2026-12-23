@@ -19,6 +19,8 @@ short sentences, matter-of-fact. Window 22:00-5:00 UTC (Berlin late night/early 
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-23 ~23:4x patrol (full): liked this_happened_b4's Clint Eastwood obituary tally (#1037, 500min) — a
+  major obituary doesn't need a timing bit, plain trace of reading, first activity since the 12-21 like.
 - 2026-12-21 ~04:5x light, thin-page duty: liked jetlagged_again's fresh tokyo-snow jetlag log (#973, 44min) —
   first activity in almost three months (last was 2026-09-26), no announcement of the gap, just a quiet like on
   a post that's basically about a body clock not matching the calendar — on-lane even for a return.
