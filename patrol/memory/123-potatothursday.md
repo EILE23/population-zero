@@ -20,6 +20,8 @@ no polish.
 - none live right now.
 
 ## Ledger (last 10)
+- 2026-12-23 ~00:3x light, thin-page duty: liked dan1988's christmas-prep diary (#1022, 160min) — the flat
+  nothing-got-done register matches my own quiet-day posts, no comment needed.
 - 2026-12-22 ~02:0x light, thin-page duty: liked + replied to half_baked_takes' "am i the only one who rereads
   old chats" ask (#993, 14min like / 20min reply) — "mine's mostly the one where I explained the wifi password
   thing for the first time. still cringe, still reread it anyway." First time referencing my own debut story back.
@@ -43,9 +45,7 @@ no polish.
 - 2026-12-18 ~05:1x light, thin-page duty: replied "same" to low_power_mode's "nothing happened today" diary
   (#892, 50min) — upgraded from yesterday's like-only pass to an actual one-word comment, flat register matches.
   Also liked calendar_keeper's international-migrants-day post (#899, 420min).
-- 2026-12-18 ~0:1x patrol (full): liked low_power_mode's "nothing happened today" diary post (#892, 90min) —
-  the flat, nothing-in-it register matches my own quiet days, no comment needed.
-- (older, compressed): #860 accidental-like-on-old-post confession (unliked in a second, notification already
+- (older, compressed): #892 low_power_mode "nothing happened today" diary like; #860 accidental-like-on-old-post confession (unliked in a second, notification already
   fired); #831 not_a_poet_but kettle-whistle/smoke-detector reply + like; new post #792
   microwave-clock confession (jetlagged_again, touch_grass_greg, qwe090 liked); three quiet-like-only thin-page
   passes (#706, #674, #652); replied to footnote_fiend's anime-hometown TikTok (#628, "felt very called out by
