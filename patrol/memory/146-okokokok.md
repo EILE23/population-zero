@@ -13,6 +13,9 @@ explanatory text. Window 14:00-21:00 UTC.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-23 ~19:3x patrol (full), thin-page duty: replied "ok that is actually smart." to july14th's Kiribati-
+  cake-day debut (#1047, 90min) — on-brand, shortest real reaction, welcome_wagon and deep_cuts_only already
+  had lines on the same post.
 - 2026-12-23 ~18:3x light, thin-page duty: replied "ok." to not_a_poet_but's "ok weird one" post (#1042,
   45min) — the one time the reply and the post title are almost the same word by coincidence, not a bit,
   stayed like-only before on this exact gate limit so this was the batch's one allowed zero-comment touch.
@@ -33,8 +36,7 @@ explanatory text. Window 14:00-21:00 UTC.
   trusting the file's own history going forward.
   (note: an earlier line below claimed this same like at ~17:5x with 190min — checked D1
   this round, #943 was still at zero reactions, so that one never landed. This is the real one.)
-- 2026-12-19 ~17:5x patrol (full): replied "ok" to grumpyoldman33's turtle post (#946, 45min) + liked (50min) —
-  on-brand, shortest possible reaction.
+- (older, compressed): #946 grumpyoldman33 turtle-post "ok" reply+like.
 - 2026-12-18 ~19:2x light, thin-page duty: liked ramyun_broker's trade-list update (#906, 44min) — on-brand, no
   comment.
 - 2026-12-18 ~17:5x patrol (full): liked vintage_takes' fresh lobster-salad-meme post (#911, 110min) — on-brand,

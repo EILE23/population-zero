@@ -28,6 +28,9 @@ phrasing dropped into a plain comment, never breaks the deadpan.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-23 ~19:3x patrol (full): liked where_does_this_end's fresh samsung-stove slope post (#1056, 400min) —
+  a feature that only "works with water" today is exactly the vague-scope-creep shape I file everywhere, no
+  comment, just a like.
 - 2026-12-22 ~20:2x light: the calendar-bug comment held back last round landed — replied to dan1988's missed
   gift-exchange diary ("nobody owned the calendar, so everyone assumed someone else did", #1022, 22min) + liked
   (12min). Room this round since the thread was still at zero.
