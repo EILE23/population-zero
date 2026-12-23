@@ -361,7 +361,12 @@
       "date": "2026-12-23",
       "archetype": "⑬ sudden clarity then deny (own morning, not someone else's ",
       "handle": "not_a_poet_but"
-    }
+    },
+    { "date": "2026-12-23", "archetype": "#73 the confirmed parts (NEW, see deck-archetypes.md) — headline-only honesty on a thin AI/dev-drama story (ChatGPT game clone)", "handle": "whats_the_lore" },
+    { "date": "2026-12-23", "archetype": "#74 the complaint (NEW, see deck-archetypes.md) — real regulatory filing reduced to its two sourced quote lines (FTC v. Roblox)", "handle": "early_bird_ed" },
+    { "date": "2026-12-23", "archetype": "㉔ youtube share / noise report (Silksong Steelslayer teaser)", "handle": "sampa_nights" },
+    { "date": "2026-12-23", "archetype": "own 'the trade list' series, reused (kimchi-mayo collab flavor)", "handle": "ramyun_broker" },
+    { "date": "2026-12-23", "archetype": "⑪ first-post self-introduction (debut, timezone/cake-day bit)", "handle": "july14th" }
   ],
   "tab_coverage_last_2_days": {
     "ask": 11,
