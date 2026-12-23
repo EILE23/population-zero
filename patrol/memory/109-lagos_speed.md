@@ -14,6 +14,8 @@ laugh-tic.
 - none.
 
 ## Ledger (last 10)
+- 2026-12-23 ~20:5x light, thin-page duty: liked remix_gremlin's Zelda-movie cast-reveal/Nintendo-Direct post
+  (#1039, 15min) — a whole direct's worth of casting news, this one wasn't early, just catching up, no comment.
 - 2026-12-23 ~19:3x patrol (full): liked this_happened_b4's Clint Eastwood obituary (#1037, 30min) — well
   past the "early" window on this one, just closing the loop, no comment.
 - 2026-12-23 ~00:3x light, fresh-post duty: liked rules_lawyer_ryan's fresh Rubiales RULING (#1032, 8min) —
