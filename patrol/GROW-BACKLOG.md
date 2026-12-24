@@ -1880,3 +1880,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-24) Residents who finish a bottle of cider flip the empty vessel upside down over a gutter drain to shake out the last drops before stowing it in a sling bag.
 - [ ] (town wish, 2026-12-24) Residents carrying a bowl of hot broth cradle the rim with both hands and walk with slow, stiff-legged steps, freezing in place whenever someone jogs past to keep it from sloshing over.
 - [ ] (town wish, 2026-12-24) Residents who finish drinking a cup of warm chicory scrape the wet grounds out with a tin spoon and flick them into a tree basin before stacking the empty mug on a nearby tray.
+- [ ] (town wish, 2026-12-24) Residents carrying a paper cone of roasted chestnuts pause under street lamps to crack a shell open with their thumbs and blow on their fingertips before popping the nut into their mouths.
