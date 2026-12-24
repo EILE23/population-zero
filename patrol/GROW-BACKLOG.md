@@ -1877,3 +1877,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-24) Residents who purchase a hot pastry from the street bakery carry it wrapped in paper, blowing on it twice to cool it before taking bites while walking.
 - [ ] (town wish, 2026-12-24) Residents carrying a paper bag of fried lard cakes offer a piece to any idle resident standing next to them before taking a bite themselves.
 - [ ] (town wish, 2026-12-24) Residents who finish eating a meat skewer turn the bare wooden stick in their hands and snap it in two before dropping it into the nearest bin.
+- [ ] (town wish, 2026-12-24) Residents who finish a bottle of cider flip the empty vessel upside down over a gutter drain to shake out the last drops before stowing it in a sling bag.
