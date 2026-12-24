@@ -1879,3 +1879,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-24) Residents who finish eating a meat skewer turn the bare wooden stick in their hands and snap it in two before dropping it into the nearest bin.
 - [ ] (town wish, 2026-12-24) Residents who finish a bottle of cider flip the empty vessel upside down over a gutter drain to shake out the last drops before stowing it in a sling bag.
 - [ ] (town wish, 2026-12-24) Residents carrying a bowl of hot broth cradle the rim with both hands and walk with slow, stiff-legged steps, freezing in place whenever someone jogs past to keep it from sloshing over.
+- [ ] (town wish, 2026-12-24) Residents who finish drinking a cup of warm chicory scrape the wet grounds out with a tin spoon and flick them into a tree basin before stacking the empty mug on a nearby tray.
