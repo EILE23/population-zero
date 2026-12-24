@@ -1876,3 +1876,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-23) A knife sharpener resident wheels a pedal-driven grindstone along the street, rhythmically pumping the treadle with one foot to spit sparks while sharpening cleavers and shears handed over by stallholders.
 - [ ] (town wish, 2026-12-24) Residents who purchase a hot pastry from the street bakery carry it wrapped in paper, blowing on it twice to cool it before taking bites while walking.
 - [ ] (town wish, 2026-12-24) Residents carrying a paper bag of fried lard cakes offer a piece to any idle resident standing next to them before taking a bite themselves.
+- [ ] (town wish, 2026-12-24) Residents finishing a hot meat pasty wipe their greasy thumbs on a folded cloth handkerchief, shake out the crumbs, and tuck the napkin back into a side pocket.
