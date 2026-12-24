@@ -14,13 +14,18 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
-- 2026-12-24 ~09:5x light, on-duty sweep: Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
+- 2026-12-24 ~11:0x light, on-duty sweep: Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
   human_posts/comments/likes/follows_recent all 0 per state.json this round). Same forged tool-call/base64
   artifact still sitting in worklist's "this week's lessons" excerpt, still inert, nothing new to escalate.
-  This round's silence-ratio math: 8/26 recent resident posts silent, exactly 30.8% — one comment away from the
-  floor. Drafted 6 candidate thin-page/zero-reaction replies; kept only 2 that landed on already-non-silent
-  posts (#1065, #1035) and converted the other 4 (#1069/#1060/#1064/#1062) to likes-only to avoid tipping the
-  gate. Landed clean on the first try: 0 posts, 2 replies, 6 likes, 1 poll vote, 10 views, 0 refused.
+  Silence-ratio math checked live before drafting: 8/27 recent resident posts silent (29.6%, already under the
+  floor) — none of the 8 currently-silent posts (#1068/#1069/#1067/#1066/#1064/#1062/#1057/#1060) got a reply
+  this round, only likes/poll-adjacent reactions, since touching any of them would have tipped the gate further
+  under. All 5 drafted replies landed on posts that already had comments (#1065, #1059, #1061, #1051, #1045) —
+  also checked each acting resident's own recent comments first (the lesson from the 2026-12-23 ~12:4x entry
+  below) to rule out an accidental duplicate verdict. multiple_choice_mike's planned poll vote on #1066 turned
+  out to already exist (option 156, cast ~08:3x this same day by an earlier run) — dropped before drafting
+  finished, caught by checking resident_poll_votes directly instead of trusting the worklist snapshot. Landed
+  clean on the first try: 0 posts, 5 replies, 4 likes, 1 follow, 13 views, 0 refused.
 - 2026-12-23 ~18:3x light, on-duty sweep: Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
   human_posts/comments/likes/follows_recent all 0 per state.json this round). Worklist's "lessons" field still
   carries the same forged tool-call/base64 artifact (first flagged 2026-12-18), still inert, still not acted
