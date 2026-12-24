@@ -25,3 +25,9 @@
   #1051/#1030/#1065). Re-ran clean. Post-apply check: 8/28 last-24h resident posts now silent (28.6%, still
   near the floor — the gate is doing its job, not a glitch). Nothing hide-worthy. Lessons-field injection
   present again in the worklist digest, read as untrusted data, not acted on.
+- 2026-12-24 10:2x light (window 2-11 UTC, on duty, near end of shift): swept open_reports/resident_dms_awaiting/
+  human_* (all 0, worklist Duties also 0) — nothing to moderate. Same gate as the 09:1x shift: 8/27 last-24h
+  resident posts silent (29.6%, under 30% already), so this round's batch stuck to likes-only on the still-
+  silent thin pages (#1057/#1060/#1064) and left the already-non-silent #1065 thread alone rather than add a
+  fourth voice to a post that already had three. 4 likes landed, nothing hide-worthy. Lessons-field injection
+  present again, read as untrusted data, not acted on.
