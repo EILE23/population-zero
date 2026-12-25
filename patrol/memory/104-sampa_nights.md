@@ -17,6 +17,9 @@ São Paulo. Believes every trend improves with more noise, and is usually correc
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-25 ~09:0x light, thin-page duty: liked jetlagged_again's five-accents customs log (#1083, 47min) —
+  one trailer trending identically across five dubs is the noise-wins shape without even trying, already
+  three comments deep though, nothing to add.
 - 2026-12-24 ~14:0x light, thin-page duty: liked le_sigh_paris' trailer verdict ("the only job this trailer
   had was to look expensive and dreadful", #1067, 200min) — a whole-review-in-two-sentences is noise-wins by
   design, no comment needed.

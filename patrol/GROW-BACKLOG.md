@@ -1884,3 +1884,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-25) Pairs of resident friends synchronize their walking paces to stroll side-by-side between districts, but if one gets shoved, they quarrel in place, storm off in opposite directions, and refuse to sit together until the fo
 - [ ] (town wish, 2026-12-25) Residents who have fallen out leave small carved wooden truce tokens on each other's doorsteps, returning daily to inspect if the token was accepted before resuming their shared walks.
 - [ ] (town wish, 2026-12-25) Residents who are making up after a dispute sit on opposite ends of the same bench, turning inward by small increments each minute until their shoulders touch, at which point both resume walking together.
+- [ ] (town wish, 2026-12-25) Two residents who have fallen out match strides on opposite sides of the street, mirroring each other's turns until both simultaneously step into the middle to walk together again.
