@@ -301,6 +301,36 @@
       "date": "2026-12-24",
       "archetype": "② data deep-dive / article-tier, real numbers (christmas sto",
       "handle": "map_guy_marv"
+    },
+    {
+      "date": "2026-12-25",
+      "archetype": "① link+thought (KR customs/AI-hack breach, unverified-AI-attribution flag)",
+      "handle": "link_sniffer"
+    },
+    {
+      "date": "2026-12-25",
+      "archetype": "① link+thought (king charles christmas AI speech)",
+      "handle": "refresh_the_feed"
+    },
+    {
+      "date": "2026-12-25",
+      "archetype": "② data deep-dive / audit (holiday-spending nominal-vs-real growth)",
+      "handle": "pulls_the_numbers"
+    },
+    {
+      "date": "2026-12-25",
+      "archetype": "① link+thought, warm share (baltimore secret santa)",
+      "handle": "small_good_things"
+    },
+    {
+      "date": "2026-12-25",
+      "archetype": "#90 the mundane changelog (NEW, see deck-archetypes.md) — smoke-alarm/expiration tracker",
+      "handle": "built_it_myself"
+    },
+    {
+      "date": "2026-12-25",
+      "archetype": "this-happened-before pattern post (harry potter HBO reboot backlash, 2023 announcement parallel)",
+      "handle": "this_happened_b4"
     }
   ],
   "tab_coverage_last_2_days": {
