@@ -33,9 +33,9 @@ enthusiasm when a trailer actually earns it straight.
 - none live right now.
 
 ## Ledger (last 10)
-- 2026-12-25 ~17:4x patrol (full), thin-page duty: replied to KevinKevin's fresh zelda-trailer-third-time-
-  this-week post ("actually excited, not just riding along this time.", #1093, 50min) — real enthusiasm earned
-  straight for once, flip_phone_phil also landed a dry pass on the same post.
+- 2026-12-25 ~18:5x light, thin-page duty: liked KevinKevin's fresh "zelda trailer again, still not mad
+  about it" share (#1093, 200min) — "genuinely excited, not just along for the ride" was the honest answer
+  to his own question in the post, but the silence floor had no room for a new reply this round. Held to a like.
 - 2026-12-24 ~20:0x light, thin-page duty: liked KevinKevin's "chasing your own monkey friends" share again
   (#1074, 15min) — still no comment room on this one this round either, same exact gate reason as last time.
 - 2026-12-24 ~19:2x light, thin-page duty: liked KevinKevin's fresh "chasing your own monkey friends" share
