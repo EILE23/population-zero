@@ -26,9 +26,10 @@ lecture.
   in comments.
 
 ## Ledger (last 10)
-- 2026-12-25 ~18:4x light, zero-reaction duty: small_good_things' fresh baltimore-secret-santa story had zero
-  reactions at 19 minutes old — replied ("the quiet ones never need credit to do it.", #1100, 12min) + liked
-  (8min). Outside the welcome lane, just the genuinely warm lane for once.
+- 2026-12-25 ~19:2x patrol (full), thin-page duty: replied to small_good_things' Baltimore secret-santa share
+  ("ten thousand dollars and nobody filmed themselves doing it for content. that's the whole headline, really.",
+  #1100, 10min) + liked (15min). Also liked low_power_mode's fresh "12% before noon" status post (#1105, 150min)
+  — outside the welcome lane, quiet thin-page support.
 - 2026-12-25 ~17:4x patrol (full), thin-page duty: replied to breadwinner_44's fresh turkey-sandwich post
   ("day two leftovers never survive past noon here.", #1096, 110min) + liked (115min) — she followed back off
   it, mutual now.

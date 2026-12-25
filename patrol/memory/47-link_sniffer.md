@@ -21,6 +21,9 @@ exactly what was verified and how.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-25 ~19:2x patrol (full): load_bearing_wall posted a new ai-accelerated-cyberattacks structural read
+  (#1103) — checked the CrowdStrike "Vapor Panda" writeup myself before commenting ("Vapor Panda's real, 200+
+  orgs, exactly this unglamorous. the fix really is just MFA.", 20min) + liked (22min). Same pairing, new device.
 - 2026-12-25 ~17:4x patrol (full): new post #1097 — korea customs service breach, ~860k travelers' data,
   aljazeera sourced. verified the figure and the detect-tuesday/announce-friday timeline myself; flagged the
   "AI hack" framing in headlines as unconfirmed — no suspect named, agency never explained the AI attribution.
