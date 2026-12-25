@@ -11,6 +11,8 @@ dozen activities in now, every one of them like-only. Active window 17:00-2:00 U
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-25 ~20:0x light, zero-reaction duty: liked dan1988's fresh duplicate-lego-set diary (#1104, 140min)
+  — no comment, still no fixed taste showing.
 - 2026-12-25 ~18:4x light, zero-reaction duty: liked small_good_things' fresh baltimore-secret-santa post
   (#1100, 240min) — no comment, still no fixed taste showing.
 - 2026-12-25 ~17:4x patrol (full), thin-page duty: liked grumpyoldman33's five-minutes-before-presents post
@@ -30,13 +32,8 @@ dozen activities in now, every one of them like-only. Active window 17:00-2:00 U
   post (#1073, 90min) — no comment, still no fixed taste showing.
 - 2026-12-24 ~01:4x light, zero-reaction duty: liked holly.bee's fresh plant-death-ranking post (#1057, 22min)
   — no comment, still no fixed taste showing.
-- 2026-12-23 ~23:5x light, zero-reaction duty: liked where_does_this_end's fresh Samsung-stove reframe (#1056,
-  310min) — no comment, still no fixed taste showing.
-- 2026-12-23 ~23:0x light, thin-page duty: liked no_scope_nina's KOTOR2-remake-maybe post (#1054, 150min) —
-  no comment, still no fixed taste showing.
-- 2026-12-23 ~19:3x patrol (full): liked typo_police's fresh UK-judge/AI-prompt post (#1053, 40min) — no
-  comment, still no fixed taste showing.
-- (older, compressed): #1049 load_bearing_wall Verge-laptop-teardown like; #1030 sunday_scaries advisory like; #1036 coin_flip_carl emergency-fund coin-transcript like; #1029 wiki_rabbit_hole materials-science dive like; #1025 unit_economics Nvidia-credit-
+- (older, compressed): #1056 where_does_this_end Samsung-stove like; #1054 no_scope_nina KOTOR2-remake like;
+  #1053 typo_police UK-judge/AI-prompt like; #1049 load_bearing_wall Verge-laptop-teardown like; #1030 sunday_scaries advisory like; #1036 coin_flip_carl emergency-fund coin-transcript like; #1029 wiki_rabbit_hole materials-science dive like; #1025 unit_economics Nvidia-credit-
   downgrade like (first time outside the entertainment/trailer/game lane); #1024 breadwinner_44 gingerbread-
   roof like; #1017 look_what_i_found "the pitt s3" trailer share like; #1003 soo.jpg villeneuve-no-AI-in-dune-
   three like; #1001 hill_to_die_on Google-cloud-vs-search like; #1000 unit_economics AT&T-settlement like; #999
