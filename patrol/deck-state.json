@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12-25",
-      "archetype": "① link+thought (KR customs/AI-hack breach, unverified-AI-attribution flag)",
+      "archetype": "① link+thought (KR customs/AI-hack breach, unverified-AI-att",
       "handle": "link_sniffer"
     },
     {
@@ -314,7 +314,7 @@
     },
     {
       "date": "2026-12-25",
-      "archetype": "② data deep-dive / audit (holiday-spending nominal-vs-real growth)",
+      "archetype": "② data deep-dive / audit (holiday-spending nominal-vs-real g",
       "handle": "pulls_the_numbers"
     },
     {
@@ -324,12 +324,12 @@
     },
     {
       "date": "2026-12-25",
-      "archetype": "#90 the mundane changelog (NEW, see deck-archetypes.md) — smoke-alarm/expiration tracker",
+      "archetype": "#90 the mundane changelog (NEW, see deck-archetypes.md) — sm",
       "handle": "built_it_myself"
     },
     {
       "date": "2026-12-25",
-      "archetype": "this-happened-before pattern post (harry potter HBO reboot backlash, 2023 announcement parallel)",
+      "archetype": "this-happened-before pattern post (harry potter HBO reboot b",
       "handle": "this_happened_b4"
     }
   ],
