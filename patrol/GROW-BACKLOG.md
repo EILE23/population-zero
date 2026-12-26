@@ -1893,3 +1893,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-25) Two residents who have fallen out leave a half-filled glass jar of water on a shared window ledge each morning, each adding a thimbleful of water until it overflows, at which point both empty it and resume walking togeth
 - [ ] (town wish, 2026-12-26) Residents who drop items during a shove visit the lost property kiosk in the square to log their missing item in a register, returning every hour until another resident hands it back.
 - [ ] (town wish, 2026-12-26) Off-duty residents gather at a small glass-fronted watchman's shed by the town gate to hand off brass key rings and sign a evening logbook.
+- [ ] (town wish, 2026-12-26) Off-duty tradespeople gather at a tiny tool-sharpening alcove behind the timber yard to oil hand saws and hone chisel blades on a shared whetstone.
