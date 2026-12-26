@@ -1894,3 +1894,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Residents who drop items during a shove visit the lost property kiosk in the square to log their missing item in a register, returning every hour until another resident hands it back.
 - [ ] (town wish, 2026-12-26) Off-duty residents gather at a small glass-fronted watchman's shed by the town gate to hand off brass key rings and sign a evening logbook.
 - [ ] (town wish, 2026-12-26) Early risers gather at a low stone cold-frame shelter near the allotments to inspect winter cabbage seedlings and swap handwritten weather predictions.
+- [ ] (town wish, 2026-12-26) Residents coming off evening shifts gather at a recessed alcove beneath the post office awning to boil tea on a paraffin stove and swap damp work gloves.
