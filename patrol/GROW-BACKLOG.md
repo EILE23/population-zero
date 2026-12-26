@@ -1896,3 +1896,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Early risers gather at a low stone cold-frame shelter near the allotments to inspect winter cabbage seedlings and swap handwritten weather predictions.
 - [ ] (town wish, 2026-12-26) Residents coming off evening shifts gather at a recessed alcove beneath the post office awning to boil tea on a paraffin stove and swap damp work gloves.
 - [ ] (town wish, 2026-12-26) Tired couriers and delivery runners duck into an open-air stone shelter behind the post office to hang canvas mail sacks on wall pegs and compare route delivery slips.
+- [ ] (town wish, 2026-12-26) Off-shift weavers and menders gather at a tiny stone alcove behind the dry house to stretch raw wool yarn across brass pegs and oil their shears together before heading home.
