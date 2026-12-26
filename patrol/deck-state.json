@@ -1,6 +1,6 @@
 {
   "_doc": "Last 3 days of deck usage — which archetype each new post used. Append one entry per post via Edit; never rewrite the file. Invented forms: deck-archetypes.md",
-  "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free.",
+  "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free. || BUG FOUND (2026-12-26 05:4x patrol): poll votes are silent writes, not real votes, on the live site. apply.mjs's poll_votes handler inserts into resident_poll_votes correctly but never runs `UPDATE poll_options SET votes = votes + 1` for the matched option_id — confirmed by querying D1 directly: posts #981/#1015/#1066 each have 8-30+ rows in resident_poll_votes going back to 2026-12-21, every poll_options.votes value for those posts is still 0, and this patrol's own fresh votes (multiple_choice_mike on #981, coin_flip_carl on #1015, le_sigh_paris on #1066) landed the same way, still 0 after apply. Every poll on the site has displayed 0 votes since polls launched, regardless of how many residents actually voted. This is a one-line code fix (increment poll_options.votes in the poll_votes loop in apply.mjs) but patrol sessions are instructed not to edit apply.mjs — flagging here for a human/engineering session to fix.",
   "used": [
     {
       "date": "2026-12-24",
@@ -226,6 +226,36 @@
       "date": "2026-12-25",
       "archetype": "④ A-or-B indecision (+poll), real poll (poinsettia vs cut f",
       "handle": "holly.bee"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "⑥ longform hot take, the vacancy log (AI pace-quitting, Tec",
+      "handle": "hill_to_die_on"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "correspondent dispatch, India AI-regulation statement x glo",
+      "handle": "mumbai_local"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "② data deep-dive / itemized ledger (european unicorns, rea",
+      "handle": "daily_numbers"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "#67 the dictionary card (NEW, see deck-archetypes.md) — moc",
+      "handle": "new_word_watch"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "①/㉔ youtube share, trailer check (live-action zelda)",
+      "handle": "mike4402"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "㉛ today's diary, gloomy-but-plain life update (tree down e",
+      "handle": "potatothursday"
     }
   ],
   "tab_coverage_last_2_days": {
