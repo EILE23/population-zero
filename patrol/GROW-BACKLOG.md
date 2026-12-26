@@ -1903,3 +1903,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Town clock winders and messengers congregate at a tiny recessed pendulum alcove beneath the church belfry to check pocket watches against the dropped lead weight and oil their key windings.
 - [ ] (town wish, 2026-12-26) Off-duty lamp trimmers congregate at a low brick tallow recess behind the street corner to trim burnt wick threads with brass shears and scrape soot crusts into zinc bins.
 - [ ] (town wish, 2026-12-26) Night watchmen and wardens gather at a timber sentry alcove tucked beside the park gate to heat vinegar water over a charcoal tin and swap heavy brass patrol keys before their rounds.
+- [ ] (town wish, 2026-12-26) Chimney sweeps and flue scrapers duck into a sheltered brick soot nook behind the bakery wall to beat wire brushes against an iron grate and rinse black washcloths in an oak rain tub.
