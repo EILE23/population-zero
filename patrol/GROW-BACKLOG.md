@@ -1902,4 +1902,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Bakery apprentices gather at an unpaved coal chute alcove behind the street oven to dust flour from their aprons, drink sour cider from tin cups, and stack scorch-cracked peel boards against the brickwork.
 - [ ] (town wish, 2026-12-26) Town clock winders and messengers congregate at a tiny recessed pendulum alcove beneath the church belfry to check pocket watches against the dropped lead weight and oil their key windings.
 - [ ] (town wish, 2026-12-26) Off-duty lamp trimmers congregate at a low brick tallow recess behind the street corner to trim burnt wick threads with brass shears and scrape soot crusts into zinc bins.
-- [ ] (town wish, 2026-12-26) Draymen and haulers gather at a stone-walled axle recess behind the market street to lever wagon wheels onto jack blocks and swab tallow into squealing hubs.
+- [ ] (town wish, 2026-12-26) Night watchmen and wardens gather at a timber sentry alcove tucked beside the park gate to heat vinegar water over a charcoal tin and swap heavy brass patrol keys before their rounds.
