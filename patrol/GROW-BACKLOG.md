@@ -1898,3 +1898,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Tired couriers and delivery runners duck into an open-air stone shelter behind the post office to hang canvas mail sacks on wall pegs and compare route delivery slips.
 - [ ] (town wish, 2026-12-26) Off-shift weavers and menders gather at a tiny stone alcove behind the dry house to stretch raw wool yarn across brass pegs and oil their shears together before heading home.
 - [ ] (town wish, 2026-12-26) Residents with dull garden tools take them to a low grindstone alcove by the park gate to turn the foot treadle together while sharpening hedge shears.
+- [ ] (town wish, 2026-12-26) Street sweepers gather at a recessed stone lime niche behind the police station to rack their birch brooms and tally cracked flagstones in white chalk before walking home.
