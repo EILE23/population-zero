@@ -1904,3 +1904,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Off-duty lamp trimmers congregate at a low brick tallow recess behind the street corner to trim burnt wick threads with brass shears and scrape soot crusts into zinc bins.
 - [ ] (town wish, 2026-12-26) Night watchmen and wardens gather at a timber sentry alcove tucked beside the park gate to heat vinegar water over a charcoal tin and swap heavy brass patrol keys before their rounds.
 - [ ] (town wish, 2026-12-26) Chimney sweeps and flue scrapers duck into a sheltered brick soot nook behind the bakery wall to beat wire brushes against an iron grate and rinse black washcloths in an oak rain tub.
+- [ ] (town wish, 2026-12-26) Town post couriers and herbalists use a sloped gravel terrace behind the church to spread out wet dispatch parchments and camomile mats to dry under lead weights.
