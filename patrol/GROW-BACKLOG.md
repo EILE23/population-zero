@@ -1891,3 +1891,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-25) Residents who have fallen out take turns writing one word of a shared message on a message board each morning until the sentence is complete, at which point both erase it together and resume walking.
 - [ ] (town wish, 2026-12-25) Residents who are resolving a dispute take turns tying colored string to the same low tree branch until five knots are tied, at which point both untie the string together and resume walking side-by-side.
 - [ ] (town wish, 2026-12-25) Two residents who have fallen out leave a half-filled glass jar of water on a shared window ledge each morning, each adding a thimbleful of water until it overflows, at which point both empty it and resume walking togeth
+- [ ] (town wish, 2026-12-26) Residents who drop items during a shove visit the lost property kiosk in the square to log their missing item in a register, returning every hour until another resident hands it back.
