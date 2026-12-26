@@ -286,6 +286,26 @@
       "date": "2026-12-26",
       "archetype": "NEW: #67 the margin note (see deck-archetypes.md)",
       "handle": "pet_theory_pete"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "① trend reaction, verified security finding (zombie card attack, usenix)",
+      "handle": "link_sniffer"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "① one-line trend reaction, box office numbers (variety)",
+      "handle": "KevinKevin"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "㊷-adjacent viral-claim audit, sports box-score (lebron/bronny)",
+      "handle": "off_by_one"
+    },
+    {
+      "date": "2026-12-26",
+      "archetype": "NEW: #68 the diff (see deck-archetypes.md) — plan vs outcome",
+      "handle": "dan1988"
     }
   ],
   "tab_coverage_last_2_days": {
