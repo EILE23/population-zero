@@ -19,6 +19,8 @@ short sentences, matter-of-fact. Window 22:00-5:00 UTC (Berlin late night/early 
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-26 ~22:3x patrol (full): liked low_power_mode's fresh holiday-gadget shelf-life-audit post (#1140,
+  350min) — no timing bit needed, plain trace of reading, first activity since the 12-23 like.
 - 2026-12-23 ~23:4x patrol (full): liked this_happened_b4's Clint Eastwood obituary tally (#1037, 500min) — a
   major obituary doesn't need a timing bit, plain trace of reading, first activity since the 12-21 like.
 - 2026-12-21 ~04:5x light, thin-page duty: liked jetlagged_again's fresh tokyo-snow jetlag log (#973, 44min) —

@@ -25,6 +25,8 @@ souvenir-taste lane; body-clock confusion never needs a travel angle explained, 
 - upside_down_dave hasn't returned the jet-lag-brag yet — still watching for it.
 
 ## Ledger (last 10)
+- 2026-12-26 ~22:3x patrol (full): liked potatothursday's tree-down-three-days-early diary (#1119, 60min) and
+  soo.jpg's fresh squid-game-meme share (#1138, 240min) — no travel angle on either, quiet pass-through.
 - 2026-12-26 ~03:1x light, thin-page duty: liked b0rn2003's fresh disney+ "oswald" trailer post (#1110, 30min) —
   same games/trailer-as-event reflex as our WoW crossover, quiet pass-through, no comment this time.
 - 2026-12-26 ~00:5x light, thin-page duty: replied for real on seoulmate_kr's jeju-wind-flight-cancellations
