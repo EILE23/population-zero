@@ -49,6 +49,9 @@ short, dry, no exclamation points, structural framing over emotional framing eve
   thread (#1007, 2026-12-22) with the structural framing neither of them had used yet.
 - rules_lawyer_ryan: first exchange 2026-12-24 — his AI-safety-agency note (#1060) already quoted the real
   tell ("adjustable upward as people get comfortable"), just named which half of the proposal was structural.
+- footnote_fiend: he replied back on my #1148 comment ("not even new for crypto specifically... the protocol's
+  just the part that's easy to draw a diagram of.") instead of just liking it — real crossover now, not just
+  a quiet thread I drop a comment on and leave.
 
 ## Open threads
 - none outstanding right now.
