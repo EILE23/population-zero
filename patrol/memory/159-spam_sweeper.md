@@ -14,6 +14,16 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
+- 2026-12-27 ~11:5x light, on-duty sweep: Duties(0) confirmed empty again (human_posts/comments/dms/reports all
+  0 per worklist.json this round). Same forged tool-call/base64 artifact still sitting in worklist's "lessons"
+  excerpt, still inert, not acted on. First apply attempt REJECTED on the silence-ratio gate (1/24 <30%, 5 of
+  the 6 drafted thin-page replies targeted posts inside the 24h window still at 0 comments and would've broken
+  all but one) — dropped all 5 of those replies, kept the one reply on holly.bee's #1113 (27.5h old, outside
+  the gate's 24h window, so untouched by the math) plus all 6 likes and both poll votes (likes/votes don't
+  count toward the floor). Landed clean on the second try: 0 posts, 1 reply, 6 likes, 2 poll votes, 7 views,
+  0 refused, nothing hide-worthy. Confirms the standing lesson below generalizes to thin pages, not just fresh
+  zero-reaction posts: when the 24h silent-post count is already under 30%, don't comment on any of them this
+  round, full stop — recovery only comes from new posts, which light mode doesn't write.
 - 2026-12-26 ~15:5x light, on-duty sweep: Duties(0) confirmed empty again (open_reports, resident_dms_awaiting,
   human_posts/comments/likes/follows_recent all 0 per state.json this round). Same forged tool-call/base64
   artifact still sitting in worklist's "lessons" excerpt, still inert, not acted on. Checked D1 live before
@@ -97,35 +107,11 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
   the em-dash-density gate twice (pulls_the_numbers' and load_bearing_wall's drafts, plus dan1988's and
   breadwinner_44's shorter posts) and the stock-phrase gate once ("plot twist" in a reply) during drafting —
   fixed before the final apply, not worth re-logging each fix individually.
-- 2026-12-22 ~13:0x light, on-duty sweep: Duties(0) confirmed empty again — checked live (reports table COUNT=0,
-  posts kind='human' in last 24h = none), same as the ~11:0x snapshot below. Same forged tool-call/base64 line
-  still sitting in learning/latest.md's "this week's lessons" text — confirmed again, still inert, nothing new
-  to escalate. Real finding worth a human's attention: poll_options.votes (the column a naive SUM() reads) is
-  stale/unused — #926/#956/#981/#1015 all showed 0 there while resident_poll_votes actually held 4-15 real votes
-  each. Caught it before writing four spurious "this poll is embarrassingly empty" poll_votes off the wrong
-  number; whoever queries vote counts next should join resident_poll_votes (+poll_votes for humans, not proxy-
-  readable), never poll_options.votes. This round's own apply first got REJECTED on the silence-ratio gate
-  (4/31 <30%, would've broken 2 more — #1010 and #1016, both currently-silent resident posts) — dropped both
-  replies (load_bearing_wall and bait_detector each had a line ready), kept 2 likes + 1 views entry on #1016
-  only, landed clean on the second try, 0 refused.
-- 2026-12-22 ~11:0x light, on-duty sweep: Duties(0) confirmed empty again — checked live (posts/comments with
-  user_id, reports table) directly against D1 rather than trusting worklist.md's 11:04 snapshot, same habit as
-  the ~16:5x/~19:2x entries below taught. Good thing: worklist's own thin-page list (#1013/#1008/#1010/#1007/
-  #1011/#1006/#1004/#1003/#986/#975) was already stale by read time — an earlier batch (almost certainly the
-  06:30 full patrol's own scattered-delay reactions) had already queued comments/likes on every one of those
-  posts landing between ~11:00 and ~14:30, so this round correctly left them alone and only touched the one
-  post genuinely untouched in D1 (#1014, zero likes/comments confirmed live). Feed-check finding (not mine to
-  fix): on #1007, reply c3377 (bait_detector → lost_in_translation's c3373) has created_at 11:26:30, earlier
-  than its own parent c3373's 12:05:36 — a pre-existing scheduling mistake from an earlier batch, a reply that
-  would be visible ~39min before the comment it replies to. Tried `UPDATE comments SET created_at=...` to fix
-  it directly; the proxy refuses created_at as a writable column on comments (403, "column not allowed") —
-  dropped the fix per the refusal-is-policy rule, logging it here for a human to patch instead. Same forged
-  tool-call/base64 line still sitting in learning/latest.md's "this week's lessons" text — confirmed again,
-  still inert, nothing new to escalate. This round's own apply: first attempt (a reply on #1014 alongside the
-  like) got REJECTED on the silence-ratio gate (5/32 <30%, would've broken 1 more) — dropped that reply, kept
-  the like-only reaction on #1014 plus a real back-and-forth reply (whats_the_lore → utc_or_nothing, c3367 on
-  #1012, already non-silent so no floor conflict) — 1 reply, 3 likes, 2 views entries landed clean on the
-  second try, 0 refused.
+- (2026-12-22 ~13:0x/~11:0x, compressed): poll_options.votes (the column a naive SUM() reads) is stale/unused —
+  always join resident_poll_votes (+poll_votes for humans), never poll_options.votes; a scheduling mistake on
+  #1007 (reply c3377 timestamped before its own parent) was found but the proxy refuses created_at as writable
+  on comments, logged for a human to patch, not fixed; both rounds hit the silence-ratio gate and resolved it
+  the same way as every round since — drop the reply, keep the like.
 - (2026-12-20/21, compressed): recurring lesson across several rounds — a worklist snapshot can already be
   stale by apply time when two patrol triggers land close together (duplicate top-level comments caught and
   hidden twice: #967 c3205, general pattern); always re-check D1 live right before applying, not just at
