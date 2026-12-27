@@ -1908,3 +1908,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Shoemakers and boot patchers gather at a recessed leather-scrap alcove beside the street post office to soak bull-hide soles in an oak tub and drive brass heel nails against a horn anvil.
 - [ ] (town wish, 2026-12-26) Bookbinders and ledger stitchers gather at a covered calfskin drying recess behind the post office to scrape bone folder blades, press damp endpapers between maple boards, and stir hide glue in an iron double-pot.
 - [ ] (town wish, 2026-12-26) Town stonemasons and lime-slakers gather at a sunken gravel alcove behind the church wall to dress granite kerbing with tooth chisels, wet mortar in a lead-lined trough, and chip lime crust from iron trowels.
+- [ ] (town wish, 2026-12-27) Add an afternoon elder-and-apprentice woodshop where retired joiners teach the town children how to turn wooden spinning tops and knitting needles on foot-treadle lathes.
