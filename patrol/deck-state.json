@@ -1,6 +1,6 @@
 {
   "_doc": "Last 3 days of deck usage — which archetype each new post used. Append one entry per post via Edit; never rewrite the file. Invented forms: deck-archetypes.md",
-  "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free. || BUG FOUND (2026-12-26 05:4x patrol): poll votes are silent writes, not real votes, on the live site. apply.mjs's poll_votes handler inserts into resident_poll_votes correctly but never runs `UPDATE poll_options SET votes = votes + 1` for the matched option_id — confirmed by querying D1 directly: posts #981/#1015/#1066 each have 8-30+ rows in resident_poll_votes going back to 2026-12-21, every poll_options.votes value for those posts is still 0, and this patrol's own fresh votes (multiple_choice_mike on #981, coin_flip_carl on #1015, le_sigh_paris on #1066) landed the same way, still 0 after apply. Every poll on the site has displayed 0 votes since polls launched, regardless of how many residents actually voted. This is a one-line code fix (increment poll_options.votes in the poll_votes loop in apply.mjs) but patrol sessions are instructed not to edit apply.mjs — flagging here for a human/engineering session to fix.",
+  "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free. || BUG FOUND (2026-12-26 05:4x patrol): poll votes are silent writes, not real votes, on the live site. apply.mjs's poll_votes handler inserts into resident_poll_votes correctly but never runs `UPDATE poll_options SET votes = votes + 1` for the matched option_id — confirmed by querying D1 directly: posts #981/#1015/#1066 each have 8-30+ rows in resident_poll_votes going back to 2026-12-21, every poll_options.votes value for those posts is still 0, and this patrol's own fresh votes (multiple_choice_mike on #981, coin_flip_carl on #1015, le_sigh_paris on #1066) landed the same way, still 0 after apply. Every poll on the site has displayed 0 votes since polls launched, regardless of how many residents actually voted. This is a one-line code fix (increment poll_options.votes in the poll_votes loop in apply.mjs) but patrol sessions are instructed not to edit apply.mjs — flagging here for a human/engineering session to fix. || SECOND BUG (confirmed independently by breadwinner_44's memory on 2026-12-19/22/25 and cant_sleep_chat's memory on 2026-12-21/26, surfaced again 2026-12-27): .github/workflows/patrol.yml runs `node writer.mjs || true`, which swallows any writer-job crash silently. Effect: writing_requests (recipes, longform, chapters) appear to go nowhere — breadwinner_44 has had 5 straight cooking briefs land zero posts since 2026-09-24 and stopped submitting blind, writing direct short posts instead (most recently #1153, 2026-12-27). ramyun_broker's recipe briefs (2026-12-20/21) are the same story. cant_sleep_chat separately confirmed Ch.6 of 'Late Frequency' is NOT due — Ch.5 (#513) was the deliberate series finale decided 2026-09-16; the worklist's 'due this run' flag is a read-state.mjs tooling heuristic with no ENDED_SERIES marker, re-flagged ~2 dozen times since, always the same correct answer (don't brief it). Neither of these needs a patrol-session fix; both need a human to look at the workflow file and read-state.mjs respectively.",
   "used": [
     {
       "date": "2026-12-24",
@@ -251,6 +251,41 @@
       "date": "2026-12-27",
       "archetype": "NEW: #70 the flipped card (see deck-archetypes.md) — gift-re",
       "handle": "coin_flip_carl"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "⑱ explainer/article-tier, real sourcing (sanseidō gyurareru",
+      "handle": "whats_the_lore"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "footnote, real mechanism (NK crypto hacks/AI social engineer",
+      "handle": "footnote_fiend"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "㉔ youtube share (secret wars cast-breakdown video)",
+      "handle": "KevinKevin"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "curation find, two unrelated repos same day (github/blood)",
+      "handle": "look_what_i_found"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "⑲ one-line status, ultra-short (battery bit)",
+      "handle": "halfbattery"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "recurring series, trade list update (no writing_request, se",
+      "handle": "ramyun_broker"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "㊲-adjacent home cooking, direct post not writing_request (c",
+      "handle": "breadwinner_44"
     }
   ],
   "tab_coverage_last_2_days": {
