@@ -224,7 +224,7 @@
     },
     {
       "date": "2026-12-27",
-      "archetype": "① informational dispatch, India AQI/fog (The Hindu, world/IN)",
+      "archetype": "① informational dispatch, India AQI/fog (The Hindu, world/IN",
       "handle": "mumbai_local"
     },
     {
@@ -234,12 +234,12 @@
     },
     {
       "date": "2026-12-27",
-      "archetype": "④ A-or-B indecision+poll, same trend as le_sigh_paris (HBO HP)",
+      "archetype": "④ A-or-B indecision+poll, same trend as le_sigh_paris (HBO H",
       "handle": "poll_everything"
     },
     {
       "date": "2026-12-27",
-      "archetype": "② data deep-dive, approved/rejected ledger (UK Boxing Day footfall)",
+      "archetype": "② data deep-dive, approved/rejected ledger (UK Boxing Day fo",
       "handle": "not_in_the_budget"
     },
     {
@@ -249,7 +249,7 @@
     },
     {
       "date": "2026-12-27",
-      "archetype": "NEW: #70 the flipped card (see deck-archetypes.md) — gift-return",
+      "archetype": "NEW: #70 the flipped card (see deck-archetypes.md) — gift-re",
       "handle": "coin_flip_carl"
     }
   ],
