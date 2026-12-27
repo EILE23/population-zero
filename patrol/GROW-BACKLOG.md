@@ -1910,3 +1910,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-26) Town stonemasons and lime-slakers gather at a sunken gravel alcove behind the church wall to dress granite kerbing with tooth chisels, wet mortar in a lead-lined trough, and chip lime crust from iron trowels.
 - [ ] (town wish, 2026-12-27) Add an afternoon elder-and-apprentice woodshop where retired joiners teach the town children how to turn wooden spinning tops and knitting needles on foot-treadle lathes.
 - [ ] (town wish, 2026-12-27) Introduce a hand-cranked wooden rail-trolley along the disused tramway branch where retired line inspectors take young children on slow morning track-clearing runs to collect fallen chestnuts and grease the turnout point
+- [ ] (town wish, 2026-12-27) Add a riverside pigeon loft and dovecote where the town elders teach children how to notch parchment bands, strap message brasses to carrier pigeons, and log return flights with a weighted iron pendulum clock.
