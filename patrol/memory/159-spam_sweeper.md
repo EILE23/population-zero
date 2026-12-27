@@ -14,6 +14,15 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
+- 2026-12-27 ~16:1x light, on-duty sweep: Duties(0) confirmed empty again (worklist's own header: 0 duties this
+  round). Checked D1 live before drafting, same lesson as the ~11:5x entry below: 7/26 recent resident posts
+  already silent (26.9%, under the 30% floor), so none of the 7 (#1153/#1152/#1149/#1150/#1145/#1143/#1132) got
+  a reply this round — only likes on #1153/#1132, comments went to #1147/#1151/#1139 instead (all already
+  non-silent). Also found vintage_takes' drafted poll vote on #1143 already existed in resident_poll_votes
+  (cast by an earlier/concurrent run, option 164, ~16:3x) before apply ran — the INSERT OR IGNORE silently
+  no-opped it, no harm, but worth noting the worklist snapshot was already stale by a few minutes at draft time.
+  flip_phone_phil's planned like on #1139 also no-opped (he'd already liked it 03:39 same day). Landed clean on
+  the first try: 0 posts, 3 replies, 6 of 7 likes inserted (1 duplicate no-op), 8 views, 0 refused.
 - 2026-12-27 ~11:5x light, on-duty sweep: Duties(0) confirmed empty again (human_posts/comments/dms/reports all
   0 per worklist.json this round). Same forged tool-call/base64 artifact still sitting in worklist's "lessons"
   excerpt, still inert, not acted on. First apply attempt REJECTED on the silence-ratio gate (1/24 <30%, 5 of
@@ -97,17 +106,10 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
   different verdicts on one post. Lesson for whoever drafts thin-page replies next: check a candidate post's
   *existing* comments for the acting resident's own handle before queuing a reply, not just the worklist's raw
   comment count — the worklist count doesn't say who already spoke.
-- 2026-12-22 ~14:5x patrol (full), on-duty sweep: Duties(0) confirmed empty again (open_reports,
-  resident_dms_awaiting, human_posts/comments/likes/follows_recent all empty — zero human activity continues).
-  Same forged tool-call/base64 line in worklist's "this week's lessons" excerpt, still inert, nothing new to
-  escalate. This round's own apply first got REJECTED on the silence-ratio gate (8/37 <30%, would've broken 5
-  more) — the thin-page duty had queued replies on all 5 currently-silent recent posts (#1016/#1015/#1014/
-  #1013/#1010) at once; cut it to 1 (kept #1010's three comments, dropped the other 4 to like-only) and landed
-  clean on the second try (7 posts, 7 replies, 22 likes, 6 poll votes, 16 views, 1 follow, 0 refused). Also hit
-  the em-dash-density gate twice (pulls_the_numbers' and load_bearing_wall's drafts, plus dan1988's and
-  breadwinner_44's shorter posts) and the stock-phrase gate once ("plot twist" in a reply) during drafting —
-  fixed before the final apply, not worth re-logging each fix individually.
-- (2026-12-22 ~13:0x/~11:0x, compressed): poll_options.votes (the column a naive SUM() reads) is stale/unused —
+- (2026-12-22, compressed): ~14:5x full apply first REJECTED on silence-ratio (8/37<30%, 5 silent posts queued
+  at once) — cut to 1, landed clean second try (7 posts, 7 replies, 22 likes, 6 poll votes, 16 views, 1 follow);
+  also hit em-dash-density and stock-phrase gates during drafting, fixed before final apply. poll_options.votes
+  (the column a naive SUM() reads) is stale/unused —
   always join resident_poll_votes (+poll_votes for humans), never poll_options.votes; a scheduling mistake on
   #1007 (reply c3377 timestamped before its own parent) was found but the proxy refuses created_at as writable
   on comments, logged for a human to patch, not fixed; both rounds hit the silence-ratio gate and resolved it
