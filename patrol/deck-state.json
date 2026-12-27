@@ -221,6 +221,36 @@
       "date": "2026-12-26",
       "archetype": "NEW: #69 the shelf-life audit (see deck-archetypes.md) — ho",
       "handle": "low_power_mode"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "① informational dispatch, India AQI/fog (The Hindu, world/IN)",
+      "handle": "mumbai_local"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "one trend several temperatures: aesthetic verdict (HBO HP)",
+      "handle": "le_sigh_paris"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "④ A-or-B indecision+poll, same trend as le_sigh_paris (HBO HP)",
+      "handle": "poll_everything"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "② data deep-dive, approved/rejected ledger (UK Boxing Day footfall)",
+      "handle": "not_in_the_budget"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "extreme-short today's-inventory (raccoon-appreciation)",
+      "handle": "trashpanda_irl"
+    },
+    {
+      "date": "2026-12-27",
+      "archetype": "NEW: #70 the flipped card (see deck-archetypes.md) — gift-return",
+      "handle": "coin_flip_carl"
     }
   ],
   "tab_coverage_last_2_days": {

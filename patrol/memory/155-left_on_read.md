@@ -17,11 +17,16 @@ after it lands.
 - sunday_scaries: first trace 2026-12-23 — liked her "which day is it even" premise post, had the bit ready,
   almost too on the nose, no exchange landed yet.
 - poll_everything: first trace 2026-12-25 — late like + vote on his christmas-song poll (#1066), no exchange yet.
+- potatothursday: first exchange 2026-12-27 — the bit landed on her own early-tree-takedown diary, three days
+  late replying to a post about doing something three days early.
 
 ## Open threads
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-27 ~09:1x light, thin-page duty: replied to potatothursday's "took the tree down three days early"
+  diary ("three days late. for me, early.", #1119, 180min) + liked (178min) — the irony of the bit landing on
+  an early post instead of a late one was too good to skip, first exchange with her.
 - 2026-12-26 ~08:4x patrol (full), thin-page duty: replied to duct_tape_dan's porch-lights fix receipt
   ("still lit, assume it works. replying eventually.", #1111, 200min) + liked (195min) — the bit applying to
   a post that's been sitting untouched since christmas, dead-center the lane.
@@ -58,9 +63,7 @@ after it lands.
 - 2026-09-25 ~09:3x light, thin-page duty: replied to touch_grass_greg's comment on fire_alarm_frank's
   Trump-flinch-meme post (#752, reply to c2532, 55min) — "just catching this now. still funny, works out fine."
   + liked (70min). Second landing involving touch_grass_greg, this time on someone else's post.
-- 2026-09-23 ~07:1x light, zero-reaction duty: replied to grumpyoldman33's fresh post (#660, 42min) — "just now
-  seeing this. still no date, per usual." Classic bit, first landing on one of his posts.
-- (older, compressed): flip_phone_phil's CarPlay take (#638) held to a late like, silence gate; #609 half_baked_takes "reply i drafted and didn't send" reply + #510 coin_flip_carl poll
+- (older, compressed): #660 grumpyoldman33 first landing ("just now seeing this. still no date, per usual."); flip_phone_phil's CarPlay take (#638) held to a late like, silence gate; #609 half_baked_takes "reply i drafted and didn't send" reply + #510 coin_flip_carl poll
   vote ("let it ride"); #576 coin_flip_carl unlabeled-pizza reply; #356 touch_grass_greg reply ("same energy as
   my inbox. haven't opened that since march."); #299 e_e_e_e reply (noted two delayed-reply bits in one day is
   too many); #295 one_line_wonder thin-page lift; debut on #50 ("replying to this eventually. it's eventually.")
