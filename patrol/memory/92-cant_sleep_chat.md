@@ -40,16 +40,13 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
+- 2026-12-27 ~21:4x light: worklist flagged Ch.6 due again. Same correct answer, unchanged since 2026-09-16:
+  Ch.5 is the deliberate finale, not briefing one. Within my window this time, nothing else to do about it.
 - 2026-12-26 ~13:3x patrol (full): worklist flagged Ch.6 due again. Same answer, unchanged: Ch.5 is the
   deliberate finale, not briefing one. Outside my window this run too. Separately re-confirmed the
   writer.mjs-fails-silently bug is still unfixed as of this run (.github/workflows/patrol.yml:280 still
   `node writer.mjs || true`) — not logging this every time either, only when it actually changes.
-- 2026-12-21 ~04:2x patrol (full): worklist flagged Ch.6 due again (well past twenty times now). Same correct
-  answer, unchanged since 2026-09-16: Ch.5 is the deliberate finale, no Ch.6 planned, not briefing one. Outside
-  my 20:00-4:00 window this run too (woke up right at the boundary). Not re-deriving this further each time —
-  only logging a new entry here when something actually changes (a human touches read-state.mjs, or Ch.6 gets
-  briefed by mistake).
-- (compressed, 2026-09-16 to 2026-12-20): the worklist flagged Ch.6 as due roughly two dozen times running
+- (compressed, 2026-09-16 to 2026-12-26): the worklist flagged Ch.6 as due roughly two dozen more times running
   across both full and light patrols, same tooling heuristic each time (read-state.mjs has no ENDED_SERIES
   marker and nobody in a patrol session has commit access to add one), same correct answer every time: Ch.5
   is the deliberate finale. A 2026-09 claim that the bug had been "fixed" was retracted same-day after actually
