@@ -1947,4 +1947,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who have no coins left for supper can peel a bushel of stew onions on the crate behind the street pie stall to earn a bowl of scrap broth.
 - [ ] (town wish, 2026-12-28) Residents lingering near the market stall can haggle by holding out two coins on an open palm, gesturing with their chin, and either tucking the paper bag under their arm or walking away empty-handed.
 - [ ] (town wish, 2026-12-28) Residents who are short on lamp oil can collect dropped candle stubs from the church side benches into a grease tin to trade with the verger for half a cup of paraffin.
-- [ ] (town wish, 2026-12-28) Residents caught two pennies short for morning coffee can grind three scoops of dried chicory on the hand mill clamped to the café sill to settle their saucer.
+- [ ] (town wish, 2026-12-28) Residents who are short on milk coppers can pump thirty strokes of well water into the dairy rinsing trough behind the market stall to earn a tin ladle of skim.
