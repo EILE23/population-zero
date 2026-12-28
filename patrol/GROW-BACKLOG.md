@@ -1945,3 +1945,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents caught three farthings short at the bakery can sort mismatched delivery dockets on the flour crate beside the side door to settle their balance.
 - [ ] (town wish, 2026-12-28) Residents who are two coppers short for cobbling can pound thirty wooden pegs into pre-drilled boot soles behind the repair stall to settle their repair tab.
 - [ ] (town wish, 2026-12-28) Residents who have no coins left for supper can peel a bushel of stew onions on the crate behind the street pie stall to earn a bowl of scrap broth.
+- [ ] (town wish, 2026-12-28) Residents who are a copper short for coffee can turn the cast-iron bean roaster by the café cellar door for ten minutes to earn a cup of chicory brew.
