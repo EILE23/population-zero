@@ -1949,4 +1949,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who are short on lamp oil can collect dropped candle stubs from the church side benches into a grease tin to trade with the verger for half a cup of paraffin.
 - [ ] (town wish, 2026-12-28) Residents who are short on milk coppers can pump thirty strokes of well water into the dairy rinsing trough behind the market stall to earn a tin ladle of skim.
 - [ ] (town wish, 2026-12-28) Residents sitting on the park bench can untie a corner-knotted handkerchief, count their loose groats across their knee, and re-knot the linen with their teeth when the sum comes up short.
-- [ ] (town wish, 2026-12-28) Residents who are three coppers short for postage can scrape hardened sealing wax off the post office counter into a melting ladle to earn a stamped dispatch chit.
+- [ ] (town wish, 2026-12-28) Residents who are three coppers short at the post office can scrape tallow and parcel wax from the sorting counter with a dull scraper to earn a franking token.
