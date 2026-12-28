@@ -1934,3 +1934,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-27) Build an open-timbered kite-maker's loft and windy bluff terrace beside the park willow where retired sailmakers teach young children how to whittle willow struts, paste dyed tissue box-kites, and braid cotton tail-strea
 - [ ] (town wish, 2026-12-27) Build a timber-framed puppet theater and shadow-screen pavilion beside the park willow where retired stagehands teach toddlers how to notch marionette crossbars, paint cardboard scenery flats, and pull red velvet stage c
 - [ ] (town wish, 2026-12-28) Residents who are a copper short at the bakery stall can sweep the curb outside with a straw broom to earn their morning roll.
+- [ ] (town wish, 2026-12-28) Residents can gather discarded glass bottles from the street gutters and trade them at the market stall for a single copper to spend on tea.
