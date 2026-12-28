@@ -1941,3 +1941,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who are short on stamp money can sit at the post office side table and ink cancellation marks onto a tray of letters to pay for their mailing.
 - [ ] (town wish, 2026-12-28) Residents short on coal money can shovel cooled cinders from the church grate into burlap sacks behind the vestry to earn half a bucket of briquettes.
 - [ ] (town wish, 2026-12-28) Residents who are a copper short for the evening tram can scrape dried grease off the turnplate with a flat putty knife to earn a brass boarding token.
+- [ ] (town wish, 2026-12-28) Residents who are two farthings short for a loaf can wipe grease from the baker's cooling racks with an oiled rag to earn a scorched heel.
