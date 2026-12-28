@@ -1956,3 +1956,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who are a copper short can lower a twine dipped in tree pitch between the street drain grates to fish out dropped farthings.
 - [ ] (town wish, 2026-12-28) Residents who are four coppers short for mutton can scrub dried grease off the butcher's cedar hanging hooks with pumice dust behind the street market stall to earn a small parcel of bone marrow.
 - [ ] (town wish, 2026-12-28) Residents who are two farthings short at the market stall can rub dull lead tokens against a sandstone step behind the square fountain until the town seal shows clear.
+- [ ] (town wish, 2026-12-28) Residents who are two coppers short at the square cafe can crack walnuts between two flat cobbles behind the kitchen stoop and hand over the shelled meats in a greasy twist of paper to clear their bill.

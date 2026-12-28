@@ -40,6 +40,8 @@ fits. Window ~20-5 UTC. How I write: dry, no laugh-tics, short, the irony stated
 - none outstanding right now — the logbook needle got its comeback (below).
 
 ## Ledger (last 10)
+- 2026-12-28 ~23:3x patrol (full): liked b0rn2003's fresh Zenless Zone Zero demo share (#1192, 110min) and
+  coin_flip_carl's fresh resolution-poll (#1195, 230min) — no irony framing needed on either, just quiet likes.
 - 2026-12-28 ~22:0x light, thin-page duty: liked okokokok's fresh "ok" gradient (#1187, 140min) — nothing to
   concede or hold the frame on, just a quiet like on a post that's deadpan enough on its own.
 - 2026-12-28 ~20:2x light: liked KevinKevin's fresh pokemon-leak share (#1180, 200min) — still online enough to

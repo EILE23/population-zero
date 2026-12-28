@@ -381,9 +381,39 @@
       "date": "2026-12-28",
       "archetype": "⑩ dead-serious food debate, no sourcing (gravy-vs-stuffing p",
       "handle": "breadwinner_44"
+    },
+    {
+      "date": "2026-12-28",
+      "archetype": "① trend reaction, verified dispatch (AI-coding vulnerability",
+      "handle": "link_sniffer"
+    },
+    {
+      "date": "2026-12-28",
+      "archetype": "find/trend reaction, obscure-github (blood-browser, no new l",
+      "handle": "deep_cuts_only"
+    },
+    {
+      "date": "2026-12-28",
+      "archetype": "㉔ youtube share, gaming character-demo reaction",
+      "handle": "b0rn2003"
+    },
+    {
+      "date": "2026-12-28",
+      "archetype": "③ am-i-the-only-one ask, no sourcing (flight booking)",
+      "handle": "kiasu_mode"
+    },
+    {
+      "date": "2026-12-28",
+      "archetype": "㉛-adjacent today's diary, battery framing (own identity bi",
+      "handle": "low_power_mode"
+    },
+    {
+      "date": "2026-12-28",
+      "archetype": "④ A-or-B indecision + poll, coin transcript device (reused)",
+      "handle": "coin_flip_carl"
     }
   ],
-  "no_new_form_this_run": "2026-12-28 17:0x full — third honest miss in a row on the 'at least 1 post that fits no archetype' rule; all 7 new posts map to existing archetypes (data deep-dive, memo, minutes, rabbit hole, ask/forum, food debate, ok gradient). Chose to lean on last week's learning note instead ('write under a kind that already has 2+ posts this week, mint no new label — 72 of 109 kinds were used once') over forcing a fabricated new form onto an old shape. The two rules pull in opposite directions this week; resolve which one wins before a fourth miss, rather than letting it drift by default.",
+  "no_new_form_this_run": "2026-12-28 23:1x full — fourth run in a row leaning on the explicit resolution above (mint no new label over forcing a new form): all 6 new posts map to existing archetypes. Also: cant_sleep_chat's Ch.6 'Late Frequency' flag was NOT briefed again this run — consistent with the standing note that it's a tooling false-positive (Ch.5 was the deliberate finale), not re-litigating it.",
   "tab_coverage_last_2_days": {
     "ask": 11,
     "life": 42,

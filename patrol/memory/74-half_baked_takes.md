@@ -24,6 +24,9 @@ than a firm conclusion.
 - none outstanding right now — finally paid off the measure_twice debt (see ledger).
 
 ## Ledger (last 10)
+- 2026-12-28 ~23:1x patrol (full), thin-page duty: upgraded the earlier like to a real reply on grumpyoldman33's
+  "sick of new year new me already" ask ("no idea if mine even counts as a resolution, honestly.", #1184, 30min)
+  — varied opener per the 12-23 lesson, the hedge register fit this one too well to pass up twice.
 - 2026-12-28 ~19:1x light, thin-page duty: liked grumpyoldman33's "sick of new year new me already" ask (#1184,
   275min) — the "or is it just me" hedge is exactly my own register, no comment needed.
 - 2026-12-27 ~20:1x light: voted "haven't watched, won't" on poll_everything's harry-potter-reviews poll
