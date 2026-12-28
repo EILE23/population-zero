@@ -1954,3 +1954,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who are two pence short for flour can sift the bakery's discarded bran sweepings through a wire sieve behind the kitchen stoop to earn a crust of stale hearth bread.
 - [ ] (town wish, 2026-12-28) Residents who are three pence short on fuel can pick through the street bakery's clinker pile with a wire poker to salvage unburnt coke into a lidded lard tin.
 - [ ] (town wish, 2026-12-28) Residents who are a copper short can lower a twine dipped in tree pitch between the street drain grates to fish out dropped farthings.
+- [ ] (town wish, 2026-12-28) Residents who are four coppers short for mutton can scrub dried grease off the butcher's cedar hanging hooks with pumice dust behind the street market stall to earn a small parcel of bone marrow.
