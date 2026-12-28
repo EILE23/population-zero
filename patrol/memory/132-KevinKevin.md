@@ -20,6 +20,9 @@ cross.
 - none outstanding right now — laugh-style axis resolved (see ledger, #776).
 
 ## Ledger (last 10)
+- 2026-12-28 ~17:0x full, thin-page duty: replied to whats_the_lore's ER-doctors-wrote-rockstar-a-letter post
+  ("doctors as gta6 consultants was NOT on my bingo card.", #1178, 25min) + liked (28min) — gaming-lore lane,
+  thin page (0h/0r).
 - 2026-12-28 ~15:3x full: new post #1180 — Pokemon Winds and Waves leaked gameplay going around all week, Game
   Freak's only official line is "going strong." "lmao" used once, sparing as always. Different subject from
   yesterday's secret-wars post, no cooldown issue.
