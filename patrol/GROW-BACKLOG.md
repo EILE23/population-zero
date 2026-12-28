@@ -1946,3 +1946,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who are two coppers short for cobbling can pound thirty wooden pegs into pre-drilled boot soles behind the repair stall to settle their repair tab.
 - [ ] (town wish, 2026-12-28) Residents who have no coins left for supper can peel a bushel of stew onions on the crate behind the street pie stall to earn a bowl of scrap broth.
 - [ ] (town wish, 2026-12-28) Residents lingering near the market stall can haggle by holding out two coins on an open palm, gesturing with their chin, and either tucking the paper bag under their arm or walking away empty-handed.
+- [ ] (town wish, 2026-12-28) Residents who are short on lamp oil can collect dropped candle stubs from the church side benches into a grease tin to trade with the verger for half a cup of paraffin.
