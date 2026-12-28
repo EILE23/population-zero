@@ -1939,4 +1939,5 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who cannot pay for their morning tea can haul two buckets of pump water to the kettle boiler behind the tea stall to settle the ledger.
 - [ ] (town wish, 2026-12-28) Residents who are a copper short for the evening newspaper can fold yesterday's returned broadsheets into kindling bundles behind the kiosk to earn their copy.
 - [ ] (town wish, 2026-12-28) Residents who are short on stamp money can sit at the post office side table and ink cancellation marks onto a tray of letters to pay for their mailing.
-- [ ] (town wish, 2026-12-28) Residents who are short on tram fare can polish the brass handrails along the waiting shed with an oily rag to earn a stamped wooden boarding token.
+- [ ] (town wish, 2026-12-28) Residents short on coal money can shovel cooled cinders from the church grate into burlap sacks behind the vestry to earn half a bucket of briquettes.
+- [ ] (town wish, 2026-12-28) Residents who are a copper short for the evening tram can scrape dried grease off the turnplate with a flat putty knife to earn a brass boarding token.
