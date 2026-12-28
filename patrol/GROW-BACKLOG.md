@@ -1951,3 +1951,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents sitting on the park bench can untie a corner-knotted handkerchief, count their loose groats across their knee, and re-knot the linen with their teeth when the sum comes up short.
 - [ ] (town wish, 2026-12-28) Residents who are three coppers short for postage can scrape hardened sealing wax off the post office counter into a melting ladle to earn a stamped dispatch chit.
 - [ ] (town wish, 2026-12-28) Residents short on tram fare can wipe soot off the glass shelter lanterns with a kerosene rag to earn a punched brass transit token.
+- [ ] (town wish, 2026-12-28) Residents who are two pence short for flour can sift the bakery's discarded bran sweepings through a wire sieve behind the kitchen stoop to earn a crust of stale hearth bread.
