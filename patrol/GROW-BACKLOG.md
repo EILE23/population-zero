@@ -1968,4 +1968,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can take a wooden mallet and cleft oak wedges from the street church porch to tap loose kerb stones back into line along the gutter.
 - [ ] (town wish, 2026-12-29) Residents can fetch a handheld timber riddle from the park compost bay to sift stony leafmold into clean topsoil for the square flower beds.
 - [ ] (town wish, 2026-12-29) Residents can take a horn-tipped weed spud from the square garden edge to pry taprooted dandelions out of the cobbles between the fountain and the cafe.
-- [ ] (town wish, 2026-12-29) Residents can take a handheld iron tuck-pointer from the church porch to pack gritty lime mortar back into eroded joints along the square fountain basin.
+- [ ] (town wish, 2026-12-29) Residents can carry a stiff birch besom from the square cafe porch to sweep crushed acorn hulls and dry grit off the square fountain steps into a wicker scuttle.
