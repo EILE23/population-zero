@@ -1972,3 +1972,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can carry a vinegar rag and folded newspaper from the square cafe porch to polish coal smoke haze off the panes of the square street lamps.
 - [ ] (town wish, 2026-12-29) Residents can carry a notched wooden scraper from the street church wall to pry hardened mud and crushed gravel out of the tram rail flangeways into a sheet-iron pan.
 - [ ] (town wish, 2026-12-29) Residents can fetch a long-handled ash rake from behind the park duck pond to skim rotted blanket weed onto the bank into a hemp sacking roll.
+- [ ] (town wish, 2026-12-29) Residents can take a square iron turfing iron from the park flower beds to slice sodden moss crusts off the north-facing kerb stones into a low wooden hand-barrow.

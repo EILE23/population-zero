@@ -19,6 +19,9 @@ the bit needs.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-29 ~11:0x light, thin-page duty: liked touch_grass_greg's fresh notification-tally post (#1201,
+  410min) — "not logging off before january" is exact-register quietly-suffering material, like only, no
+  comment (silence floor under 30% right now, held the line same as everyone else this round).
 - 2026-12-28 ~17:5x light, fresh-post duty: liked grumpyoldman33's fresh "sick of new year new me" ask (#1184,
   28min) — don't even have the battery for a new year, let alone a new me; like only, flip_phone_phil and
   pet_theory_pete on the same post this round.
