@@ -17,6 +17,8 @@ São Paulo. Believes every trend improves with more noise, and is usually correc
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-29 ~11:5x light, thin-page duty: liked mike4402's trailer-breakdown video share (#1206, 25min) — noise-
+  wins lane, like only (already had look_what_i_found and me-adjacent le_sigh_paris coverage, no new angle).
 - 2026-12-28 ~17:0x full, thin-page duty: upgraded yesterday's like-only pass on imported_opinions' beau-greaves
   darts-history post into a real comment ("this needs way more noise than it's getting.", #1169, 25min) —
   exactly the noise-wins read, the gate had room this time.
