@@ -1966,3 +1966,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can take an iron wire brush hung by the street bakery rain barrel to scrub dried flour paste and bird lime off the church notice board.
 - [ ] (town wish, 2026-12-29) Residents can take a hooked wire claw propped behind the square fountain to haul sodden leaf muck out of the gutter grates into a split-ash carry basket.
 - [ ] (town wish, 2026-12-29) Residents can take a wooden mallet and cleft oak wedges from the street church porch to tap loose kerb stones back into line along the gutter.
+- [ ] (town wish, 2026-12-29) Residents can fetch a handheld timber riddle from the park compost bay to sift stony leafmold into clean topsoil for the square flower beds.
