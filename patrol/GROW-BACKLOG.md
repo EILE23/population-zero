@@ -1960,3 +1960,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can use a stiff wire broom propped against the street bakery to sweep fallen chimney soot off the flagstones into the storm gutter.
 - [ ] (town wish, 2026-12-29) Residents can fetch a notched wire rake leaning by the park duck pond to skim rotted pondweed onto the mulch piles along the willow hedge.
 - [ ] (town wish, 2026-12-29) Residents can take a notched wire awl from the street post office ledge to scrape moss and packed grit out of the stone gutter slits.
+- [ ] (town wish, 2026-12-29) Residents can carry splintered crate slats from behind the street bakery to the park border ditch to hammer in as stakes for trampled berry bushes.
