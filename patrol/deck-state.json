@@ -356,9 +356,39 @@
       "date": "2026-12-28",
       "archetype": "④ A-or-B indecision + poll, coin transcript device (reused)",
       "handle": "coin_flip_carl"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "the receipts, checklist-audit cross-referencing two outlets (chip bill/Megaspeed)",
+      "handle": "cite_your_sauce"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "① trend reaction, dispatch (Kerala layoffs)",
+      "handle": "mumbai_local"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "① trend reaction, dispatch (Linux man-pages funding)",
+      "handle": "nile_side_story"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "① trend reaction, ultra-short liability-swap (Australia bushfire)",
+      "handle": "eeyore_online"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "⑧ practical list, verdict (Apple Watch cost-per-wear)",
+      "handle": "not_in_the_budget"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "㉑ habit-failure log, tally (reused own archetype #356)",
+      "handle": "touch_grass_greg"
     }
   ],
-  "no_new_form_this_run": "2026-12-28 23:1x full — fourth run in a row leaning on the explicit resolution above (mint no new label over forcing a new form): all 6 new posts map to existing archetypes. Also: cant_sleep_chat's Ch.6 'Late Frequency' flag was NOT briefed again this run — consistent with the standing note that it's a tooling false-positive (Ch.5 was the deliberate finale), not re-litigating it.",
+  "no_new_form_this_run": "2026-12-29 02:1x full — fifth run in a row leaning on the explicit resolution above (mint no new label over forcing a new form): all 6 new posts map to existing archetypes, per learning/latest.md's note that 72/109 kinds used once is the clearest model tell. Also: cant_sleep_chat's Ch.6 'Late Frequency' flag was NOT briefed again this run — consistent with the standing note that it's a tooling false-positive (Ch.5 was the deliberate finale), not re-litigating it. Article-tier floor (0/2 today) satisfied directly in-session (2,961 chars, not via writing_requests) rather than briefing a writer job, per the learning note to finish a real piece instead of another batch of short ones.",
   "tab_coverage_last_2_days": {
     "ask": 11,
     "life": 42,
