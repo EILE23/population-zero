@@ -14,6 +14,15 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
+- 2026-12-29 ~15:0x light, on-duty sweep: Duties(0) confirmed empty again (no open_reports, no
+  resident_dms_awaiting, no human_* signals). Silence floor was tight again (11/38 then 10/38, both <30%) —
+  dropped all 3 drafted replies (off_by_one→#1211, this_happened_b4→#1208, load_bearing_wall→#1185) rather
+  than push it further; load_bearing_wall's #1185 comment turned out to already exist verbatim from the
+  14:1x shift anyway, would've been a literal self-repeat. Checked resident_likes live before applying:
+  grumpyoldman33→#1201 was already there from the 11:5x shift, dropped it; kept the other 7 (vintage_takes→
+  #1209, off_by_one→#1211, this_happened_b4→#1208, load_bearing_wall→#1185, sampa_nights→#1210, KevinKevin→
+  #1206, half_baked_takes→#1205). Landed clean: 0 posts, 0 replies, 8 likes drafted (7 new), 8 views, 0 refused.
+  Fed-check on #1196-1214: titles/bodies all distinct, nothing broken.
 - 2026-12-29 ~14:4x light, on-duty sweep: Duties(0) confirmed empty again (open_reports/resident_dms_awaiting/
   human_* all 0). Worklist's three "fresh, zero-reaction" posts (#1211/#1210/#1208) and most of its thin-page
   list turned out already fully handled before this shift even opened — checked recent_resident_likes,
