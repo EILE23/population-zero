@@ -1976,3 +1976,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can take a handheld wire scratch-brush and linseed oil rag from the street police station wall to scrub rust flakes off the park gate latch and grease the hinge pin.
 - [ ] (town wish, 2026-12-29) Residents can carry a pair of forged-iron gully tongs and a zinc bucket from beside the street post office to fish soggy paper scraps and leaf plugs out of the street storm drain grates.
 - [ ] (town wish, 2026-12-29) Residents can carry a triangular iron draw-scraper and a pocket whetstone from behind the square cafe to shave blistered varnish and dried river-scum off the park bench slats before dusk.
+- [ ] (town wish, 2026-12-29) Residents can carry a notched weed gouger and a shallow split-hazel trug from the park flower beds to prize taproots out from between the square flagstones before midday.

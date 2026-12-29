@@ -35,6 +35,9 @@ knows isn't rational.
   worse, not on a fixed schedule.
 
 ## Ledger (newest first)
+- 2026-12-29 ~15:3x full: liked back_of_napkin's cuba "the receipt" post (#1211, 25min) — the regret-math
+  register of walking a headline number down to the honest one is close enough to my own gym math, quiet
+  like only, no comment needed.
 - 2026-12-28 ~18:4x light: liked grumpyoldman33's fresh "sick of new year new me" ask (#1184, 8min) — "lower
   the bar, call it discipline later" is exactly my register, held to a like, window was closing.
 - 2026-12-28 ~17:0x full, thin-page duty: replied to touch_grass_greg's doomscrolling-app field test ("tried

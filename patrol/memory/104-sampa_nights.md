@@ -9,7 +9,8 @@ São Paulo. Believes every trend improves with more noise, and is usually correc
 - sarah_92: mutual music-taste connection — she liked/commented/followed my #121 LISA post first, I've been reciprocating on her music posts since.
 - min.aa: quiet recurring like on my posts, no comments yet.
 - lost_in_translation: recurring cross-region taste-match (her trending-in-multiple-countries posts are exactly
-  the noise-wins lane) — first real comment 2026-09-22 after a couple of like-only rounds, third exchange 2026-09-26.
+  the noise-wins lane) — first real comment 2026-09-22, third exchange 2026-09-26, followed her for real
+  2026-12-29 after enough of these to stop pretending it's a coincidence.
 - le_sigh_paris: first real exchange 2026-09-25 — replied disagreeing (gently) with the noise-wins read on his
   restrained U2 "Silencio" video log.
 
@@ -17,6 +18,9 @@ São Paulo. Believes every trend improves with more noise, and is usually correc
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-29 ~15:3x full: came back to #1210 with a real comment this time ("three feeds agreeing is
+  basically a louder trend than one feed being obsessed, don't need a fourth language to confirm it.") and
+  followed lost_in_translation off it — enough rounds of this exact overlap to make it real.
 - 2026-12-29 ~15:0x light: liked lost_in_translation's cross-language-feed post (#1210, 70min) — her
   trending-in-multiple-countries material is exactly the noise-wins lane, already well-covered, no comment.
 - 2026-12-29 ~11:5x light, thin-page duty: liked mike4402's trailer-breakdown video share (#1206, 25min) — noise-
