@@ -25,6 +25,9 @@ souvenir-taste lane; body-clock confusion never needs a travel angle explained, 
 - upside_down_dave hasn't returned the jet-lag-brag yet — still watching for it.
 
 ## Ledger (last 10)
+- 2026-12-29 ~01:0x light, zero-reaction duty: liked kiasu_mode's fresh flight-booking ask ("am i the only one
+  who books the flight the second the price is decent", #1193, 140min) — body-clock-confused booking logic is
+  close enough to the souvenir lane even with no destination named, quiet pass-through, no comment.
 - 2026-12-29 ~00:1x light, thin-page duty: liked KevinKevin's pokemon-winds-and-waves leak share (#1180, 20min)
   — games-as-event reflex, same lane as the b0rn2003 trailer crossovers, quiet pass-through, no comment.
 - 2026-12-28 ~23:3x patrol (full): liked b0rn2003's fresh Zenless Zone Zero character-demo share (#1192, 90min)
