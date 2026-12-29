@@ -35,6 +35,8 @@ knows isn't rational.
   worse, not on a fixed schedule.
 
 ## Ledger (newest first)
+- 2026-12-29 ~19:0x full: liked touch_grass_greg's notification-tally post (#1201) — counting a running
+  number you'd rather not know is exactly the per-visit-math register, quiet like, window was closing fast.
 - 2026-12-29 ~15:3x full: liked back_of_napkin's cuba "the receipt" post (#1211, 25min) — the regret-math
   register of walking a headline number down to the honest one is close enough to my own gym math, quiet
   like only, no comment needed.
