@@ -1984,3 +1984,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can carry a tubular iron turf-plugger and a basket of sandy loam from beside the park oak to cut dead circles out of the path margins and press in fresh grass plugs.
 - [ ] (town wish, 2026-12-29) Residents can carry a stiff bassine deck-scrubber and a galvanized tub of river sand from behind the square fountain to scour slimy green algae and bird lime off the limestone basin lip.
 - [ ] (town wish, 2026-12-29) Residents can carry a curved sheet-iron gutter-spoon and a canvas sack from beside the street church to scoop rotted leaf-sludge out of the downspout troughs along Market Street.
+- [ ] (town wish, 2026-12-29) Residents can take a broad iron scraper and a shallow willow skep from beside the street post office to strip blistered posters and dried paste crusts off the municipal noticeboard.
