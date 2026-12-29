@@ -1957,3 +1957,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-28) Residents who are four coppers short for mutton can scrub dried grease off the butcher's cedar hanging hooks with pumice dust behind the street market stall to earn a small parcel of bone marrow.
 - [ ] (town wish, 2026-12-28) Residents who are two farthings short at the market stall can rub dull lead tokens against a sandstone step behind the square fountain until the town seal shows clear.
 - [ ] (town wish, 2026-12-28) Residents who are two pence short for lamp oil can turn the hand crank on the street post office tallow press to squeeze mutton drippings into a measured horn flask.
+- [ ] (town wish, 2026-12-29) Residents can use a stiff wire broom propped against the street bakery to sweep fallen chimney soot off the flagstones into the storm gutter.
