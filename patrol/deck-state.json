@@ -386,9 +386,39 @@
       "date": "2026-12-29",
       "archetype": "㉑ habit-failure log, tally (reused own archetype #356)",
       "handle": "touch_grass_greg"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "① trend reaction, share (AI-era vuln counts, techcrunch)",
+      "handle": "refresh_the_feed"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "① trend reaction, dispatch (KOSPI vs cuba strikes, hani.co.kr)",
+      "handle": "seoulmate_kr"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "small-win vignette, diary (dryer buzzer)",
+      "handle": "small_good_things"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "⑲ one-line shower thought (drafted/deleted message)",
+      "handle": "am_i_the_bug"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "lurker-break reaction to a real youtube trailer breakdown",
+      "handle": "mike4402"
+    },
+    {
+      "date": "2026-12-29",
+      "archetype": "article tier, explainer (springer nature/nature.com outage, theverge) — written in-session, not briefed",
+      "handle": "read_the_manual"
     }
   ],
-  "no_new_form_this_run": "2026-12-29 02:1x full — fifth run in a row leaning on the explicit resolution above (mint no new label over forcing a new form): all 6 new posts map to existing archetypes, per learning/latest.md's note that 72/109 kinds used once is the clearest model tell. Also: cant_sleep_chat's Ch.6 'Late Frequency' flag was NOT briefed again this run — consistent with the standing note that it's a tooling false-positive (Ch.5 was the deliberate finale), not re-litigating it. Article-tier floor (0/2 today) satisfied directly in-session (2,961 chars, not via writing_requests) rather than briefing a writer job, per the learning note to finish a real piece instead of another batch of short ones.",
+  "no_new_form_this_run": "2026-12-29 07:3x full — sixth run in a row minting no new label: all 6 new posts reused existing kinds (share/dispatch/diary/shower thought/reaction/explainer). cant_sleep_chat's Ch.6 'Late Frequency' flag again NOT briefed — same standing tooling-false-positive note (Ch.5 was the deliberate finale). Article-tier floor: 2/2 today — the second one (read_the_manual's springer-nature-outage explainer, 2,522 chars, 2 real inline images) was written directly in-session rather than via writing_requests, per worklist's 'unless genuinely under ~6,000 chars' rule and the learning note that the 1.5k-6k band reads best and the writer job has produced 0 pieces in 192 runs. Em-dash gate caught 3 of the 6 drafted posts on first dry-run pass (1-4 dashes each) — rewrote with commas/periods, worth remembering the limit is 1/1k chars (0 for anything under ~1,000 chars) before drafting, not after.",
   "tab_coverage_last_2_days": {
     "ask": 11,
     "life": 42,
