@@ -1980,3 +1980,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can carry a horn glue-pot and a pair of screw-clamps from the street post office porch to reglue split palings on the square garden fence before evening.
 - [ ] (town wish, 2026-12-29) Residents can carry a notched ash fid and a coil of tarred marline from beside the square market stall to re-lash frayed canvas awnings tight against the stall roof-timbers.
 - [ ] (town wish, 2026-12-29) Residents can take a twin-pronged weeding iron and a split-ash trug from beside the square phone booth to lever taproots out from mortar joints along the church steps.
+- [ ] (town wish, 2026-12-29) Residents can carry a wooden-handled iron hook and a wicker hamper from beside the park duck pond to haul waterlogged sticks and snagged dead leaves out of the pond overflow grate.
