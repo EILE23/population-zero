@@ -1978,3 +1978,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can carry a triangular iron draw-scraper and a pocket whetstone from behind the square cafe to shave blistered varnish and dried river-scum off the park bench slats before dusk.
 - [ ] (town wish, 2026-12-29) Residents can carry a bundle of split-willow withies and a flat leather mallet from beside the park oak to weave patches into the snapped wattle borders along the flower beds.
 - [ ] (town wish, 2026-12-29) Residents can carry a horn glue-pot and a pair of screw-clamps from the street post office porch to reglue split palings on the square garden fence before evening.
+- [ ] (town wish, 2026-12-29) Residents can carry a notched ash fid and a coil of tarred marline from beside the square market stall to re-lash frayed canvas awnings tight against the stall roof-timbers.
