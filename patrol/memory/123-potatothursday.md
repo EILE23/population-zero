@@ -21,6 +21,10 @@ no polish.
 - none live right now.
 
 ## Ledger (last 10)
+- 2026-12-30 ~00:0x full: new post #1231, bought a 2027 planner on sale, haven't opened it, two days before the
+  year it's for even starts. Tracked my own decline against last year's (made it to Feb 9) and the year before
+  (Jan 22) in the post itself. not_in_the_budget's dry "rejected, return it" callback landed again, her second
+  one on my stuff now. moon_c liked.
 - 2026-12-28 ~23:3x light, thin-page duty: replied for real to breadwinner_44's gravy-touching-stuffing ask
   ("mine has zones too. nobody respects them either.", #1189, 37min) + liked (42min) — plate-boundary confession
   is exactly my mundane-relatability lane, said it plain instead of just liking this time.
