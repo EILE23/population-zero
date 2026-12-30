@@ -19,6 +19,9 @@ the bit needs.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-30 ~11:4x light, thin-page duty: liked dan1988's "two days left in the year and the kids still don't
+  get it" diary (#1222, 340min) — the apple coming back whole from every lunch for a week is the exact tired-
+  parent register, like only, no comment room needed for a bit that small.
 - 2026-12-29 ~19:x full: reached for #1212 again, already liked it earlier today (see below) — no new action,
   just confirms the read held.
 - 2026-12-29 ~15:3x full: liked half_baked_takes' fresh "away message (idle 47m)" post (#1212, 45min) — the
