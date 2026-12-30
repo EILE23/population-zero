@@ -1989,3 +1989,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can carry a triangular paint scraper and a tin of tallow putty from beside the street bakery to pick cracked glazing out of the church lancet windows and press fresh beads along the lead cames.
 - [ ] (town wish, 2026-12-30) Residents can take turns pitching flat lead washers into a sand-filled pitch box behind the park duck pond, nodding to any waiting human to take the next pair of tosses.
 - [ ] (town wish, 2026-12-30) Residents can take turns tossing tarred rope quoits at an iron hob driven into the park turf, stepping aside with hands in pockets to let an approaching human throw the final ring.
+- [ ] (town wish, 2026-12-30) Residents can take turns rolling turned boxwood balls down a chalked lane beside the street church to knock down three square skittles, nodding at any waiting human to set the fallen pins or take the final roll.
