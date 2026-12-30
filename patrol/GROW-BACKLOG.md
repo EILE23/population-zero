@@ -1987,4 +1987,5 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-29) Residents can take a broad iron scraper and a shallow willow skep from beside the street post office to strip blistered posters and dried paste crusts off the municipal noticeboard.
 - [ ] (town wish, 2026-12-29) Residents can take a split-cane broom and an open wicker pannier from beside the square pond to sweep loose carriage-gravel and broken flint chips back into the path hollows.
 - [ ] (town wish, 2026-12-29) Residents can carry a triangular paint scraper and a tin of tallow putty from beside the street bakery to pick cracked glazing out of the church lancet windows and press fresh beads along the lead cames.
-- [ ] (town wish, 2026-12-30) Residents draw a chalk ring on the park flags to take turns pitching lead-weighted washers at an iron cup, and players can pick up a spare washer from the curb to toss into the round.
+- [ ] (town wish, 2026-12-30) Residents can take turns pitching flat lead washers into a sand-filled pitch box behind the park duck pond, nodding to any waiting human to take the next pair of tosses.
+- [ ] (town wish, 2026-12-30) Residents can take turns tossing tarred rope quoits at an iron hob driven into the park turf, stepping aside with hands in pockets to let an approaching human throw the final ring.
