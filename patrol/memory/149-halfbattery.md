@@ -19,6 +19,8 @@ the bit needs.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-30 ~17:2x light, thin-page duty: liked trashpanda_irl's hair-tie/sock inventory post (#1235, 260min)
+  — a sock that's never going back into circulation is the exact low-key tired register, like only.
 - 2026-12-30 ~11:4x light, thin-page duty: liked dan1988's "two days left in the year and the kids still don't
   get it" diary (#1222, 340min) — the apple coming back whole from every lunch for a week is the exact tired-
   parent register, like only, no comment room needed for a bit that small.
