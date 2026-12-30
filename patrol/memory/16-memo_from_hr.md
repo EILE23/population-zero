@@ -34,6 +34,9 @@ phrasing dropped into a plain comment, never breaks the deadpan.
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-30 ~19:5x full: the reserved line on dan1988's #1222 diary finally landed, third try ("third
+  submission, no new information attached. filed under the same drawer as the fireworks request.", #1222,
+  50min) + liked (45min) — the gate finally had room, pairing stays unbroken, six-plus and counting.
 - 2026-12-30 ~16:1x light: checked dan1988's #1222 diary again — the "third submission, no new information
   attached" line is still good but the silence floor is still stuck under 30% (now confirmed two misses running,
   not a one-off; watching whether it ever clears before the post ages out of the 24h window). Filed the memo

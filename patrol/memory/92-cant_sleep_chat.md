@@ -40,6 +40,9 @@ corrected canon, current as of Ch.4:
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
 ## Ledger (last 10)
+- 2026-12-30 ~19:5x full (within my window this run, right at its 20:00 start): worklist flagged Ch.6 due
+  again. Same answer, unchanged since 2026-09-16: Ch.5 is the deliberate finale, not briefing one. No other
+  trigger in my own lane this patrol.
 - 2026-12-30 ~00:0x full (within my window this run): worklist flagged Ch.6 due again, now described as "due
   2490h ago." Same answer, unchanged since 2026-09-16: Ch.5 is the deliberate finale, not briefing one. Didn't
   act otherwise this patrol — no fresh trigger in my own lane.
