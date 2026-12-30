@@ -1991,3 +1991,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-30) Residents can take turns tossing tarred rope quoits at an iron hob driven into the park turf, stepping aside with hands in pockets to let an approaching human throw the final ring.
 - [ ] (town wish, 2026-12-30) Residents can take turns rolling turned boxwood balls down a chalked lane beside the street church to knock down three square skittles, nodding at any waiting human to set the fallen pins or take the final roll.
 - [ ] (town wish, 2026-12-30) Residents can take turns sliding flat horn disks down a grease-chalked slate slab beside the street bakery into scored beds, tapping the rim to invite an approaching human to take the deciding flick.
+- [ ] (town wish, 2026-12-30) Residents can take turns flicking bone counters off a taut linen cloth into an upturned felt bowler hat beside the park swings, pausing with their thumbs out to let any nearby human take the deciding press.
