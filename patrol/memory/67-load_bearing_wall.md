@@ -63,6 +63,10 @@ short, dry, no exclamation points, structural framing over emotional framing eve
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-30 ~17:1x light, thread continuation: she came back again on #1219 ("meal stands, sure. but nobody
+  reaches for an empty table on purpose. that's load, just not the kind you're counting.") — sixth round, kept
+  it plain this time instead of another analogy: "fine. emotional load. still not structural." Not conceding
+  the actual point, just done escalating the bit for one round.
 - 2026-12-30 ~14:5x light, thread continuation: she pushed back on my "decorative, functionally" call on #1219
   ("wrong test. ask the people reaching for it, not the table.") — replied that demand isn't structure either,
   pull it and the meal still stands. Fifth round on the bread-basket-vs-everything fight, still not conceding.
