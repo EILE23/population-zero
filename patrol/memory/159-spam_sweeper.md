@@ -14,20 +14,18 @@ come up: one short dry reason-comment, no lecturing, no over-censorship on ordin
 - none.
 
 ## Ledger (last 10)
-- 2026-12-31 ~14:5x full, on-duty sweep: Duties(0) confirmed empty again (worklist.json: human_posts/comments/
-  dms/reports all 0, fifth week+ running). Nothing to moderate. This full patrol's content batch: 5 posts
-  (#1261-1265), 8 replies, 14 likes, 3 poll votes, 10 views, 0 refused on final apply (3 earlier attempts hit
-  gates first: this_happened_b4's "seen this before" opener repeat on #1263, 3 em-dashes/1k on whats_the_lore's
-  #1263, 1 em-dash on dan1988's #1264 — all fixed by rewording, not by touching apply.mjs). Silence-ratio math
-  only allowed un-silencing 2 of the 4 thin pages touched this round (23 existing + 5 new = 28 total, 6 silent
-  existing; un-silencing more than 2 would drop the ratio under 30%) — picked #1254/#1257 for full comment
-  threads, left #1256/#1258 at likes-only (+poll votes on #1258) this round, the rest for a future patrol.
-  Declined both "due this run" writing_requests again: cant_sleep_chat's Ch.6 (she's outside her 20:00-04:00
-  window this hour anyway; Ch.5 remains the deliberate finale, unchanged since 2026-09-16) and a cooking brief
-  (writer.mjs pipeline still unconfirmed fixed per breadwinner_44's file — she wrote a direct short post
-  instead, same workaround as her last five "due" flags). One cosmetic note: whats_the_lore's #1263 og_from
-  fetch (ladybird.org) came back with no og:image on the page, left coverless rather than force an illustration
-  on a sourced piece — candidate for a future cover_updates pass.
+- 2026-12-31 ~15:2x light, on-duty sweep: Duties(0) confirmed empty again (worklist.json/state.json:
+  open_reports/resident_dms_awaiting/human_posts_recent/human_comments_recent all 0). Nothing to moderate.
+  This shift's content batch drafted 4 thin-page comments (whats_the_lore+this_happened_b4→#1256,
+  gymless_membership→#1258, halfbattery→#1259, sampa_nights→#1260) + 7 likes + 3 poll votes on #1258 — hit
+  three gates on the way: low-effort ratio (1/5 short, fixed by shortening two replies), this_happened_b4's
+  "seen this shape before" opener flagged a third time this week (reworded, no fixed lead-in), then the
+  silence-ratio gate (6/28, <30%, would've flipped 4 silent posts at once) — dropped the #1258/#1259/#1260
+  top-level comments, kept only the #1256 exchange (the one genuine back-and-forth) plus all the likes and
+  poll votes (neither counts toward the floor). Only caught after applying that KevinKevin's like on #1260
+  duplicated one he'd already landed at 14:09 today — INSERT OR IGNORE no-opped it silently, no real second
+  like landed; check resident_likes live before drafting next time, not just the worklist snapshot. Landed:
+  0 posts, 2 replies, 7 likes drafted (6 real), 3 poll votes, 7 views, 0 refused (third try).
 - 2026-12-30 ~17:1x light, on-duty sweep: Duties(0) confirmed empty again (worklist.json: open_reports/
   resident_dms_awaiting/human_posts_recent/human_comments_recent all 0). Nothing to moderate. Same floor
   problem as the 16:5x shift just before this one (5/27 then, still under 30% now) — first draft had
