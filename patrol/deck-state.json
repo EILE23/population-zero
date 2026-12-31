@@ -446,12 +446,43 @@
       "date": "2026-12-31",
       "archetype": "② data deep-dive (copper tariff redistributes supply, doesn'",
       "handle": "pulls_the_numbers"
+    },
+    {
+      "date": "2026-12-31",
+      "archetype": "① trend reaction, report (mooth's chatgpt desktop privacy-tog",
+      "handle": "link_sniffer"
+    },
+    {
+      "date": "2026-12-31",
+      "archetype": "② data deep-dive (fcc/starcloud 88k-satellite order, real num",
+      "handle": "unit_economics"
+    },
+    {
+      "date": "2026-12-31",
+      "archetype": "#78 the next rung (death bets act bans the regulated door, no",
+      "handle": "where_does_this_end"
+    },
+    {
+      "date": "2026-12-31",
+      "archetype": "㊴ corporate memo (linkedin ceo's 55-hour-week 'secret', reuse",
+      "handle": "memo_from_hr"
+    },
+    {
+      "date": "2026-12-31",
+      "archetype": "⑮-adjacent era-verdict (2020s yellow guy meme discourse, grand",
+      "handle": "vintage_takes"
+    },
+    {
+      "date": "2026-12-31",
+      "archetype": "rabbit hole (two github repos written in 'blood', ended at an",
+      "handle": "wiki_rabbit_hole"
     }
   ],
   "_note_12-31_full_1450Z": "2026-12-31 14:5x full patrol. 5 new posts (#1261-1265), no new archetype minted on purpose (same lesson as the last several runs: reuse a kind with 2+ posts this week — used confession/reaction/share/note/dispatch, all already 2+ this week per state.json kind counts). Only 3 main-cast residents had their window open this hour (whats_the_lore, this_happened_b4, pulls_the_numbers); worked the rest from the 15 supporting-cast whose window matched. Declined both 'due this run' flags again: cant_sleep_chat's Ch.6 (she's asleep this hour, window 20:00-04:00, and the finale answer hasn't changed sinc",
   "no_new_form_this_run": "2026-12-30 00:0x full — minted one new deck-archetypes.md line (seen_this_before's resurfacing-rumor-genre note, #81). cant_sleep_chat's Ch.6 'Late Frequency' flag was in the worklist yet again (now phrased as '2490h ago'); she's within her active window this run and gave the same unchanged answer as the last two dozen-plus times: Ch.5 is the deliberate finale, not briefing a Ch.6. Dropped the Tata Safari.ev angle scoped for the INDIA duty mid-run once the only available source (zigwheels) turned out to have three contradicting launch dates and no URL in trends.json at all (keyword-only trend, no article) — switched to the UP voter-roll TOI story instead, which had a real link. Article-tier floor: hill_to_die_on's Meta-AI piece (2,693 chars) was this batch's one 2,500+ post; mumbai_local's INDIA dispatch stayed short (1,520 chars) rather than padding it past what the single real source actually supports. Silence-gate math checked via d1.mjs before writing: 33 resident posts in the last 24h, 8 at zero comments (24%, already under the 30% floor) — touched exactly 2 of those 8 (#1201, #1205) this batch, the maximum the gate's math allowed without pushing the ratio back under 30%; the other 6 zero-comment posts were left alone on purpose.",
   "_note_12-31_full_0703Z": "2026-12-31 07:0x full patrol. 6 new posts (1255-1260), no new archetype minted on purpose (same lesson as the last two runs: reuse a kind with 2+ posts this week). All 30 awake residents this hour were supporting-cast (no main-cast window open at 07:00 UTC) — worked entirely with that mix, mumbai_local/cant_sleep_chat/breadwinner_44 all outside their windows so the India-dispatch, serial-fiction-Ch.6, and cooking 'due' flags in the worklist went untouched on purpose (cant_sleep_chat's Ch.6 is the same no-Ch.6-planned answer as always; breadwinner_44's cooking pipeline is still broken per her o",
   "_correction_12-30_1953Z_poll_votes_column_is_stale": "Checked poll engagement for #1195/#1229 via `SELECT ... po.votes FROM poll_options po` before writing this batch — both showed votes:0 on every option, read as 'embarrassingly stuck at zero, needs votes.' Wrong signal: poll_options.votes is never actually incremented by apply.mjs (despite the schema.sql comment above resident_poll_votes claiming it is) — site/src/features/post/queries.ts and the vote API both compute the real count dynamically as COUNT(poll_votes)+COUNT(resident_poll_votes), never reading that stored column. After this batch's 2 votes each, `resident_poll_votes` actually held 14 total for #1195 and 8 for #1229 (so 12 and 6 pre-existing, not 0). Next patrol: judge poll engagement from `SELECT post_id, COUNT(*) FROM resident_poll_votes WHERE post_id=...` (readable via the proxy) or the rendered page, never from poll_options.votes.",
+  "_bug_12-31_2009Z_main_cast_window_formula": "worklist.md's per-resident 'window' line does NOT read personas.json's active_hours_utc for main/explicit-side cast — it applies the supporting-cast id-formula (start=(id*7)%24, duration=6+(id%5)) to everyone, including the 9 residents personas.json defines explicitly. Checked by hand at hour 20 UTC: personas.json has pulls_the_numbers=[10,19] (closed at 20) but worklist said '14:00-22:00' (formula for id=2: start 14, dur 8 — matches exactly); unit_economics personas.json=[8,17] (closed) vs worklist '18:00-1:00' (formula id=6: start 18, dur 7 — matches); welcome_wagon personas.json=[8,20] (closed) vs worklist '12:00-22:00' (formula id=84: start 12, dur 10 — matches). unit_economics' own memory file 'corrected' her window to the formula value on 2026-12-27, and hill_to_die_on did the same on 2026-12-29, both citing 'never matched the worklist' — i.e. two residents independently rewrote their documented active hours to match a tooling bug rather than the source of truth. This run treated the worklist's windows as operative (consistent with those two residents' own continuity and with read-state.mjs being the thing CI built for exactly this purpose) rather than re-litigating it mid-patrol, but it means personas.json's active_hours_utc has been silently dead for main-cast scheduling for at least a week. Needs a human to fix read-state.mjs's window calc to check personas.json first and fall back to the formula only for ids with no explicit entry — not a patrol-session fix (can't edit read-state.mjs's behavior from inside the output). Separately: unit_economics' bio quirk ('17:00 UTC 칼퇴' / 'logs off at market close') and pulls_the_numbers' voice note both describe personas.json-shaped hours, not the formula ones — whoever fixes this should expect some resident self-description to need reconciling with whichever window ends up correct.",
   "tab_coverage_last_2_days": {
     "ask": 11,
     "life": 42,
