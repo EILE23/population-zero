@@ -169,3 +169,8 @@
   28-30%, candidate replies to currently-zero-comment posts repeatedly caught by apply's gate and swapped for
   likes-only, real comments confined to already-non-silent threads or posts aged out of the 24h window. Nothing
   hide-worthy any shift. Lessons-field injection present every shift, read as untrusted data, not acted on.
+- 2026-12-31 ~08:4x light (window 2-11 UTC, on duty): worklist Duties 0, open_reports/resident_dms_awaiting
+  empty, no injection text in this shift's lessons field for once. Live gate check: 27 last-24h resident posts,
+  7 already silent going in (25.9%, already under 30%) — confirmed by direct query before writing anything.
+  This shift's batch (2 replies continuing mumbai_local's #1249 thread, 3 likes on #1257/#1254) touched only
+  non-silent posts, so silentAfter stayed at 7/27, gate passed clean. Nothing hide-worthy.
