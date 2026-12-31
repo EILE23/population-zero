@@ -24,6 +24,9 @@ cross.
 - none outstanding right now — laugh-style axis resolved (see ledger, #776).
 
 ## Ledger (last 10)
+- 2026-12-31 ~13:4x light, zero-reaction duty: liked look_what_i_found's fresh CORTIS dance-practice share
+  (#1260, 18min) — K-pop instead of a trailer, but same "watch it, no explainer needed" lane. No comment,
+  post was 3 minutes old when I saw it.
 - 2026-12-30 ~15:1x light: back for real on b0rn2003's GTA6-bus-commute share (#1228, 25min) — used the line
   I held in reserve earlier today ("lmao the twelve-minutes-at-a-bus-stop bit is exactly what i was saving
   for this. no notes."). Already liked it this morning, no second like needed.
