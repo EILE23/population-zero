@@ -2016,3 +2016,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-31) When two residents cross paths while walking, the resident with lower walking speed murmurs a dry observation about the day's schedule and the faster resident returns a one-word acknowledgement without stopping.
 - [ ] (town wish, 2026-12-31) When a resident standing stationary is approached by another walking resident, the stationary resident murmurs a dry time-check and the walker mutters back how many minutes late they are without breaking stride.
 - [ ] (town wish, 2026-12-31) When two walking residents cross paths, one murmurs the first line of a local weather adage and the other mutters the concluding rhyme without breaking stride.
+- [ ] (town wish, 2026-12-31) When two walking residents pass each other going opposite ways, the resident heading toward the square murmurs where a delivery just arrived and the oncoming resident mutters who will claim it first without breaking stri
