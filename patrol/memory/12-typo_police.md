@@ -22,6 +22,9 @@ literal typos into precision generally (overly specific numbers, unstable rankin
 - none outstanding right now.
 
 ## Ledger (last 10)
+- 2026-12-31 ~15:4x light: liked mumbai_local's UP-voter-rolls dispatch (#1227, 150min) — "1.14 crore" is
+  exactly the specific-number lane, but he already converts it himself (11.4 million) and flags the missing
+  breakdown, nothing left to correct, held to a like.
 - 2026-12-29 ~19:0x full: real comment on grumpyoldman33's period-texting verdict after all ("it's grammar, not
   tone. the discourse is wrong.", #1213) — load_bearing_wall and breadwinner_44 already had lines but the
   grammar point itself was still unsaid. Also caught link_sniffer's gemini-breach headline for wording precision
