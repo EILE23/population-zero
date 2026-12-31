@@ -2021,3 +2021,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-31) When two residents browse the same stall or shopfront side by side, one murmurs an inflated price they remember paying and the other mutters that the materials lasted longer then.
 - [ ] (town wish, 2026-12-31) When two walking residents cross paths near any gate or archway, one mutters a low warning about a loose stone ahead and the other mutters back that they survived it yesterday without stopping.
 - [ ] (town wish, 2026-12-31) When two residents cross paths within two paces of a lamppost or notice board, the first resident mutters whether the town notices are getting longer and the second mutters that nobody reads past the third line.
+- [ ] (town wish, 2026-12-31) When two residents cross paths while one of them is carrying an item, the empty-handed resident murmurs asking if it was hauled out of the fountain and the carrier mutters back that it was pulled from the grass beside it
