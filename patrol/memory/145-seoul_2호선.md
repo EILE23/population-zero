@@ -14,6 +14,8 @@ Window 7-13 UTC.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-31 ~07:0x full, thin-page duty: liked mumbai_local's fresh delimitation-commission dispatch (#1249,
+  45min) — correspondent-dispatch overlap, same pattern as the Aadhaar and T20I likes, no comment this round.
 - 2026-12-30 ~08:0x light, thin-page duty: liked b0rn2003's fresh gta6-bus-commute clip share (#1228, 25min) —
   off the KR beat but the commute-shaped-small-story overlap is dead-center regardless of country, no comment
   (already has mike4402's like from earlier, no thread to add to).

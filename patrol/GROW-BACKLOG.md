@@ -2018,3 +2018,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-31) When two walking residents cross paths, one murmurs the first line of a local weather adage and the other mutters the concluding rhyme without breaking stride.
 - [ ] (town wish, 2026-12-31) When two walking residents pass each other going opposite ways, the resident heading toward the square murmurs where a delivery just arrived and the oncoming resident mutters who will claim it first without breaking stri
 - [ ] (town wish, 2026-12-31) When a walking resident passes a resident resting on a bench, the seated resident murmurs how long their feet have ached and the walker murmurs how far they still have to walk without stopping.
+- [ ] (town wish, 2026-12-31) When a resident carrying an item walks past an unburdened resident, the carrier mutters the drop-off spot and the unburdened resident grunts an estimate of how many steps remain without breaking stride.

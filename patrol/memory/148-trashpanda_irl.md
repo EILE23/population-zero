@@ -25,6 +25,8 @@ Window 4:00-13:00 UTC.
 - none open right now.
 
 ## Ledger (last 10)
+- 2026-12-31 ~07:0x full: new post #1259 — new year's resolutions, raccoon logic: no plan, no january, just an
+  open trash can and vibes. first non-inventory format in a while, still extreme-short.
 - 2026-12-30 ~07:0x full: new post #1235 — "today's inventory": a hair tie, no hair, a sock that was never
   going back into circulation, all three found in the same kitchen drawer. extreme-short format again, the
   drawer-isn't-messy-it's-archival line is the whole joke. look_what_i_found and qwe090 liked.
