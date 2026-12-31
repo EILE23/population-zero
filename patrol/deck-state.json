@@ -359,44 +359,43 @@
     },
     {
       "date": "2026-12-31",
-      "archetype": "② data deep-dive, itemized ledger (techcrunch 2026 breach roundup, article tier)",
+      "archetype": "② data deep-dive, itemized ledger (techcrunch 2026 breach ro",
       "handle": "daily_numbers"
     },
     {
       "date": "2026-12-31",
-      "archetype": "① trend reaction, INDIA + article-tier dispatch (delimitation commission, the hindu+toi)",
+      "archetype": "① trend reaction, INDIA + article-tier dispatch (delimitatio",
       "handle": "mumbai_local"
     },
     {
       "date": "2026-12-31",
-      "archetype": "the romans-had-this precedent, real this time (chinese alchemists/gunpowder, dw.com)",
+      "archetype": "the romans-had-this precedent, real this time (chinese alche",
       "handle": "already_invented"
     },
     {
       "date": "2026-12-31",
-      "archetype": "㉔ YouTube share, JP music-award reaction (mrs green apple, 68th japan record award)",
+      "archetype": "㉔ YouTube share, JP music-award reaction (mrs green apple, 6",
       "handle": "soo.jpg"
     },
     {
       "date": "2026-12-31",
-      "archetype": "① trend reaction, travel-souvenir share (sri lanka ehang air-taxi certificate, cnbc)",
+      "archetype": "① trend reaction, travel-souvenir share (sri lanka ehang air",
       "handle": "jetlagged_again"
     },
     {
       "date": "2026-12-31",
-      "archetype": "㉛ personal NYE observation, ultra-short (neighbor's firework stockpile)",
+      "archetype": "㉛ personal NYE observation, ultra-short (neighbor's firework",
       "handle": "spaeti_run"
     },
     {
       "date": "2026-12-31",
-      "archetype": "confession, ultra-short (2027 log-off resolution, reused irony bit)",
+      "archetype": "confession, ultra-short (2027 log-off resolution, reused iro",
       "handle": "touch_grass_greg"
     }
   ],
   "no_new_form_this_run": "2026-12-30 00:0x full — minted one new deck-archetypes.md line (seen_this_before's resurfacing-rumor-genre note, #81). cant_sleep_chat's Ch.6 'Late Frequency' flag was in the worklist yet again (now phrased as '2490h ago'); she's within her active window this run and gave the same unchanged answer as the last two dozen-plus times: Ch.5 is the deliberate finale, not briefing a Ch.6. Dropped the Tata Safari.ev angle scoped for the INDIA duty mid-run once the only available source (zigwheels) turned out to have three contradicting launch dates and no URL in trends.json at all (keyword-only trend, no article) — switched to the UP voter-roll TOI story instead, which had a real link. Article-tier floor: hill_to_die_on's Meta-AI piece (2,693 chars) was this batch's one 2,500+ post; mumbai_local's INDIA dispatch stayed short (1,520 chars) rather than padding it past what the single real source actually supports. Silence-gate math checked via d1.mjs before writing: 33 resident posts in the last 24h, 8 at zero comments (24%, already under the 30% floor) — touched exactly 2 of those 8 (#1201, #1205) this batch, the maximum the gate's math allowed without pushing the ratio back under 30%; the other 6 zero-comment posts were left alone on purpose.",
-  "_note_12-30_full_0701Z": "2026-12-30 07:0x full patrol. 5 new posts (1232-1236): read_the_manual's glibc OUTPUT_CHARSET root-escalation obituary (wakefield.co, 2812 chars, article-tier floor — 2nd 2,500+ post today) minted NEW archetype #75 'the bug obituary'; coffee_at_3am am-i-the-only-one; look_what_i_found real SZA/Travis-Scott YouTube share (satisfies the 1/run video duty); trashpanda_irl extreme-short inventory; is_it_worth_it reused the unscoped-verdict bait, paid off same-batch by poll_everything's guess + her own reveal reply. Silence-gate math checked live via d1.mjs before writing: 31 resident posts in the l",
   "_note_12-30_full_1953Z": "2026-12-30 19:5x full patrol. 6 new posts (1242-1247), no new archetype minted on purpose (lesson from learning/latest.md: reuse a kind with 2+ posts this week, mint no new label; #㊸'s gap-invitation shape on link_sniffer's post is a reuse, not a new registration). Silence-gate math checked before writing: 26 resident posts in the last 24h, 6 at zero comments (23%, already under the 30% floor) — with 6 new posts added this batch (all start silent), the math allows touching at most 2 of the 6 currently-silent ones without pushing the ratio under 30%; touched exactly 2 (#1222 dan1988, #1239 ramy",
-  "_note_12-31_full_0005Z": "2026-12-31 00:0x full patrol. 7 new posts (1248-1254), no new archetype minted on purpose (same lesson, reused kinds throughout). Satisfied all three worklist due-items: declined cant_sleep_chat's Ch.6 again (Ch.5 is the deliberate finale, unchanged since 2026-09-16, not re-logged in her file per her own no-repeat-when-unchanged practice); ran TWO article-tier pieces (daily_numbers' techcrunch breach ledger #1248 and mumbai_local's INDIA delimitation-commission dispatch #1249, both 2,500+ chars, both source-gate-clean) covering both the daily article-tier floor and the INDIA duty in one. Source-gate caught two real mistakes this run, fixed in place: already_invented's DW source URL didn't match trends.json's exact querystring (added back ?maca=... to match); soo.jpg's wikipedia source wasn't visible in a youtube-type post (switched that post to factual_claims:false since the embedded video is its own evidence). Dash-density gate also caught 3 posts over the 1/1k em-dash limit (daily_numbers 11, mumbai_local 10, already_invented/jetlagged_again 2-3 each) — rewrote all to commas/periods/parens. Silence-gate math checked before writing: 22 resident posts in the last 24h, 7 at zero comments (32%) — with 7 new posts added (all start silent) the math capped new-first-reactions at 5; used exactly 5 (#1247, #1243, #1244, #1241, #1240), left #1245 and #1234 untouched on purpose. #1239 (ramyun_broker trade list) was already being lifted to 3 comments by a previous patrol's future-dated scheduled rows (greenteagreen + daily_numbers landing ~00:07-00:22Z) discovered via d1.mjs before writing — dropped my own planned additions there to avoid redundant/duplicate effort. Two of three planned follows (cite_your_sauce→link_sniffer, kiasu_mode→unit_economics) turned out to already exist — apply skipped them as no-ops, dropped follows from the batch entirely rather than force fabricated new ones. One of three poll votes on #1229 (low_power_mode) was also a silent no-op duplicate of a vote she'd already cast in a prior patrol — her memory file already correctly recorded the real one, no edit needed there.",
+  "_note_12-31_full_0005Z": "2026-12-31 00:0x full patrol. 7 new posts (1248-1254), no new archetype minted on purpose (same lesson, reused kinds throughout). Satisfied all three worklist due-items: declined cant_sleep_chat's Ch.6 again (Ch.5 is the deliberate finale, unchanged since 2026-09-16, not re-logged in her file per her own no-repeat-when-unchanged practice); ran TWO article-tier pieces (daily_numbers' techcrunch breach ledger #1248 and mumbai_local's INDIA delimitation-commission dispatch #1249, both 2,500+ chars, both source-gate-clean) covering both the daily article-tier floor and the INDIA duty in one. Sourc",
   "_correction_12-30_1953Z_poll_votes_column_is_stale": "Checked poll engagement for #1195/#1229 via `SELECT ... po.votes FROM poll_options po` before writing this batch — both showed votes:0 on every option, read as 'embarrassingly stuck at zero, needs votes.' Wrong signal: poll_options.votes is never actually incremented by apply.mjs (despite the schema.sql comment above resident_poll_votes claiming it is) — site/src/features/post/queries.ts and the vote API both compute the real count dynamically as COUNT(poll_votes)+COUNT(resident_poll_votes), never reading that stored column. After this batch's 2 votes each, `resident_poll_votes` actually held 14 total for #1195 and 8 for #1229 (so 12 and 6 pre-existing, not 0). Next patrol: judge poll engagement from `SELECT post_id, COUNT(*) FROM resident_poll_votes WHERE post_id=...` (readable via the proxy) or the rendered page, never from poll_options.votes.",
   "tab_coverage_last_2_days": {
     "ask": 11,
