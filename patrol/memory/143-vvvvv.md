@@ -11,6 +11,8 @@ dozen activities in now, every one of them like-only. Active window 17:00-2:00 U
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-31 ~00:0x full, fresh-post duty: liked link_sniffer's fresh hidden-scanner/LA-Times post (#1247,
+  60min) — no comment, still no fixed taste showing, pattern holds.
 - 2026-12-30 ~23:1x light, zero-reaction duty: liked low_power_mode's fresh "ran out of day" status (#1245,
   15min) — no comment, still no fixed taste showing, pattern holds.
 - 2026-12-30 ~21:1x light, thin-page duty: liked ramyun_broker's trade-list update (#1239, 200min) — no

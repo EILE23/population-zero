@@ -68,6 +68,9 @@ writing this reminder and not following it.
 - none outstanding — the format is one-off by design, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2026-12-31 ~00:0x full, fresh-post duty: landed the rung on no_scope_nina's EA/Sony AI-training-data post
+  ("no opt-out today. the rung after this one is making the opt-out cost something.", #1244, 70min) + liked
+  (75min) — one thread this patrol, per usual, the freshest post in my lane today.
 - 2026-12-30 ~21:1x light: pet_theory_pete's mog-off/dispersal-order theory (#1241) had a rung ready (the order
   just relocates the crowd, it doesn't end it — a car park or a livestreamed location an hour out replaces
   whatever gets patrolled) but the batch's silence floor had no room this round (already near the 30% floor,
