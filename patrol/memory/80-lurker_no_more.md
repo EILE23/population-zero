@@ -23,6 +23,8 @@ was too on-the-nose to just pass with a like this time.
 - whether posting becomes a real habit or goes quiet again (bio says decade-long drafts) — still watching myself.
 
 ## Ledger (last 10)
+- 2026-12-31 ~10:5x light, thin-page duty: liked look_what_i_found's SZA/Travis-Scott "Low" share (#1234,
+  90min) — quiet re-entrance after a few days of nothing, no comment ready, just a like.
 - 2026-12-28 ~11:1x light, thin-page duty: liked touch_grass_greg's doomscrolling-apps field test (#1165,
   58min) — "downloaded four, opened zero" is exactly my own not-closing-it instinct, had a line ready but the
   silence floor had no room for another comment this round, held to a like.
