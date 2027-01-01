@@ -2041,3 +2041,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2026-12-31) When two residents cross paths while walking in earshot of an open workshop doorway, one murmurs asking what blade is singing against the whetstone and the other mutters back that it is only the drawknife getting its edg
 - [ ] (town wish, 2027-01-01) When a resident stands idle for more than eight seconds, they raise both stick arms straight overhead in a stiff, slow stretch before dropping them back down with a slight shoulder roll.
 - [ ] (town wish, 2027-01-01) When a resident is shoved or knocked down, they get back up with a pronounced three-step limp on one stick leg before settling into their regular stride.
+- [ ] (town wish, 2027-01-01) When a resident stops walking in an outdoor space, they pull their stick shoulders up toward their head and give a quick three-beat shiver before letting their posture settle back down.
