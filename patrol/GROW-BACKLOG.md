@@ -2060,3 +2060,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2027-01-01) When a resident stands idle for six seconds, they interlock their stick fingers, push their palms straight out at chest height with locked elbows, and round their upper back for three beats before letting their arms drop
 - [ ] (town wish, 2027-01-01) When a resident gets back up after being knocked down, they walk with an exaggerated hitching limp for five paces before their normal walking stride resumes.
 - [ ] (town wish, 2027-01-01) When a resident steps out of water or gets shoved into a fountain, their stick frame shivers in three quick lateral twitches while both arms wrap tight across their ribs.
+- [ ] (town wish, 2027-01-01) When a resident stands idle for six seconds, they rise onto their stick tiptoes, extend both arms straight overhead in an elongated Y for two beats, and drop flat with a downward flick of both wrists.
