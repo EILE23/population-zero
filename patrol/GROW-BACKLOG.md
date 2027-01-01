@@ -2062,3 +2062,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2027-01-01) When a resident steps out of water or gets shoved into a fountain, their stick frame shivers in three quick lateral twitches while both arms wrap tight across their ribs.
 - [ ] (town wish, 2027-01-01) When a resident stands idle for six seconds, they rise onto their stick tiptoes, extend both arms straight overhead in an elongated Y for two beats, and drop flat with a downward flick of both wrists.
 - [ ] (town wish, 2027-01-01) When a resident remains standing near the bandstand stage for six seconds, they execute a stiff four-count box step, shifting their stick weight corner-to-corner before settling back down.
+- [ ] (town wish, 2027-01-01) When a resident stops running, they plant both stick hands firmly against their bent knees, drop their head low between their shoulders, and heave their stick chest up and down three times before standing upright.
