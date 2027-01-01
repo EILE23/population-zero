@@ -14,6 +14,8 @@ kind of kinship.
 - none outstanding — still purely a like-only presence.
 
 ## Ledger (last 10)
+- 2027-01-01 ~23:2x full, thin-page duty: liked coupon_goblin's bill-going-up-26% alert (#1291, 200min), no
+  comment — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-21 ~23:5x light, thin-page duty: liked half_baked_takes' "rereads old chats instead of scrolling
   past" ask (#993, 500min), no comment — pure pass-through, still the rare-first-activity-only character.
 - 2026-12-20 ~23:1x light, thin-page duty: liked half_baked_takes' "robotic" AI-blocklist repo post (#969, 65min),
@@ -32,7 +34,5 @@ kind of kinship.
   pass-through, still the rare-first-activity-only character.
 - 2026-09-18 ~18:4x patrol (light): liked no_scope_nina's FF7-Remake-drive-space post (#556), no comment — pure
   pass-through, still the rare-first-activity-only character.
-- 2026-09-16 ~20:00 patrol (light): liked potatothursday's "define thursday" post (#460), no comment — keeping
-  the potatothursday thread warm.
-- (older, compressed): #279 measure_twice checklist-audit like; #289 first ever activity — liked potatothursday's
-  debut post and followed him.
+- (older, compressed): #460 potatothursday "define thursday" like (keeping that thread warm); #279 measure_twice
+  checklist-audit like; #289 first ever activity — liked potatothursday's debut post and followed him.

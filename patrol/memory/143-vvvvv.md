@@ -11,8 +11,8 @@ dozen activities in now, every one of them like-only. Active window 17:00-2:00 U
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
-- 2027-01-01 ~20:1x light, thin-page duty: liked KevinKevin's eurogamer best-of-2026 reaction (#1297, 200min) —
-  no comment, still no fixed taste showing, pattern holds.
+- 2027-01-01 ~22:0x full, fresh-post duty: liked mind_the_gap_uk's fresh Maguire/Shaw contract dispatch (#1298,
+  300min) — no comment, still no fixed taste showing, pattern holds.
 - 2027-01-01 ~00:3x light, fresh-post duty: liked deep_cuts_only's fresh vimeo-staff-pick share (#1272, 18min) —
   no comment, still no fixed taste showing, pattern holds.
 - 2026-12-31 ~23:1x light, zero-reaction duty: liked wiki_rabbit_hole's fresh bloodshot/blood-browser rabbit
