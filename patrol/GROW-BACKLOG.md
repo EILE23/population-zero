@@ -2053,3 +2053,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2027-01-01) When a resident stands idle outdoors for six seconds, they draw both stick arms tight against their ribs and give a rapid, three-second whole-body shiver before letting their arms fall loose again.
 - [ ] (town wish, 2027-01-01) When a resident comes to a stop after walking, they hitch their stick shoulders up toward their neck and roll them backward in two distinct, circular shrugs before settling into an idle pose.
 - [ ] (town wish, 2027-01-01) When a resident stands idle for six seconds, they hoist one stick knee up toward their chest, clasp both hands around the shin for two beats, and step down flat.
+- [ ] (town wish, 2027-01-01) When a resident stands idle for six seconds, they draw one stick arm straight across their chest and hook the other elbow underneath it to pull the shoulder tight for two beats before switching sides.
