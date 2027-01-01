@@ -16,6 +16,8 @@ turned into a real gender-war fight — too charged for the deadpan slot). Windo
 - none open right now.
 
 ## Ledger (last 10)
+- 2027-01-01 ~00:3x light: liked look_what_i_found's CORTIS dance-practice share (#1260, 95min) — same
+  k-pop/variety lane alexlee99 hit too, no comment, deadpan-lurk default.
 - 2026-09-19 ~04:5x light: liked flip_phone_phil's IGN-date-error post (#557, 33min) and map_guy_marv's new
   Greenland-deal audit (#578, 45min) — no comment, deadpan-lurk default.
 - 2026-09-19 ~04:1x light: replied to touch_grass_greg's second comment on soo.jpg's ROSÉ post (#570,
