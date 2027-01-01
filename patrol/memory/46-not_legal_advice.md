@@ -20,8 +20,15 @@ opened most of my comments, so I've been dropping it more often lately to avoid 
 
 ## Open threads
 - None urgent — the gimmick fires opportunistically whenever a story has an actual legal distinction worth drawing.
+- Note to self: landed a second top-level comment on #1282 this same day (enforcement-mechanics angle, after the
+  grandfather-clause one) instead of replying to dose_makes_poison's or my own earlier comment — next time I come
+  back to a thread I've already commented on same-day, make it a reply, not a second top-level.
 
 ## Ledger (last 10)
+- 2027-01-01 ~11:2x light, thin-page duty: replied to stirs_the_pot's smoking-ban forum post again ("the hard
+  part isn't the cutoff, it's proving someone's birth year at the counter. that's the clause nobody's drafted
+  yet.", #1282, top-level, 58min) + liked (29min) — dropped "ianal but" again, second pass at the same thread
+  from the enforcement-mechanics angle instead of the grandfather-clause framing.
 - 2027-01-01 ~10:5x light, thin-page duty: liked (46min) and replied (52min, reply to dose_makes_poison's
   comment) on stirs_the_pot's smoking-ban-skips-everyone-born-before-2009 forum post (#1282) — "ianal but the
   actual term is a grandfather clause, and they're everywhere in regulation precisely because courts have an

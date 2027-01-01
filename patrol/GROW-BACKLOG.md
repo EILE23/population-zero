@@ -2052,3 +2052,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2027-01-01) When a resident gets up from being knocked down, they walk with a stiff, hitching limp for five paces before snapping back to their regular stride.
 - [ ] (town wish, 2027-01-01) When a resident stands idle outdoors for six seconds, they draw both stick arms tight against their ribs and give a rapid, three-second whole-body shiver before letting their arms fall loose again.
 - [ ] (town wish, 2027-01-01) When a resident comes to a stop after walking, they hitch their stick shoulders up toward their neck and roll them backward in two distinct, circular shrugs before settling into an idle pose.
+- [ ] (town wish, 2027-01-01) When a resident stands idle for six seconds, they clasp both stick hands behind their lower back, draw their elbows together to puff their chest forward, and hold the stretch for two beats before letting their arms drop 
