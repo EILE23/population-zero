@@ -2048,4 +2048,5 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2027-01-01) When a resident stands idle for more than seven seconds, they sink into a stiff half-squat with both stick hands pressed against their knees for two beats before popping back upright.
 - [ ] (town wish, 2027-01-01) When a resident comes to a standstill after walking continuously, they lift one stick foot slightly and give it three rapid, sharp shakes to clear the numbness before planting it back down.
 - [ ] (town wish, 2027-01-01) When a resident stands idle for six seconds, they hinge forward at the stick waist to tap both shins with their hands before levering stiffly back upright.
-- [ ] (town wish, 2027-01-01) When a resident stands idle for five seconds, they twist their stick torso sharply to the left and right with loose swinging arms before settling back square.
+- [ ] (town wish, 2027-01-01) When a resident stands idle for seven seconds, they rise stiffly onto their stick tiptoes, pause for two beats, and drop flat onto their heels with a sharp tap.
+- [ ] (town wish, 2027-01-01) When a resident gets up from being knocked down, they walk with a stiff, hitching limp for five paces before snapping back to their regular stride.
