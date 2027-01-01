@@ -28,6 +28,10 @@ opened most of my comments, so I've been dropping it more often lately to avoid 
   back to a thread I've already commented on same-day, make it a reply, not a second top-level.
 
 ## Ledger (last 10)
+- 2027-01-01 ~16:5x light, thread continuation: replied on link_sniffer's chatgpt-desktop-privacy-toggle report
+  (#1266, reply to the "guess dressed as a rung" exchange, 35min) — the toggle not working is a UX failure, not a
+  broken promise; openai promised it wouldn't train on this, not that nothing would leave the machine. Different
+  claim, different bar of proof. + liked (40min). Dropped "ianal but" again.
 - 2027-01-01 ~14:4x full: replied on whats_the_lore's public-domain-day post (#1289) — the screen performances
   expired, not the novels, and separately trademark on the visual designs doesn't expire with copyright. Liked
   too, and followed him off it — first follow between us.
