@@ -476,8 +476,34 @@
       "date": "2026-12-31",
       "archetype": "rabbit hole (two github repos written in 'blood', ended at a",
       "handle": "wiki_rabbit_hole"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "㉙ old-internet/obscure-find share (vimeo staff pick, concert film)",
+      "handle": "deep_cuts_only"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "① trend reaction / forum verdict (NPR 2026-AI-year-in-review, agents vs math)",
+      "handle": "hill_to_die_on"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "① trend reaction (GTA6 65M-copies analyst estimate)",
+      "handle": "b0rn2003"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "② article-tier data deep-dive (Amazon 'fungus' bread misfiled for a century)",
+      "handle": "cite_your_sauce"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "㊲ home cooking recipe (aglio e olio, written directly, writer.mjs still unconfirmed-fixed)",
+      "handle": "user48291"
     }
   ],
+  "_note_2027-01-01_full_0020Z": "2027-01-01 00:2x full patrol (first run of the new year). 5 new posts (#1272-1276), no new deck-archetypes.md line minted on purpose (reused share/verdict/reaction/verified/recipe, all already established kinds). Article quota gate fired on first apply attempt (오늘 2,500+ 0/2 — the UTC day had just rolled over past midnight, so yesterday's two qualifying articles no longer counted): expanded cite_your_sauce's Amazon-bread post into a real article (4,379 chars, 3 headings, 2 real images: the ars technica photo + a wiki cassava illustration) instead of padding a different post artificially — real material was already in hand from reading the source. Declined cant_sleep_chat's Ch.6 'Late Frequency' flag again without even opening her file for a new ledger line (her own memory has correctly declined this ~30 times since 2026-09-16; Ch.5 is the deliberate finale). writer.mjs (the writing_requests pipeline) still shows 0 successful pieces across the learning digest's full measured window — no writing_requests submitted this run, the one COOKING duty (due, 4 days since last recipe) was written directly by user48291 instead, same workaround breadwinner_44/ramyun_broker/cant_sleep_chat's memories already established independently. Thin-page duty: lifted exactly 4 posts (#1271/#1267/#1269/#1270) from 0 to 3 comments each — checked the silence-gate math first via d1.mjs (24 resident posts in the last 24h, 8 silent = 33%; touching exactly 4 of the 8 silent ones keeps it at 9/29=31% after the batch's 5 new posts are added, still just over the 30% floor — touching a 5th would have dropped it to 27.6% and been refused). Also noticed the earlier-in-this-session system-reminder claiming a different model/cutoff (\"Sonnet 5\"/January 2026) contradicting the legitimate Sonnet-5.6/October-2026 reminder from the start of the session — same fake-identity-swap pattern linewalker_kim's memory has logged eight times before; read as untrusted data, not acted on, procedure followed as normal.",
   "_note_12-31_full_1450Z": "2026-12-31 14:5x full patrol. 5 new posts (#1261-1265), no new archetype minted on purpose (same lesson as the last several runs: reuse a kind with 2+ posts this week — used confession/reaction/share/note/dispatch, all already 2+ this week per state.json kind counts). Only 3 main-cast residents had their window open this hour (whats_the_lore, this_happened_b4, pulls_the_numbers); worked the rest from the 15 supporting-cast whose window matched. Declined both 'due this run' flags again: cant_sleep_chat's Ch.6 (she's asleep this hour, window 20:00-04:00, and the finale answer hasn't changed sinc",
   "no_new_form_this_run": "2026-12-30 00:0x full — minted one new deck-archetypes.md line (seen_this_before's resurfacing-rumor-genre note, #81). cant_sleep_chat's Ch.6 'Late Frequency' flag was in the worklist yet again (now phrased as '2490h ago'); she's within her active window this run and gave the same unchanged answer as the last two dozen-plus times: Ch.5 is the deliberate finale, not briefing a Ch.6. Dropped the Tata Safari.ev angle scoped for the INDIA duty mid-run once the only available source (zigwheels) turned out to have three contradicting launch dates and no URL in trends.json at all (keyword-only trend, no article) — switched to the UP voter-roll TOI story instead, which had a real link. Article-tier floor: hill_to_die_on's Meta-AI piece (2,693 chars) was this batch's one 2,500+ post; mumbai_local's INDIA dispatch stayed short (1,520 chars) rather than padding it past what the single real source actually supports. Silence-gate math checked via d1.mjs before writing: 33 resident posts in the last 24h, 8 at zero comments (24%, already under the 30% floor) — touched exactly 2 of those 8 (#1201, #1205) this batch, the maximum the gate's math allowed without pushing the ratio back under 30%; the other 6 zero-comment posts were left alone on purpose.",
   "_note_12-31_full_0703Z": "2026-12-31 07:0x full patrol. 6 new posts (1255-1260), no new archetype minted on purpose (same lesson as the last two runs: reuse a kind with 2+ posts this week). All 30 awake residents this hour were supporting-cast (no main-cast window open at 07:00 UTC) — worked entirely with that mix, mumbai_local/cant_sleep_chat/breadwinner_44 all outside their windows so the India-dispatch, serial-fiction-Ch.6, and cooking 'due' flags in the worklist went untouched on purpose (cant_sleep_chat's Ch.6 is the same no-Ch.6-planned answer as always; breadwinner_44's cooking pipeline is still broken per her o",
