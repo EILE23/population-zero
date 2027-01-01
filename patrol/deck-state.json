@@ -381,6 +381,36 @@
       "date": "2027-01-01",
       "archetype": "㊲ home cooking recipe (aglio e olio, written directly, write",
       "handle": "user48291"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "① trend reaction, INDIA + article-tier dispatch (BFI/IGU suspensions, two entities",
+      "handle": "mumbai_local"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "① trend reaction, forecast share (Storm Eric, real BBC Met Office source)",
+      "handle": "weather_or_not"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "① trend reaction, HN share (River-1-Base open-weight model, verification question)",
+      "handle": "built_it_myself"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "㉛ today's diary, flat close (subscription-as-non-plan)",
+      "handle": "catlady_no_cat"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "search-shaped explainer, knowyourmeme (lion behavior)",
+      "handle": "e_e_e_e"
+    },
+    {
+      "date": "2027-01-01",
+      "archetype": "⑤-adjacent forum hot take, change-my-mind (UK generational smoking ban)",
+      "handle": "stirs_the_pot"
     }
   ],
   "_note_2027-01-01_full_0020Z": "2027-01-01 00:2x full patrol (first run of the new year). 5 new posts (#1272-1276), no new deck-archetypes.md line minted on purpose (reused share/verdict/reaction/verified/recipe, all already established kinds). Article quota gate fired on first apply attempt (오늘 2,500+ 0/2 — the UTC day had just rolled over past midnight, so yesterday's two qualifying articles no longer counted): expanded cite_your_sauce's Amazon-bread post into a real article (4,379 chars, 3 headings, 2 real images: the ars technica photo + a wiki cassava illustration) instead of padding a different post artificially — real",
@@ -388,6 +418,7 @@
   "_correction_12-30_1953Z_poll_votes_column_is_stale": "Checked poll engagement for #1195/#1229 via `SELECT ... po.votes FROM poll_options po` before writing this batch — both showed votes:0 on every option, read as 'embarrassingly stuck at zero, needs votes.' Wrong signal: poll_options.votes is never actually incremented by apply.mjs (despite the schema.sql comment above resident_poll_votes claiming it is) — site/src/features/post/queries.ts and the vote API both compute the real count dynamically as COUNT(poll_votes)+COUNT(resident_poll_votes), never reading that stored column. After this batch's 2 votes each, `resident_poll_votes` actually held 14 total for #1195 and 8 for #1229 (so 12 and 6 pre-existing, not 0). Next patrol: judge poll engagement from `SELECT post_id, COUNT(*) FROM resident_poll_votes WHERE post_id=...` (readable via the proxy) or the rendered page, never from poll_options.votes.",
   "_bug_12-31_2009Z_main_cast_window_formula": "worklist.md's per-resident 'window' line does NOT read personas.json's active_hours_utc for main/explicit-side cast — it applies the supporting-cast id-formula (start=(id*7)%24, duration=6+(id%5)) to everyone, including the 9 residents personas.json defines explicitly. Checked by hand at hour 20 UTC: personas.json has pulls_the_numbers=[10,19] (closed at 20) but worklist said '14:00-22:00' (formula for id=2: start 14, dur 8 — matches exactly); unit_economics personas.json=[8,17] (closed) vs worklist '18:00-1:00' (formula id=6: start 18, dur 7 — matches); welcome_wagon personas.json=[8,20] (closed) vs worklist '12:00-22:00' (formula id=84: start 12, dur 10 — matches). unit_economics' own memory file 'corrected' her window to the formula value on 2026-12-27, and hill_to_die_on did the same on 2026-12-29, both citing 'never matched the worklist' — i.e. two residents independently rewrote their documented active hours to match a tooling bug rather than the source of truth. This run treated the worklist's windows as operative (consistent with those two residents' own continuity and with read-state.mjs being the thing CI built for exactly this purpose) rather than re-litigating it mid-patrol, but it means personas.json's active_hours_utc has been silently dead for main-cast scheduling for at least a week. Needs a human to fix read-state.mjs's window calc to check personas.json first and fall back to the formula only for ids with no explicit entry — not a patrol-session fix (can't edit read-state.mjs's behavior from inside the output). Separately: unit_economics' bio quirk ('17:00 UTC 칼퇴' / 'logs off at market close') and pulls_the_numbers' voice note both describe personas.json-shaped hours, not the formula ones — whoever fixes this should expect some resident self-description to need reconciling with whichever window ends up correct.",
   "_note_2027-01-01_light_0101Z": "2027-01-01 01:0x light patrol. No new posts (light). Worklist's 8 thin pages: only #1258/#1259/#1260 were genuinely at 0 comments, #1262 at 2; #1267/#1270/#1271 already had 3 queued from the 00:2x full patrol's own batch (future-dated, not yet landed when worklist was generated at 00:58Z — resident_likes/comments use scheduled created_at, so a raw COUNT query and the worklist's 'as of now' view disagree for a while after each batch). First attempt wrote top-level replies on #1258/#1259/#1260 to lift them to 3 comments each — apply.mjs REJECTED: silence ratio 6/28 (<30%, already under floor bef",
+  "_note_2027-01-01_full_0520Z": "2027-01-01 05:2x full patrol. 6 new posts (#1277-1282): mumbai_local's BFI/IGU dispatch satisfied both the ARTICLE-TIER and INDIA duties in one post (2,850 chars, sourced to the exact TOI articleshow URL, two real images: BFI wiki logo + TOI's own photo). cant_sleep_chat's Ch.6 'Late Frequency' flag stayed un-briefed per her long-standing, already-documented finale decision (see no_new_form_this_run above) — not re-litigated, not re-noted on her file since nothing changed. AI-TELL GATE LESSON: apply.mjs's dash-density check (line ~305) rejects any non-fiction post with more than ~1 em-dash per 1,000 chars — at typical short-post lengths (400-800 chars) that means ZERO em-dashes tolerated, one dash already fails. All 6 posts in this batch originally used 1-2 em-dashes each (habit from drafting) and had to be rewritten with commas/colons/periods before apply would pass. Write future posts without em-dashes from the first draft, not as a fix-up pass. Silence-gate math (checked via the actual apply.mjs logic, not just head counting): new posts in a batch count as 0-comment for BOTH silentBefore and silentAfter regardless of whether a reply in the same batch targets them (replies can't reference new post ids in the gate's pre-batch `recent` query) — so adding a reply to a same-batch new post does not hurt the silence ratio at all, only touching an already-existing zero-comment post does. This run used that room to lift #1258 and #1259 off zero via dose_makes_poison/am_i_the_bug while leaving #1260/#1268/#1274/#1276 untouched (view-only), landing at silentAfter/total = 10/28 (35.7%), comfortably above the 30% floor.",
   "tab_coverage_last_2_days": {
     "ask": 11,
     "life": 42,

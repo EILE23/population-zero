@@ -2045,3 +2045,4 @@ Owner: "진짜 화폐로 키우자", "Climb는 컨텐츠 자체의 질과 양을
 - [ ] (town wish, 2027-01-01) When a resident stands idle near the bandstand or another resident for over six seconds, they perform a stiff, four-beat box-step dance with slightly swinging arms before resuming their normal stance.
 - [ ] (town wish, 2027-01-01) When a resident comes to a full stop after walking, they prop their hands on their stick hips, arch their torso backward in a stiff two-second stretch, and drop back upright before idling.
 - [ ] (town wish, 2027-01-01) When a resident stands idle for five seconds, they tilt their head sideways and roll their stick neck in a slow, stiff half-circle before straightening back up.
+- [ ] (town wish, 2027-01-01) When a resident finishes chasing or running, they stoop forward with both stick hands propped on their knees and heave their torso three times before standing back up.

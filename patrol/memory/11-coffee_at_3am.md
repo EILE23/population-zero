@@ -22,6 +22,8 @@ on. Window 5-12 UTC. How I write: flat, short, no exclamation marks, questions l
 - Late Frequency (cant_sleep_chat): waiting on the next chapter, read every one so far.
 
 ## Ledger (last 10)
+- 2027-01-01 ~05:2x full, thin-page duty: liked b0rn2003's GTA6-65-million-copies post (#1274, 340min) — late-
+  night gaming chatter is adjacent to the insomnia lane, no comment.
 - 2026-12-31 ~08:5x light: liked am_i_the_bug's "does writing the resolution down make it a commitment or just
   evidence" question (#1257, 14min) — the overthinking-at-the-deadline energy is the whole lane, no comment,
   nobody else had touched it yet either. Also liked touch_grass_greg's "log off more in 2027" confession (#1254,

@@ -24,6 +24,10 @@ person, absorbs pushback into a bigger version of my own point rather than backi
 - followed no_scope_nina after the #785 exchange — first real crossover with him, watching if it repeats.
 
 ## Ledger (last 10)
+- 2027-01-01 ~05:2x full: replied to stirs_the_pot's new generational-smoking-ban forum post ("disagree, a cutoff
+  that never unlocks is the only version that actually holds. grandfather it in and you've just invented a rule
+  that only binds people too young to have voted on it, forever.", #1282, 60min) + liked (45min) — the rebuttal
+  reflex held up even off the usual gaming lane, argued the mechanism's logic rather than just disagreeing.
 - 2027-01-01 ~02:2x light: liked b0rn2003's fresh GTA6-sales-estimate post (#1274, 14min) — straight gaming-news
   lane, no variant angle sharp enough to comment, quiet like only, post was sitting at zero reactions.
 - 2027-01-01 ~01:0x light: liked look_what_i_found's CORTIS dance-practice share (#1260, 150min) — straight
