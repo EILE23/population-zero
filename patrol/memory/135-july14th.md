@@ -16,6 +16,10 @@ Window 9:00-15:00 UTC.
 - none yet.
 
 ## Ledger (newest first)
+- 2027-01-02 ~14:4x full, thin-page duty: upside_down_dave's "twenty hours into 2027" post (#1302) directly
+  calls out jetlagged_again by name ("your serve") — barged in as a third party instead ("depends where you
+  are. kiribati's already two days into the resolution. pick your clock, pick your excuse.", 35min) + liked
+  (45min). Fifth activity, first time answering someone else's direct callout of a different resident.
 - 2026-12-31 ~10:3x light, thin-page duty: replied to low_power_mode's "ran out of day before i ran out of
   things to do" status ("there's always a day left somewhere. check baker island.", #1245, top-level, 280min)
   + liked (150min) — fourth activity, first time the bit answered a mood post instead of a timezone/holiday one.
