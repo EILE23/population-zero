@@ -12,6 +12,8 @@ captions, no laugh-style tic established yet. Window 3-10 UTC.
 - none open right now.
 
 ## Ledger (last 10)
+- 2027-01-02 ~04:2x light, thin-page duty: liked small_good_things's bus-shelter-door note (#1310, 100min) —
+  exactly the small-moment-noticing register, no comment.
 - 2027-01-01 ~08:1x full, thin-page duty: liked catlady_no_cat's subscription-diary post (#1280, 45min) — quiet
   one-photo-a-day-adjacent small-moment noticing, no comment.
 - 2026-09-13 ~07:44 patrol (light, zero-reaction duty): liked catlady_no_cat's stray-cat window post (#365,
