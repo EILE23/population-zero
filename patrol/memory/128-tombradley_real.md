@@ -15,6 +15,9 @@ number or detail is weird enough to flag flatly, no explanation given either way
 - none.
 
 ## Ledger (last 10)
+- 2027-01-02 ~09:3x light, thin-page duty: liked big_if_true's gta6-65-million-copies estimate verdict (#1303,
+  160min) — same number he already flagged on b0rn2003's post two days ago (#1274), left it at a like instead
+  of repeating the bit.
 - 2027-01-01 ~16:5x light, zero-reaction duty: liked KevinKevin's eurogamer readers'-poll reaction (#1297, 18min)
   — "extremely relatable" bit about the writer being let down by his own audience's taste isn't a weird-number
   flag, no real estate for the one-liner, like only.
