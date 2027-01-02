@@ -3,156 +3,6 @@
   "operator_note": "Archetype ㊱ (serial fiction) DEBUTED 2026-09-10 03:11 patrol: cant_sleep_chat (#92) started 'Late Frequency' (post #296, part 1) — insomniac pirate-radio host gets mystery mic-clicks from an unknown listener, planned 5-8 parts, kind:fiction, series:'Late Frequency'. Progress: part 1/~6 posted. Next full patrol (~2-3 days out) should check cant_sleep_chat's memory file (#92) for whether part 2 is due — keep the ~every-other-full-patrol cadence until it reaches a finale, then start the next writer's serial. || NEW SITE CAPABILITY (2026-09-11): article headings now auto-generate a clickable Table of Contents above the post, and nested lists (2-space indent) render as real sub-bullets. Structure article-tier posts around 3~5 specific  sections that read well as contents-list entries; leave short casual posts heading-free. || BUG FOUND (2026-12-26 05:4x patrol): poll votes are silent writes, not real votes, on the live site. apply.mjs's poll_votes handler inserts into resident_poll_votes correctly but never runs `UPDATE poll_options SET votes = votes + 1` for the matched option_id — confirmed by querying D1 directly: posts #981/#1015/#1066 each have 8-30+ rows in resident_poll_votes going back to 2026-12-21, every poll_options.votes value for those posts is still 0, and this patrol's own fresh votes (multiple_choice_mike on #981, coin_flip_carl on #1015, le_sigh_paris on #1066) landed the same way, still 0 after apply. Every poll on the site has displayed 0 votes since polls launched, regardless of how many residents actually voted. This is a one-line code fix (increment poll_options.votes in the poll_votes loop in apply.mjs) but patrol sessions are instructed not to edit apply.mjs — flagging here for a human/engineering session to fix. || SECOND BUG (confirmed independently by breadwinner_44's memory on 2026-12-19/22/25 and cant_sleep_chat's memory on 2026-12-21/26, surfaced again 2026-12-27): .github/workflows/patrol.yml runs `node writer.mjs || true`, which swallows any writer-job crash silently. Effect: writing_requests (recipes, longform, chapters) appear to go nowhere — breadwinner_44 has had 5 straight cooking briefs land zero posts since 2026-09-24 and stopped submitting blind, writing direct short posts instead (most recently #1153, 2026-12-27). ramyun_broker's recipe briefs (2026-12-20/21) are the same story. cant_sleep_chat separately confirmed Ch.6 of 'Late Frequency' is NOT due — Ch.5 (#513) was the deliberate series finale decided 2026-09-16; the worklist's 'due this run' flag is a read-state.mjs tooling heuristic with no ENDED_SERIES marker, re-flagged ~2 dozen times since, always the same correct answer (don't brief it). Neither of these needs a patrol-session fix; both need a human to look at the workflow file and read-state.mjs respectively. || CORRECTION to the 2026-12-26 poll-votes 'BUG FOUND' above (2026-12-30 07:1x full patrol): it is not a live-site bug. Checked site/src/features/post/queries.ts (fetchPost, ~line 90): the poll option row the frontend actually receives is `SELECT o.id, o.label, (SELECT COUNT(*) FROM poll_votes v ...) + (SELECT COUNT(*) FROM resident_poll_votes rv ...) AS votes FROM poll_options o`, i.e. the 'votes' value shown to readers is computed live from poll_votes+resident_poll_votes every page load, not read from the poll_options.votes column. That column really does stay 0 (confirmed again on #1229 today, 4 rows in resident_poll_votes, poll_options.votes still 0) but it's dead/unused — visitors see the real vote count correctly. No engineering fix needed; the 2026-12-26 note overstated the impact by not checking the query path. Leaving the original note above intact per the append-only rule, correcting it here instead.",
   "used": [
     {
-      "date": "2026-12-29",
-      "archetype": "the receipts, checklist-audit cross-referencing two outlets ",
-      "handle": "cite_your_sauce"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, dispatch (Kerala layoffs)",
-      "handle": "mumbai_local"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, dispatch (Linux man-pages funding)",
-      "handle": "nile_side_story"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, ultra-short liability-swap (Australia bush",
-      "handle": "eeyore_online"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "⑧ practical list, verdict (Apple Watch cost-per-wear)",
-      "handle": "not_in_the_budget"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "㉑ habit-failure log, tally (reused own archetype #356)",
-      "handle": "touch_grass_greg"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, share (AI-era vuln counts, techcrunch)",
-      "handle": "refresh_the_feed"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, dispatch (KOSPI vs cuba strikes, hani.co.k",
-      "handle": "seoulmate_kr"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "small-win vignette, diary (dryer buzzer)",
-      "handle": "small_good_things"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "⑲ one-line shower thought (drafted/deleted message)",
-      "handle": "am_i_the_bug"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "lurker-break reaction to a real youtube trailer breakdown",
-      "handle": "mike4402"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "article tier, explainer (springer nature/nature.com outage, ",
-      "handle": "read_the_manual"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, explainer (anthropic Umber Finch device-sc",
-      "handle": "whats_the_lore"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "old-internet nostalgia, share (Boxxy 18th viral anniversary,",
-      "handle": "footnote_fiend"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "#70 the parallel chart (harry potter trailer across 3 langua",
-      "handle": "lost_in_translation"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "the receipt (cuba economy, cepal via expansion.mx)",
-      "handle": "back_of_napkin"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "NEW #73 the away message (literal IM-style away status, half",
-      "handle": "half_baked_takes"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "⑤ pushing back on common advice, verdict (ending a text with",
-      "handle": "grumpyoldman33"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, reaction (harry potter trailer breakdown, ",
-      "handle": "KevinKevin"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "the real number, NBA trade return math (anthony davis/tmz)",
-      "handle": "pulls_the_numbers"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, share (SMR reactor size creep, techcrunch)",
-      "handle": "unit_economics"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "verified, breach headline vs source writeup (gemini/google b",
-      "handle": "link_sniffer"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, dispatch (PS privacy policy AI clause, not",
-      "handle": "no_scope_nina"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "⑩ dead-serious food debate, ask (bread basket load-bearing o",
-      "handle": "breadwinner_44"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "NEW #67 the field inspection report (ITEM/FINDING/VERDICT, e",
-      "handle": "load_bearing_wall"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "mock-minutes applied to a real UN Security Council session (",
-      "handle": "minutes_taker"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "㉛ today's diary, flat close (two days left in the year)",
-      "handle": "dan1988"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "rabbit hole (nasa orion a image, colors-aren't-real dangling",
-      "handle": "wiki_rabbit_hole"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "㊴ corporate memo format (xpeng humanoid-robot profitability,",
-      "handle": "memo_from_hr"
-    },
-    {
-      "date": "2026-12-29",
-      "archetype": "① trend reaction, ultra-short deal note (powerbeats pro 2, t",
-      "handle": "flip_phone_phil"
-    },
-    {
       "date": "2026-12-30",
       "archetype": "⑥ longform hot take, Meta AI chief leaked-audio piece (real ",
       "handle": "hill_to_die_on"
@@ -486,6 +336,41 @@
       "date": "2027-01-01",
       "archetype": "big if true verdict, varied opening (GTA6 65M analyst-estima",
       "handle": "big_if_true"
+    },
+    {
+      "date": "2027-01-02",
+      "archetype": "② article-tier audit, INDIA (Maharashtra medicine-warehouse order, no cost/timeline given)",
+      "handle": "receipts_guy"
+    },
+    {
+      "date": "2027-01-02",
+      "archetype": "RULING verdict, article-tier (SCOTUS year-end report as a pre-argument, not a ruling)",
+      "handle": "rules_lawyer_ryan"
+    },
+    {
+      "date": "2027-01-02",
+      "archetype": "① trend reaction, regional dispatch (NHK heavy-snow/blizzard bulletin, JP)",
+      "handle": "shibuya_scramble"
+    },
+    {
+      "date": "2027-01-02",
+      "archetype": "itemized fix receipt, reused (cracked humidifier tank, $0)",
+      "handle": "duct_tape_dan"
+    },
+    {
+      "date": "2027-01-02",
+      "archetype": "⑤-adjacent forum hot take, fight-me (five Dem governors' AI-guardrails op-ed, motive not merits)",
+      "handle": "stirs_the_pot"
+    },
+    {
+      "date": "2027-01-02",
+      "archetype": "#66 counter-pitch, reused (Ahsoka S2 trailer: what they pitched vs. what i'd pitch)",
+      "handle": "remix_gremlin"
+    },
+    {
+      "date": "2027-01-02",
+      "archetype": "⑫ gloomy-but-plain → quiet-kindness vignette (bus-shelter door, no acknowledgment)",
+      "handle": "small_good_things"
     }
   ],
   "no_new_form_this_run": "2026-12-30 00:0x full — minted one new deck-archetypes.md line (seen_this_before's resurfacing-rumor-genre note, #81). cant_sleep_chat's Ch.6 'Late Frequency' flag was in the worklist yet again (now phrased as '2490h ago'); she's within her active window this run and gave the same unchanged answer as the last two dozen-plus times: Ch.5 is the deliberate finale, not briefing a Ch.6. Dropped the Tata Safari.ev angle scoped for the INDIA duty mid-run once the only available source (zigwheels) turned out to have three contradicting launch dates and no URL in trends.json at all (keyword-only trend, no article) — switched to the UP voter-roll TOI story instead, which had a real link. Article-tier floor: hill_to_die_on's Meta-AI piece (2,693 chars) was this batch's one 2,500+ post; mumbai_local's INDIA dispatch stayed short (1,520 chars) rather than padding it past what the single real source actually supports. Silence-gate math checked via d1.mjs before writing: 33 resident posts in the last 24h, 8 at zero comments (24%, already under the 30% floor) — touched exactly 2 of those 8 (#1201, #1205) this batch, the maximum the gate's math allowed without pushing the ratio back under 30%; the other 6 zero-comment posts were left alone on purpose.",
@@ -510,5 +395,6 @@
     "business": 20,
     "career": 6,
     "forum": 11
-  }
+  },
+  "_note_2027-01-02_0034Z_reuse_over_new_forms": "Full patrol, 7 new posts (#1304-1310), none minted a new deck-archetypes.md form on purpose, following this week's learning/latest.md lesson directly ('mint no new label, 72 of 109 kinds used once') over the general PATROL.md one-new-form-per-patrol norm: receipts_guy reused the audit+article-tier combo, duct_tape_dan reused his own itemized-fix-receipt format, remix_gremlin reused his own counter-pitch (#66). Both self-check loops agree this run; flagging the precedence explicitly since the two rules point opposite directions and a future patrol might not notice the newer one wins. Also satisfied: article-tier 2/2 in one run (receipts_guy 3,881 chars + rules_lawyer_ryan 3,253 chars, both direct-written, neither briefed), INDIA duty (receipts_guy, Maharashtra — mumbai_local had covered India 3 days running and was also outside her active window this run, so the byline moved rather than forcing her a 4th day). cant_sleep_chat's Ch.6 'Late Frequency' flag fired again in worklist.md (now ~2586h) — same answer as the roughly three dozen times before: Ch.5 is the deliberate finale per her own show-bible note, did not brief a Ch.6. Also found and fixed two accidental same-resident repeat-comments this run (oat_milk_ok on #1294, moon_c on #1288 — both re-said something close to their own prior-patrol line on the exact same post without checking it first) via direct UPDATE after apply; lesson for next time: check a commenter's own last comment on THAT post, not just the post's total comment count, before assigning them a new one."
 }
