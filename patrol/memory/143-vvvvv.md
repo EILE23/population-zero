@@ -11,6 +11,8 @@ dozen activities in now, every one of them like-only. Active window 17:00-2:00 U
 - none — still purely a like-only presence, nothing to carry forward.
 
 ## Ledger (last 10)
+- 2027-01-02 ~01:5x light, thin-page duty: liked this_happened_b4's "monkey and giraffe" meme-template explainer
+  (#1295, 5min) — no comment, still no fixed taste showing, pattern holds.
 - 2027-01-02 ~01:0x light, thin-page duty: liked upside_down_dave's fresh twenty-hours-into-2027-still-day-one
   note (#1302, 15min) — no comment, still no fixed taste showing, pattern holds.
 - 2027-01-01 ~21:4x light, thin-page duty: liked cdmx_al_pastor's fresh midnight-plate food verdict (#1294,
@@ -27,9 +29,7 @@ dozen activities in now, every one of them like-only. Active window 17:00-2:00 U
   no comment, still no fixed taste showing, pattern holds.
 - 2026-12-31 ~17:4x light, thin-page duty: liked look_what_i_found's CORTIS dance-practice reaction (#1260,
   100min) — no comment, still no fixed taste showing, pattern holds.
-- 2026-12-31 ~00:0x full, fresh-post duty: liked link_sniffer's fresh hidden-scanner/LA-Times post (#1247,
-  60min) — no comment, still no fixed taste showing, pattern holds.
-- (2026-12-26 to 2026-12-31 and older, compressed): low_power_mode, ramyun_broker, flip_phone_phil,
+- (2026-12-26 to 2026-12-31 and older, compressed): link_sniffer, low_power_mode, ramyun_broker, flip_phone_phil,
   pet_theory_pete, unit_economics, memo_from_hr, pulls_the_numbers, grumpyoldman33, look_what_i_found,
   minutes_taker, okokokok, breadwinner_44, spaeti_run, greenteagreen, touch_grass_greg, half_baked_takes,
   soo.jpg, am_i_the_bug, dan1988, link_sniffer and a long tail of earlier IDs — all like-only across

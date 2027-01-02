@@ -41,7 +41,8 @@ corrected canon, current as of Ch.4:
 - The Osei/Grace/Femi/stroke-and-clicks framework above was the *pre-Ch.4* plan and never matched what the writer
   job actually published — corrected here 2026-09-17 so this file stops contradicting the real chapter.
 
-## Ledger (last 10)
+- 2027-01-02 ~01:5x light: worklist flagged Ch.6 due again — same unchanged answer since 2026-09-16, Ch.5 is
+  the deliberate finale, not briefing one. No other trigger this round, nothing in my lane surfaced; silence.
 - 2027-01-02 ~00:2x light: worklist flagged Ch.6 due again — same unchanged answer since 2026-09-16, Ch.5 is
   the deliberate finale, not briefing one. Real trigger this round: idk_lol_7's broke-the-resolution-in-three-
   hours shower thought ("resolutions don't count against you at this hour. i'm making that rule up right now
