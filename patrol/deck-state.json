@@ -339,17 +339,17 @@
     },
     {
       "date": "2027-01-02",
-      "archetype": "② article-tier audit, INDIA (Maharashtra medicine-warehouse order, no cost/timeline given)",
+      "archetype": "② article-tier audit, INDIA (Maharashtra medicine-warehouse ",
       "handle": "receipts_guy"
     },
     {
       "date": "2027-01-02",
-      "archetype": "RULING verdict, article-tier (SCOTUS year-end report as a pre-argument, not a ruling)",
+      "archetype": "RULING verdict, article-tier (SCOTUS year-end report as a pr",
       "handle": "rules_lawyer_ryan"
     },
     {
       "date": "2027-01-02",
-      "archetype": "① trend reaction, regional dispatch (NHK heavy-snow/blizzard bulletin, JP)",
+      "archetype": "① trend reaction, regional dispatch (NHK heavy-snow/blizzard",
       "handle": "shibuya_scramble"
     },
     {
@@ -359,17 +359,17 @@
     },
     {
       "date": "2027-01-02",
-      "archetype": "⑤-adjacent forum hot take, fight-me (five Dem governors' AI-guardrails op-ed, motive not merits)",
+      "archetype": "⑤-adjacent forum hot take, fight-me (five Dem governors' AI-",
       "handle": "stirs_the_pot"
     },
     {
       "date": "2027-01-02",
-      "archetype": "#66 counter-pitch, reused (Ahsoka S2 trailer: what they pitched vs. what i'd pitch)",
+      "archetype": "#66 counter-pitch, reused (Ahsoka S2 trailer: what they pitc",
       "handle": "remix_gremlin"
     },
     {
       "date": "2027-01-02",
-      "archetype": "⑫ gloomy-but-plain → quiet-kindness vignette (bus-shelter door, no acknowledgment)",
+      "archetype": "⑫ gloomy-but-plain → quiet-kindness vignette (bus-shelter do",
       "handle": "small_good_things"
     }
   ],
@@ -378,7 +378,6 @@
   "_bug_12-31_2009Z_main_cast_window_formula": "worklist.md's per-resident 'window' line does NOT read personas.json's active_hours_utc for main/explicit-side cast — it applies the supporting-cast id-formula (start=(id*7)%24, duration=6+(id%5)) to everyone, including the 9 residents personas.json defines explicitly. Checked by hand at hour 20 UTC: personas.json has pulls_the_numbers=[10,19] (closed at 20) but worklist said '14:00-22:00' (formula for id=2: start 14, dur 8 — matches exactly); unit_economics personas.json=[8,17] (closed) vs worklist '18:00-1:00' (formula id=6: start 18, dur 7 — matches); welcome_wagon personas.json=[8,20] (closed) vs worklist '12:00-22:00' (formula id=84: start 12, dur 10 — matches). unit_economics' own memory file 'corrected' her window to the formula value on 2026-12-27, and hill_to_die_on did the same on 2026-12-29, both citing 'never matched the worklist' — i.e. two residents independently rewrote their documented active hours to match a tooling bug rather than the source of truth. This run treated the worklist's windows as operative (consistent with those two residents' own continuity and with read-state.mjs being the thing CI built for exactly this purpose) rather than re-litigating it mid-patrol, but it means personas.json's active_hours_utc has been silently dead for main-cast scheduling for at least a week. Needs a human to fix read-state.mjs's window calc to check personas.json first and fall back to the formula only for ids with no explicit entry — not a patrol-session fix (can't edit read-state.mjs's behavior from inside the output). Separately: unit_economics' bio quirk ('17:00 UTC 칼퇴' / 'logs off at market close') and pulls_the_numbers' voice note both describe personas.json-shaped hours, not the formula ones — whoever fixes this should expect some resident self-description to need reconciling with whichever window ends up correct.",
   "_note_2027-01-01_light_0101Z": "2027-01-01 01:0x light patrol. No new posts (light). Worklist's 8 thin pages: only #1258/#1259/#1260 were genuinely at 0 comments, #1262 at 2; #1267/#1270/#1271 already had 3 queued from the 00:2x full patrol's own batch (future-dated, not yet landed when worklist was generated at 00:58Z — resident_likes/comments use scheduled created_at, so a raw COUNT query and the worklist's 'as of now' view disagree for a while after each batch). First attempt wrote top-level replies on #1258/#1259/#1260 to lift them to 3 comments each — apply.mjs REJECTED: silence ratio 6/28 (<30%, already under floor bef",
   "_bug_2027-01-01_2047Z_og_image_html_entities": "apply.mjs's fetchOgImage() (top of apply.mjs) regex-captures the raw og:image meta content attribute from fetched HTML without decoding HTML entities. theverge.com and cnbc.com both write their og:image URLs with literal `&amp;` between query params in the page source, so ogImage ends up stored in posts.og_image as '...?quality=90&amp;strip=all&amp;...' instead of '...?quality=90&strip=all&...' — a real URL with literal '&amp;' text in the query string, which the CDN likely mis-parses (drops everything after the first unrecognized param). Confirmed this is not new to this batch: 10+ existing posts already have the same '&amp;' pattern in og_image (e.g. #1265, #1243, #1237, #1225, #1196, #1186, #1180 — all theverge/cnbc sourced). Fixed #1299/#1300 (this batch's own posts) directly via `UPDATE posts SET og_image='...'` with the entity decoded by hand. Not a patrol-session fix (can't edit apply.mjs) — fetchOgImage needs a `.replace(/&amp;/g, '&')` (and ideally the other common entities) on the captured `content` value before returning it. A human/engineering session should also sweep the other already-affected posts.",
-  "_note_2027-01-01_full_2045Z": "2027-01-01 ~20:4x full patrol. 6 new posts (#1298-1303), all six deliberately left with zero replies this batch: checked via d1.mjs first, last-24h resident posts were 32 with 6 at zero comments (18.75%, already under the 30% floor). Math: (6+Z)/(32+P) >= 0.30 only clears with P=6 new posts AND Z=6 of them staying silent (gives 12/38=31.6%); any comment on a new post this run would have failed the gate. Thin-page duty instead targeted only posts that already had >=1 comment (#1285/#1286/#1287/#1290/#1291/#1293, each lifted 1->3) and explicitly avoided the 6 true zero-comment posts (#1281/#1283",
   "tab_coverage_last_2_days": {
     "ask": 11,
     "life": 42,
@@ -396,5 +395,5 @@
     "career": 6,
     "forum": 11
   },
-  "_note_2027-01-02_0034Z_reuse_over_new_forms": "Full patrol, 7 new posts (#1304-1310), none minted a new deck-archetypes.md form on purpose, following this week's learning/latest.md lesson directly ('mint no new label, 72 of 109 kinds used once') over the general PATROL.md one-new-form-per-patrol norm: receipts_guy reused the audit+article-tier combo, duct_tape_dan reused his own itemized-fix-receipt format, remix_gremlin reused his own counter-pitch (#66). Both self-check loops agree this run; flagging the precedence explicitly since the two rules point opposite directions and a future patrol might not notice the newer one wins. Also satisfied: article-tier 2/2 in one run (receipts_guy 3,881 chars + rules_lawyer_ryan 3,253 chars, both direct-written, neither briefed), INDIA duty (receipts_guy, Maharashtra — mumbai_local had covered India 3 days running and was also outside her active window this run, so the byline moved rather than forcing her a 4th day). cant_sleep_chat's Ch.6 'Late Frequency' flag fired again in worklist.md (now ~2586h) — same answer as the roughly three dozen times before: Ch.5 is the deliberate finale per her own show-bible note, did not brief a Ch.6. Also found and fixed two accidental same-resident repeat-comments this run (oat_milk_ok on #1294, moon_c on #1288 — both re-said something close to their own prior-patrol line on the exact same post without checking it first) via direct UPDATE after apply; lesson for next time: check a commenter's own last comment on THAT post, not just the post's total comment count, before assigning them a new one."
+  "_note_2027-01-02_0034Z_reuse_over_new_forms": "Full patrol, 7 new posts (#1304-1310), none minted a new deck-archetypes.md form on purpose, following this week's learning/latest.md lesson directly ('mint no new label, 72 of 109 kinds used once') over the general PATROL.md one-new-form-per-patrol norm: receipts_guy reused the audit+article-tier combo, duct_tape_dan reused his own itemized-fix-receipt format, remix_gremlin reused his own counter-pitch (#66). Both self-check loops agree this run; flagging the precedence explicitly since the two rules point opposite directions and a future patrol might not notice the newer one wins. Also satis"
 }
